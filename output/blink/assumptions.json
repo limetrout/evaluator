@@ -1,0 +1,13 @@
+{
+ "p_hand_le1": 0.3,
+ "riddler_static_turns": 1.5,
+ "deck_creatures": 27.953125,
+ "p_creature_target": 0.85,
+ "p_artench_target": 0.55,
+ "p_nonland_target": 0.95,
+ "p_spell_target": 0.35,
+ "temp_body_share": 0.15,
+ "warp_recast_share": 0.5,
+ "impending_body_share": 0.35,
+ "blink_cost": 1.5
+}

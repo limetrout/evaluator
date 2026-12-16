@@ -1,0 +1,242 @@
+Modern-legal (or banned) cards: 23064
+[spell] atoms too rare to price (<6 clean cards): add_mana_any_any, add_mana_any_extra, blood_any, blood_extra, bounce_own_any, cant_block_any, clue_extra, connive_any, counter_spell_extra, destroy_creature_extra, discover_any, discover_extra, dmg_face_extra, draw_each_player_any, draw_each_player_extra, each_player_loses_any, each_player_loses_extra, edict_extra, energy_any, energy_extra, exile_creature_extra, explore_any, explore_extra, fight_any, flicker_any, food_extra, gain_control_any, gy_hate_any, handattack_choice_any, impulse_play_extra, incubate_any, incubate_extra, lander_any, manifest_any, map_any, opp_lifegain_any, opp_lifegain_extra, reanimate_extra, regrow_creature_extra, removal_artench_extra, reveal_take_any, reveal_take_extra, token_copy_any, token_copy_extra, treasure_extra, tutor_land_hand_extra, untap_lands_any, untap_lands_extra, venture_any
+
+[spell] clean training cards: 1082 of 4745   5-fold CV mean absolute error (mana):
+   huber          0.964
+   trees          0.988
+   baseline_mean  1.168
+   time split (train <2021 -> test 2021+, n=333): huber 0.969  trees 1.079  (mean bias huber +0.18)
+[spell] intercept huber 1.50  frontier 0.91
+[creature] atoms too rare to price (<6 clean cards): add_mana_any_any, add_mana_extra, amass_extra, blood_extra, bounce_creature_extra, clue_extra, connive_extra, counter_spell_any, discard_opp_extra, discard_self_extra, discover_any, discover_extra, dmg_creature_extra, dmg_sweep_extra, draw_each_player_any, draw_each_player_extra, each_player_loses_any, each_player_loses_extra, exile_creature_any, exile_creature_until_any, exile_perm_until_any, explore_extra, fight_any, food_extra, gain_control_any, handattack_choice_any, incubate_any, incubate_extra, land_from_hand_any, lander_extra, manifest_any, map_any, opp_draw_any, opp_draw_extra, opp_lifegain_any, regrow_land_bf_any, removal_artench_extra, removal_perm_any, reveal_take_any, reveal_take_extra, tap_down_extra, token_copy_any, treasure_extra, tuck_spell_any, tutor_any_any, tutor_land_bf_extra, untap_lands_any, venture_any
+
+[creature] clean training cards: 7608 of 11888   5-fold CV mean absolute error (mana):
+   huber          0.615
+   trees          0.566
+   baseline_mean  1.289
+   time split (train <2021 -> test 2021+, n=2466): huber 0.613  trees 0.591  (mean bias huber +0.28)
+[creature] intercept huber 0.17  frontier -0.00
+
+SPELL model: mana price per effect atom (90% bootstrap interval)
+   a_bounce_creature_extra            +3.23  [+2.61,+3.77]  frontier +3.83  n=6
+   a_tutor_any_any                    +2.52  [+1.33,+3.27]  frontier +0.00  n=7
+   a_reanimate_any                    +2.50  [+2.00,+2.95]  frontier +2.13  n=37
+   a_exile_creature_any               +2.33  [+1.44,+3.04]  frontier +1.69  n=17
+   a_token_body_extra                 +2.06  [+1.60,+2.32]  frontier +2.20  n=93
+   a_removal_perm_any                 +2.01  [+0.89,+3.67]  frontier +1.17  n=6
+   a_dmg_sweep_extra                  +1.98  [+1.26,+3.09]  frontier +1.66  n=8
+   a_destroy_creature_any             +1.92  [+1.57,+2.23]  frontier +1.60  n=71
+   a_free_cast_any                    +1.76  [+0.06,+2.64]  frontier +0.93  n=7
+   a_mill_self_extra                  +1.29  [-0.33,+5.24]  frontier +0.00  n=7
+   a_tutor_land_bf_any                +1.28  [+0.66,+1.72]  frontier +1.44  n=31
+   a_edict_any                        +1.18  [+0.38,+3.01]  frontier +1.07  n=10
+   a_counter_spell_any                +1.16  [+0.76,+1.42]  frontier +1.13  n=53
+   a_add_mana_any                     +1.14  [-0.12,+2.72]  frontier +0.00  n=13
+   a_stun_any                         +1.09  [+0.66,+1.62]  frontier +0.95  n=16
+   a_opp_draw_extra                   +1.08  [+0.28,+2.12]  frontier -1.00  n=9
+   a_draw_extra                       +1.07  [+0.85,+1.36]  frontier +1.04  n=99
+   a_regrow_any_any                   +0.99  [+0.51,+1.64]  frontier +1.08  n=21
+   a_tutor_restricted_any             +0.97  [+0.55,+1.42]  frontier +1.08  n=25
+   a_regrow_creature_any              +0.91  [+0.68,+1.41]  frontier +0.91  n=34
+   a_counters_extra                   +0.90  [+0.66,+1.07]  frontier +1.07  n=15
+   a_discard_opp_extra                +0.89  [-0.19,+1.42]  frontier +1.53  n=19
+   a_life_loss_self_any               +0.87  [+0.42,+1.82]  frontier +0.18  n=23
+   a_opp_draw_any                     +0.79  [-0.51,+1.69]  frontier +2.96  n=12
+   a_mill_opp_extra                   +0.72  [+0.21,+1.28]  frontier +0.52  n=22
+   a_amass_extra                      +0.70  [+0.22,+1.08]  frontier +0.27  n=6
+   a_discard_opp_any                  +0.68  [+0.23,+1.82]  frontier +0.00  n=26
+   a_treasure_any                     +0.65  [+0.44,+1.00]  frontier +0.96  n=21
+   a_impulse_play_any                 +0.62  [+0.32,+1.09]  frontier +1.13  n=6
+   a_dmg_creature_extra               +0.60  [+0.47,+0.77]  frontier +0.31  n=51
+   a_tap_down_extra                   +0.57  [+0.38,+0.84]  frontier +0.51  n=15
+   a_drain_extra                      +0.57  [-0.43,+1.19]  frontier -0.07  n=18
+   a_dig_extra                        +0.55  [-0.00,+1.61]  frontier +0.02  n=52
+   a_removal_artench_any              +0.49  [+0.03,+0.81]  frontier +1.04  n=29
+   a_dmg_any_extra                    +0.47  [+0.37,+0.71]  frontier +0.08  n=76
+   a_proliferate_any                  +0.46  [+0.09,+0.78]  frontier +0.05  n=13
+   a_bounce_perm_any                  +0.45  [+0.16,+0.91]  frontier +0.26  n=30
+   a_land_from_hand_any               +0.42  [-0.10,+0.98]  frontier +0.64  n=6
+   a_pump_eot_extra                   +0.33  [+0.12,+0.44]  frontier +0.37  n=60
+   a_food_any                         +0.30  [-0.44,+0.87]  frontier +0.09  n=10
+   a_tutor_land_bf_extra              +0.29  [+0.05,+1.25]  frontier +0.16  n=15
+   a_surveil_any                      +0.29  [-0.01,+0.62]  frontier +0.87  n=23
+   a_minus_pt_any                     +0.28  [-0.27,+0.75]  frontier +0.09  n=79
+   a_draw_any                         +0.27  [+0.01,+0.52]  frontier +0.17  n=193
+   a_add_mana_extra                   +0.27  [-0.52,+0.74]  frontier +0.79  n=8
+   a_scry_extra                       +0.25  [-0.42,+0.72]  frontier +1.26  n=25
+   a_scry_any                         +0.24  [-0.08,+0.54]  frontier +0.09  n=49
+   a_lifegain_extra                   +0.22  [+0.00,+0.37]  frontier +0.42  n=75
+   a_dig_any                          +0.22  [-1.06,+1.20]  frontier +1.05  n=52
+   a_bounce_creature_any              +0.15  [-0.14,+0.49]  frontier +0.13  n=29
+   a_lifegain_any                     +0.11  [-0.20,+0.59]  frontier -0.26  n=85
+   a_minus_pt_extra                   +0.09  [-0.03,+0.38]  frontier +0.04  n=61
+   a_dmg_face_any                     +0.02  [-0.51,+1.84]  frontier +0.09  n=7
+   a_surveil_extra                    +0.02  [-0.47,+0.53]  frontier -0.68  n=13
+   a_discard_self_any                 +0.00  [-0.30,+0.31]  frontier -0.04  n=36
+   a_pump_eot_any                     -0.01  [-0.24,+0.38]  frontier +0.02  n=83
+   a_dmg_any_any                      -0.02  [-0.42,+0.25]  frontier +0.96  n=89
+   a_amass_any                        -0.11  [-0.45,+0.30]  frontier +0.82  n=11
+   a_token_body_any                   -0.14  [-0.33,+0.24]  frontier -0.36  n=114
+   a_counters_any                     -0.17  [-0.39,+0.25]  frontier -0.04  n=30
+   a_ring_any                         -0.21  [-0.55,+0.30]  frontier -0.00  n=9
+   a_clue_any                         -0.21  [-0.61,+0.55]  frontier -0.01  n=11
+   a_dmg_sweep_any                    -0.25  [-0.88,+0.27]  frontier +0.17  n=11
+   a_tap_down_any                     -0.32  [-0.70,-0.04]  frontier +0.01  n=32
+   a_tutor_land_hand_any              -0.33  [-0.74,+0.50]  frontier +0.08  n=7
+   a_dmg_creature_any                 -0.41  [-0.93,+0.00]  frontier +0.33  n=51
+   a_mill_self_any                    -0.50  [-3.29,+1.09]  frontier +0.47  n=7
+   a_mill_opp_any                     -0.62  [-1.21,+0.00]  frontier +0.24  n=25
+   a_drain_any                        -0.81  [-1.54,+0.95]  frontier +0.24  n=19
+   a_life_loss_self_extra             -0.94  [-1.66,-0.50]  frontier +0.31  n=21
+   a_discard_self_extra               -1.17  [-1.73,-0.78]  frontier -0.21  n=11
+   a_removal_restricted               -1.19  [-1.46,-0.85]  frontier -0.60  n=57
+
+CREATURE model: ETB tax per effect atom
+   a_reanimate_any                    +1.17  [+0.63,+1.69]  frontier +0.50  n=10
+   a_regrow_creature_any              +1.10  [+0.72,+1.29]  frontier +1.00  n=21
+   a_free_cast_any                    +1.09  [+0.43,+1.73]  frontier +1.00  n=7
+   a_connive_any                      +1.06  [+0.79,+1.28]  frontier +1.00  n=10
+   a_token_body_extra                 +1.06  [+0.83,+1.32]  frontier -0.00  n=84
+   a_dig_any                          +1.05  [+0.06,+1.53]  frontier +0.50  n=33
+   a_bounce_perm_any                  +1.00  [+0.74,+1.43]  frontier +0.50  n=10
+   a_tutor_restricted_any             +0.98  [+0.81,+1.20]  frontier +1.00  n=41
+   a_draw_any                         +0.91  [+0.72,+1.09]  frontier +1.00  n=100
+   a_regrow_any_any                   +0.88  [+0.63,+1.16]  frontier +0.50  n=43
+   a_amass_any                        +0.83  [+0.50,+1.13]  frontier +0.50  n=11
+   a_explore_any                      +0.82  [+0.56,+1.11]  frontier +0.50  n=16
+   a_token_body_any                   +0.82  [+0.73,+0.94]  frontier +1.00  n=163
+   a_discard_opp_any                  +0.79  [+0.71,+0.93]  frontier +1.00  n=28
+   a_bounce_creature_any              +0.78  [+0.48,+1.04]  frontier +0.50  n=28
+   a_tutor_land_bf_any                +0.78  [+0.17,+1.05]  frontier -0.00  n=12
+   a_counters_any                     +0.77  [+0.61,+0.91]  frontier +0.50  n=70
+   a_destroy_creature_any             +0.76  [+0.49,+1.04]  frontier +1.00  n=12
+   a_tutor_land_hand_any              +0.73  [+0.44,+1.02]  frontier -0.00  n=13
+   a_edict_any                        +0.69  [+0.31,+1.13]  frontier +0.50  n=10
+   a_impulse_play_any                 +0.65  [+0.48,+0.90]  frontier +0.50  n=9
+   a_ring_any                         +0.63  [+0.36,+0.87]  frontier +0.50  n=7
+   a_flicker_any                      +0.60  [-0.34,+0.99]  frontier +0.00  n=6
+   a_surveil_extra                    +0.58  [+0.29,+0.81]  frontier -0.00  n=16
+   a_mill_opp_extra                   +0.53  [+0.16,+1.23]  frontier +0.31  n=17
+   a_dmg_any_any                      +0.48  [+0.26,+0.75]  frontier +0.50  n=23
+   a_stun_any                         +0.48  [-0.09,+0.81]  frontier +0.50  n=27
+   a_minus_pt_extra                   +0.46  [+0.02,+0.70]  frontier +0.00  n=18
+   a_removal_artench_any              +0.41  [+0.21,+0.59]  frontier +0.50  n=26
+   a_dmg_face_extra                   +0.41  [-0.16,+0.61]  frontier +0.00  n=8
+   a_pump_eot_extra                   +0.38  [+0.22,+0.56]  frontier +0.50  n=21
+   a_dmg_sweep_any                    +0.37  [-0.01,+0.64]  frontier -0.00  n=9
+   a_treasure_any                     +0.37  [+0.25,+0.51]  frontier -0.00  n=29
+   a_dmg_any_extra                    +0.34  [+0.19,+0.55]  frontier +0.25  n=16
+   a_scry_extra                       +0.33  [-0.03,+0.54]  frontier +0.00  n=27
+   a_drain_any                        +0.30  [+0.03,+0.51]  frontier +0.50  n=27
+   a_gy_hate_any                      +0.30  [+0.10,+0.53]  frontier +0.50  n=14
+   a_cant_block_any                   +0.27  [+0.12,+0.52]  frontier +0.50  n=7
+   a_energy_extra                     +0.26  [-0.30,+1.35]  frontier +0.00  n=37
+   a_mill_self_extra                  +0.24  [-0.53,+0.51]  frontier -0.00  n=40
+   a_counters_extra                   +0.24  [+0.07,+0.73]  frontier +0.17  n=21
+   a_clue_any                         +0.23  [-0.04,+0.49]  frontier +0.00  n=12
+   a_drain_extra                      +0.20  [-0.03,+0.43]  frontier -0.00  n=19
+   a_removal_restricted               +0.17  [-0.33,+0.69]  frontier +0.00  n=7
+   a_blood_any                        +0.16  [-0.13,+0.37]  frontier +0.00  n=6
+   a_draw_extra                       +0.16  [-0.20,+0.48]  frontier +0.00  n=12
+   a_pump_eot_any                     +0.14  [+0.00,+0.30]  frontier -0.00  n=41
+   a_lander_any                       +0.11  [-0.25,+0.42]  frontier -0.00  n=6
+   a_lifegain_extra                   +0.09  [+0.03,+0.22]  frontier -0.00  n=91
+   a_food_any                         +0.09  [-0.12,+0.36]  frontier +0.00  n=19
+   a_tap_down_any                     +0.07  [-0.19,+0.63]  frontier +0.00  n=38
+   a_dmg_face_any                     +0.06  [-0.28,+0.30]  frontier -0.00  n=12
+   a_add_mana_any                     +0.05  [-0.36,+0.53]  frontier +0.00  n=13
+   a_minus_pt_any                     +0.01  [-0.14,+0.36]  frontier +0.00  n=24
+   a_life_loss_self_any               -0.02  [-0.27,+0.22]  frontier +0.00  n=16
+   a_proliferate_any                  -0.03  [-0.41,+0.33]  frontier +0.00  n=7
+   a_lifegain_any                     -0.07  [-0.25,+0.07]  frontier +0.00  n=108
+   a_dmg_creature_any                 -0.07  [-0.77,+0.48]  frontier +0.00  n=7
+   a_surveil_any                      -0.10  [-0.23,+0.06]  frontier -0.00  n=31
+   a_mill_self_any                    -0.18  [-0.49,+0.49]  frontier +0.00  n=41
+   a_bounce_own_any                   -0.19  [-0.42,+0.11]  frontier +0.00  n=20
+   a_scry_any                         -0.20  [-0.38,+0.05]  frontier +0.00  n=39
+   a_energy_any                       -0.24  [-1.13,+0.17]  frontier +0.00  n=41
+   a_life_loss_self_extra             -0.28  [-0.66,-0.02]  frontier +0.00  n=7
+   a_dig_extra                        -0.31  [-0.68,+0.38]  frontier -0.00  n=33
+   a_discard_self_any                 -0.54  [-0.70,-0.35]  frontier -0.50  n=47
+   a_mill_opp_any                     -0.55  [-1.26,-0.03]  frontier -0.22  n=18
+   a_pay_or_sac_any                   -0.94  [-1.09,-0.81]  frontier +0.00  n=10
+
+CREATURE model: body and other terms
+   alt_emerge                         +2.30  [+2.15,+2.52]  frontier +2.50  n=11
+   kw_double_strike                   +1.06  [+0.96,+1.19]  frontier +1.00  n=61
+   kw_intimidate                      +0.93  [+0.61,+1.39]  frontier +0.00  n=13
+   alt_evoke                          +0.90  [+0.33,+1.21]  frontier +1.00  n=24
+   kw_undying                         +0.80  [+0.35,+1.42]  frontier +0.00  n=15
+   kw_annihilator                     +0.74  [-0.17,+1.45]  frontier +0.00  n=6
+   kw_flying                          +0.63  [+0.60,+0.66]  frontier +0.50  n=1368
+   kw_persist                         +0.62  [+0.29,+1.03]  frontier +0.00  n=19
+   kw_fear                            +0.59  [+0.02,+1.21]  frontier +0.00  n=18
+   power                              +0.54  [+0.52,+0.55]  frontier +0.50  n=7336
+   kw_infect                          +0.53  [+0.36,+0.73]  frontier +0.00  n=39
+   toughness                          +0.48  [+0.47,+0.50]  frontier +0.50  n=7572
+   kw_afflict                         +0.46  [+0.09,+0.77]  frontier +0.50  n=7
+   alt_morph                          +0.43  [+0.25,+0.65]  frontier +0.50  n=73
+   kw_exalted                         +0.33  [+0.10,+0.59]  frontier +0.50  n=29
+   alt_sneak                          +0.30  [+0.03,+0.64]  frontier -0.00  n=11
+   o_n_static                         +0.27  [+0.21,+0.33]  frontier -0.00  n=1628
+   o_n_trigger                        +0.26  [+0.20,+0.31]  frontier -0.00  n=2264
+   kw_hexproof                        +0.25  [+0.01,+0.53]  frontier +0.00  n=53
+   kw_deathtouch                      +0.24  [+0.18,+0.34]  frontier -0.00  n=165
+   alt_blitz                          +0.24  [-0.24,+0.84]  frontier +0.00  n=11
+   alt_disguise                       +0.23  [+0.01,+0.43]  frontier +0.00  n=28
+   kw_haste                           +0.22  [+0.16,+0.30]  frontier -0.00  n=270
+   alt_impending                      +0.18  [-0.36,+0.91]  frontier +0.00  n=4
+   kw_flash                           +0.17  [+0.11,+0.28]  frontier -0.00  n=175
+   kw_lifelink                        +0.17  [+0.10,+0.26]  frontier -0.00  n=181
+   alt_unearth                        +0.17  [-0.07,+0.61]  frontier +0.00  n=37
+   kw_prowess                         +0.15  [+0.02,+0.26]  frontier -0.00  n=59
+   o_n_activated                      +0.15  [+0.11,+0.20]  frontier -0.00  n=1892
+   kw_changeling                      +0.14  [+0.01,+0.28]  frontier -0.00  n=41
+   kw_first_strike                    +0.13  [+0.02,+0.22]  frontier -0.00  n=170
+   alt_warp                           +0.13  [-0.04,+0.27]  frontier -0.00  n=22
+   artifact_creature                  +0.12  [+0.06,+0.17]  frontier -0.00  n=570
+   alt_foretell                       +0.12  [-0.17,+0.77]  frontier -0.00  n=7
+   legendary                          +0.11  [+0.08,+0.16]  frontier -0.00  n=732
+   kw_menace                          +0.11  [+0.05,+0.19]  frontier -0.00  n=149
+   kw_ward                            +0.09  [-0.27,+0.41]  frontier -0.00  n=49
+   kw_shadow                          +0.07  [-0.40,+0.43]  frontier +0.00  n=11
+   kw_reach                           +0.05  [-0.01,+0.11]  frontier -0.00  n=218
+   kw_vigilance                       +0.04  [-0.01,+0.09]  frontier -0.00  n=307
+   o_attack_trigger                   +0.02  [-0.03,+0.10]  frontier +0.00  n=342
+   kw_wither                          +0.01  [-0.29,+0.42]  frontier -1.00  n=23
+   ench_creature                      +0.01  [-0.11,+0.12]  frontier +0.00  n=111
+   o_death_trigger                    +0.00  [-0.05,+0.07]  frontier +0.00  n=278
+   kw_toxic                           -0.05  [-0.16,+0.17]  frontier +0.00  n=27
+   kw_shroud                          -0.06  [-0.56,+0.31]  frontier +0.00  n=21
+   ward_n                             -0.06  [-0.21,+0.08]  frontier +0.00  n=46
+   alt_escape                         -0.10  [-0.27,+0.08]  frontier +0.50  n=6
+   alt_plot                           -0.12  [-0.39,+0.21]  frontier +0.00  n=13
+   alt_bestow                         -0.14  [-0.36,+0.05]  frontier +0.00  n=22
+   alt_dash                           -0.15  [-0.31,+0.15]  frontier +0.00  n=18
+   kw_trample                         -0.17  [-0.23,-0.12]  frontier +0.00  n=371
+   etb_symmetric                      -0.22  [-0.58,+0.04]  frontier -0.50  n=20
+   kw_flanking                        -0.23  [-0.48,+0.01]  frontier +0.00  n=8
+   etb_conditional                    -0.24  [-0.48,+0.18]  frontier -0.50  n=38
+   kw_protection                      -0.24  [-0.43,-0.11]  frontier +0.00  n=67
+   kw_landwalk                        -0.30  [-0.55,-0.12]  frontier +0.00  n=34
+   kw_skulk                           -0.32  [-0.76,+0.16]  frontier +0.00  n=8
+   kw_indestructible                  -0.34  [-0.75,+0.09]  frontier -0.50  n=24
+   etb_or_attack                      -0.41  [-0.71,+0.05]  frontier -0.50  n=24
+   o_leaves_downside                  -0.53  [-0.78,-0.29]  frontier -0.50  n=28
+   o_drawback                         -0.57  [-0.65,-0.47]  frontier -0.50  n=329
+   etb_kicked_only                    -0.61  [-0.96,+0.00]  frontier +0.00  n=2
+   kw_defender                        -0.67  [-0.81,-0.57]  frontier -1.00  n=180
+   etb_sacrifice_self                 -0.94  [-1.09,-0.81]  frontier +0.00  n=10
+
+SPELL model: speed / era / rarity / colour
+   rar_mythic                         +1.47  [+0.09,+3.27]  frontier +1.34  n=5
+   era_13-16                          +0.51  [+0.38,+0.68]  frontier +0.10  n=165
+   era_17-19                          +0.40  [+0.26,+0.58]  frontier +0.09  n=151
+   era_08-12                          +0.31  [+0.18,+0.49]  frontier +0.00  n=189
+   era_20-22                          +0.17  [+0.02,+0.28]  frontier +0.00  n=149
+   rar_rare                           +0.13  [-0.39,+0.68]  frontier +0.05  n=68
+   era_<2008                          +0.10  [-0.03,+0.25]  frontier +0.00  n=206
+   rar_uncommon                       +0.05  [-0.51,+0.36]  frontier +0.00  n=322
+   instant                            +0.02  [-0.11,+0.21]  frontier +0.04  n=560
+   era_23+                            +0.01  [-0.21,+0.10]  frontier +0.00  n=222
+   n_colors                           -0.03  [-0.26,+0.42]  frontier -0.04  n=1078
+   rar_common                         -0.15  [-0.68,+0.19]  frontier -0.04  n=687

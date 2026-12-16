@@ -1,0 +1,32 @@
+name,mana_cost,cheapest_mode,cheapest_cost,etb_ev,blink_retrigger,body_converted,one_blink_gain,blink_gain_per_mana,cast_ratio,ephemerate_ok,blink_deck_play,modern_play,mode_note,context
+Solitude,{3}{W}{W},evoke(pitch),1.15,3.7,3.7,2.91,6.61,5.75,3.22,True,1.0,0.158,0 mana + pitch a card (a white card) ; blink in response keeps it,needs an enemy creature (85%)
+Subtlety,{2}{U}{U},evoke(pitch),1.15,0.35,0.35,3.85,4.2,3.65,0.3,True,0.047,0.09,0 mana + pitch a card (a blue card) ; blink in response keeps it,blinked at sorcery timing it rarely has a spell to hit (35%)
+Quantum Riddler,{3}{U}{U},warp,2.0,2.12,2.12,4.46,6.58,3.29,1.79,True,0.859,0.154,exiled at end step (recast later); blink keeps it,draws 2 instead of 1 30% of the time (+0.34)
+Wispmare,{2}{W},evoke,1.0,0.47,0.47,2.59,3.06,3.06,0.47,True,0.0,0.0,sacrificed on entry; blink in response keeps it,needs an artifact/enchantment (55%)
+Wistfulness,{3}{G/U}{G/U},evoke,2.0,2.0,0.0,5.61,5.61,2.8,1.0,True,0.0,0.039,sacrificed on entry; blink in response keeps it,"needs an artifact/enchantment (55%) ; trigger needs the card to be CAST (e.g. 'if {W}{W} was spent'): blink re-trigger gets nothing, blink only saves the body"
+Overlord of the Balemurk,{3}{B}{B},impending,2.0,2.29,2.29,3.3,5.59,2.8,2.03,False,0.781,0.032,not a creature for 5 turns; Ephemerate can't target,finds a creature card 90% of the time
+"Haliya, Guided by Light",{2}{W},warp,1.0,0.5,0.5,2.23,2.73,2.73,1.57,True,0.047,0.029,exiled at end step (recast later); blink keeps it,
+Deceit,{4}{U/B}{U/B},evoke,2.0,1.0,0.0,5.08,5.08,2.54,0.5,True,0.0,0.0,sacrificed on entry; blink in response keeps it,"trigger needs the card to be CAST (e.g. 'if {W}{W} was spent'): blink re-trigger gets nothing, blink only saves the body"
+Starfield Shepherd,{3}{W}{W},warp,2.0,2.42,2.42,2.15,4.57,2.28,1.74,True,0.078,0.011,exiled at end step (recast later); blink keeps it,
+Starbreach Whale,{4}{U},warp,2.0,0.8,0.8,3.36,4.16,2.08,1.03,True,0.0,0.0,exiled at end step (recast later); blink keeps it,
+Emptiness,{4}{W/B}{W/B},evoke,2.0,2.35,0.0,4.0,4.0,2.0,1.18,True,0.0,0.0,sacrificed on entry; blink in response keeps it,"finds a creature card 60% of the time ; trigger needs the card to be CAST (e.g. 'if {W}{W} was spent'): blink re-trigger gets nothing, blink only saves the body"
+Aethersnipe,{5}{U},evoke,3.0,1.76,1.76,4.06,5.82,1.94,0.59,True,0.0,0.0,sacrificed on entry; blink in response keeps it,
+Overlord of the Floodpits,{3}{U}{U},impending,3.0,2.66,2.66,3.09,5.75,1.92,1.44,False,0.0,0.001,not a creature for 4 turns; Ephemerate can't target,
+First-Sphere Gargantua,{4}{B}{B},unearth,3.0,1.78,1.78,3.9,5.68,1.89,0.82,True,0.0,0.0,from graveyard; exiled at end step; blink keeps it,
+Mulldrifter,{4}{U},evoke,3.0,2.92,2.92,2.66,5.58,1.86,0.98,True,0.0,0.0,sacrificed on entry; blink in response keeps it,
+Overlord of the Mistmoors,{5}{W}{W},impending,4.0,3.3,3.3,3.96,7.26,1.82,1.36,False,0.0,0.0,not a creature for 4 turns; Ephemerate can't target,
+Catharsis,{4}{R/W}{R/W},evoke,2.0,2.47,0.0,3.52,3.52,1.76,1.23,True,0.0,0.0,sacrificed on entry; blink in response keeps it,"trigger needs the card to be CAST (e.g. 'if {W}{W} was spent'): blink re-trigger gets nothing, blink only saves the body"
+Mechanozoa,{4}{U}{U},warp,3.0,1.29,1.29,3.74,5.03,1.68,0.88,True,0.0,0.0,exiled at end step (recast later); blink keeps it,needs an enemy creature (85%)
+Knight Luminary,{3}{W},warp,2.0,1.63,1.63,1.61,3.24,1.62,1.3,True,0.0,0.0,exiled at end step (recast later); blink keeps it,
+Soul of Migration,{5}{W}{W},evoke,4.0,2.47,2.47,3.61,6.08,1.52,0.62,True,0.0,0.0,sacrificed on entry; blink in response keeps it,
+Mournwhelk,{6}{B},evoke,4.0,3.0,3.0,3.04,6.04,1.51,0.75,True,0.0,0.0,sacrificed on entry; blink in response keeps it,
+Woodcaller Automaton,{10},prototype,4.0,1.0,0.0,5.09,5.09,1.27,1.01,True,0.0,0.0,small 3/3; blink returns the full card,"trigger needs the card to be CAST (e.g. 'if {W}{W} was spent'): blink re-trigger gets nothing, blink only saves the body"
+Combat Thresher,{7},prototype,3.0,1.78,1.78,2.03,3.81,1.27,1.28,True,0.0,0.0,small 1/1; blink returns the full card,
+Archfiend of Sorrows,{5}{B}{B},unearth,5.0,1.78,1.78,4.4,6.18,1.24,0.51,True,0.0,0.0,from graveyard; exiled at end step; blink keeps it,
+Scrapwork Cohort,{4},unearth,3.0,1.63,1.63,1.77,3.4,1.13,0.65,True,0.0,0.0,from graveyard; exiled at end step; blink keeps it,
+Weftblade Enhancer,{5}{W},warp,3.0,0.68,0.68,2.42,3.1,1.03,0.59,True,0.0,0.0,exiled at end step (recast later); blink keeps it,
+Rayblade Trooper,{2}{W},warp,2.0,0.68,0.68,1.37,2.05,1.02,0.8,True,0.0,0.0,exiled at end step (recast later); blink keeps it,
+Spotter Thopter,{8},prototype,4.0,1.68,1.68,2.04,3.72,0.93,1.2,True,0.0,0.0,small 2/3; blink returns the full card,
+Nightdrinker Moroii,{3}{B},face-down,3.0,1.0,1.0,1.71,2.71,0.9,0.67,True,0.0,0.0,face-down 2/2 for {3}; blink returns it face up and the ETB triggers,
+Boulderbranch Golem,{7},prototype,4.0,1.0,1.0,2.57,3.57,0.89,1.01,True,0.0,0.0,small 3/3; blink returns the full card,
+Arcane Proxy,{7},prototype,3.0,2.77,0.0,2.03,2.03,0.68,1.44,True,0.0,0.0,small 2/1; blink returns the full card,"trigger needs the card to be CAST (e.g. 'if {W}{W} was spent'): blink re-trigger gets nothing, blink only saves the body"

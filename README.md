@@ -238,3 +238,26 @@ Saved models: `output/models/synergy_ranker.txt` and `synergy_prob.txt` (`src/15
 well as the models do. The models add value mainly on **new and unplayed cards**, where popularity knows nothing.
 That's still hard: about 6× better than random, but a top-10 shortlist catches only about 1 in 12 of the cards that
 end up in the deck.
+
+---
+
+# Esper Blink study (Modern): mana value of ETB triggers
+
+What is each Modern enters-the-battlefield trigger worth, and how does that compare with the cheapest way to cast
+the card (warp, impending, evoke, ...)? Full write-up: **`output/blink/REPORT.md`**.
+
+* **Effect prices** come from instants and sorceries that do only that one thing (`src/33_pure_spell_anchors.py`).
+  Examples: Divination and Concentrate give 1.15 mana per card; Murder gives 2.85 for "destroy target creature";
+  Raise Dead gives 1–3 for regrowth. Whole-pool regressions on sorceries and on creatures, a 25th-percentile
+  frontier fit and a tree ablation are cross-checks (`src/31_effect_prices.py`). The parser lives in
+  `src/blink_atoms.py`.
+* **Blink context** (`src/32_blink_value.py`):
+  * Riddler's chance of drawing 2, and Overlord's hit rate measured from 64 real Esper Blink decklists
+  * which triggers never re-fire on a blink (cast-only, kicker/X, from-graveyard)
+  * leaves-the-battlefield costs
+  * which blinkers can reach which cards: Ephemerate can't target an impending Overlord
+* **Finding:** built without any play data, the ranking puts Solitude, Quantum Riddler and Overlord of the
+  Balemurk on top, which are the deck's real core. 60–70% of what one blink adds to Riddler and Overlord is
+  turning the 2-mana mode into the full 5-drop body, so the search should be for cheap modes with big bodies.
+  Candidates: Overlord of the Floodpits and Overlord of the Mistmoors, Starfield Shepherd, Mulldrifter. Traps:
+  the Lorwyn Eclipsed Incarnations, whose triggers need the card to be cast.

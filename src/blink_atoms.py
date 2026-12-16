@@ -62,8 +62,8 @@ def g(i, default=1):
 
 ATOMS = [
     # card flow
-    ("loot",           r"\bdraws? (?:a|one|two|three|\w+) cards?,? then discards? (a|one|two|three) cards?", g(1)),
-    ("rummage",        r"\bdiscards? (a|one|two|three|up to two|up to three|any number of) cards?(?:,| and)? (?:then|if you do,) draws? (?:a|one|two|three|that many) cards?", lambda m: num(m.group(1).replace("up to ", "").replace("any number of", "two"))),
+    ("loot",           r"\bdraws? (a|one|two|three|\w+) cards?,? (?:and |then )?(?:then )?discards? (a|one|two|three) cards?", lambda m: (num(m.group(1)), num(m.group(2)))),
+    ("rummage",        r"\bdiscards? (a|one|two|three|up to two|up to three|any number of) cards?(?:,| and)? (?:then|if you do,) draws? (a|one|two|three|that many) cards?", lambda m: (num(m.group(2).replace("that many", m.group(1).replace("up to ", "").replace("any number of", "two"))), num(m.group(1).replace("up to ", "").replace("any number of", "two")))),
     ("draw",           r"\b(?<!opponent )(?<!each player )draws? (a|an|one|two|three|four|five|six|seven|x|\d+) (?:additional )?cards?", g(1)),
     ("draw_each_player", r"\beach player draws (a|one|two|three) cards?", g(1)),
     ("discard_self",   r"\b(?<!opponent )(?<!player )discards? (a|one|two|three) cards?(?! from)", g(1)),
@@ -105,7 +105,7 @@ ATOMS = [
     ("tuck_spell",     r"choose up to one target creature spell or planeswalker spell\. its owner puts it", lambda m: 1),
     ("tap_down",       r"tap (?:up to (\w+) )?target (?:\w+ )?(?:creatures?|permanents?|artifacts? or creatures?)", g(1)),
     ("stun",           r"put (?:a|two) stun counters? on|(?:doesn't|don't) untap during (?:its|their) controllers?'? ?s?'? next untap steps?", lambda m: 1),
-    ("minus_pt",       r"(?:(?:up to one )?target creature(?: an opponent controls| you don't control)? )?gets? -(\d+|x)/-(?:\d+|x)(?: until end of turn)?", g(1)),
+    ("minus_pt",       r"(?:(?:up to one )?target creature(?: an opponent controls| you don't control)? )?gets? -(\d+|x)/-(?:[1-9]\d*|x)(?: until end of turn)?", g(1)),
     ("fight",          r"\bfights? (?:target|up to one target|another target)", lambda m: 1),
     ("gain_control",   r"gain control of (?:target|up to one target)", lambda m: 1),
     # damage / life
@@ -117,7 +117,7 @@ ATOMS = [
     ("opp_lifegain",   r"(?:its|that creature's|that permanent's|their) controller gains (?:\d+ )?life", lambda m: 1),
     ("flicker",        r"exile (?:up to (?:one|two) )?(?:another|other|up to one other)? ?target (?:nontoken |non-\w+ |non\w+ )?(?:creature|permanent|nonland permanent|artifact or creature|creatures|permanents|artifact|creature or artifact)[^.]*?(?:\. |, then )(?:at the beginning of (?:the|your) next end step, )?return (?:that card|it|those cards|that creature|them|the exiled card)", lambda m: 1),
     ("lifegain",       r"(?<!opponent )\bgains? (\d+|x) life", g(1)),
-    ("life_loss_self", r"(?:^|\. |and |, )you lose (\d+) life", g(1)),
+    ("life_loss_self", r"(?:^|\. |and |, )(?:you )?lose (\d+) life", g(1)),
     ("each_player_loses", r"each player loses (\d+) life", g(1)),
     ("cant_block",     r"target creature can't block this turn|target creature an opponent controls can't block", lambda m: 1),
     ("lander",         r"create (a|two) (?:tapped )?lander tokens?", g(1)),
@@ -164,24 +164,41 @@ def atoms(text):
                 continue
             try: v = f(m)
             except Exception: v = 1
-            out[name] = out.get(name, 0) + v
+            if isinstance(v, tuple):
+                o = out.get(name, (0, 0)); out[name] = (o[0] + v[0], o[1] + v[1])
+            else:
+                out[name] = out.get(name, 0) + v
             spans.append((m.start(), m.end()))
             if name.startswith(("destroy_creature", "exile_creature", "dmg_creature")) and RESTRICT_WORDS.search(text[m.start():m.end() + 60]):
                 out["removal_restricted"] = 1
+            if name in ("destroy_creature", "exile_creature") and m.lastindex and m.group(1) and m.group(1).strip() not in ("another", "other", "up to one"):
+                out["removal_restricted"] = 1     # "target black creature", "target Human creature", "target tapped creature"
+            if name in ("destroy_creature", "exile_creature", "bounce_creature", "bounce_perm", "removal_perm", "removal_artench", "tap_down") \
+                    and re.search(r"(?:up to )?(two|three) (?:other )?target", text[max(0, m.start() - 5):m.end()]):
+                out[name] = out.get(name, 0) + num(re.search(r"(two|three) (?:other )?target", text[max(0, m.start() - 5):m.end()]).group(1)) - 1
     # whose effect is it? look back to the start of the sentence
     OPP = re.compile(r"(target|each) opponent|target player|defending player|that player|its controller|their choice")
-    for m in re.finditer(r"\b(discards?|mills?|gains?) (a|an|one|two|three|four|\d+) (cards?|life)", text):
+    for m in re.finditer(r"\b(discards?|mills?|gains?|draws?) (a|an|one|two|three|four|\d+) (cards?|life)", text):
         pre = text[max(text.rfind(". ", 0, m.start()), 0):m.start()]
         if OPP.search(pre) and not re.search(r"\byou\b", pre[OPP.search(pre).end():]):
-            src = {"discard": "discard_self", "mill": "mill_self", "gain": "lifegain"}[m.group(1).rstrip("s")]
-            dst = {"discard_self": "discard_opp", "mill_self": "mill_opp", "lifegain": "opp_lifegain"}[src]
+            src = {"discard": "discard_self", "mill": "mill_self", "gain": "lifegain", "draw": "draw"}[m.group(1).rstrip("s")]
+            dst = {"discard_self": "discard_opp", "mill_self": "mill_opp", "lifegain": "opp_lifegain", "draw": "opp_draw"}[src]
             if src in out:
                 out[src] -= num(m.group(2)) if src != "lifegain" else num(m.group(2))
                 if out[src] <= 0: out.pop(src)
                 out[dst] = out.get(dst, 0) + (num(m.group(2)) if dst != "opp_lifegain" else 1)
+    mb = re.search(r"put (a|one|two|three) cards? from your hand on top", text)    # Brainstorm-style give-back
+    if mb and "draw" in out: out["draw"] = max(out["draw"] - num(mb.group(1)), 1)
+    for k in ("loot", "rummage"):             # split into its parts: draw N + discard M
+        if k in out and isinstance(out[k], tuple):
+            dn, dm = out.pop(k)
+            out["_draw"] = out.get("_draw", 0) + dn; out["_discard"] = out.get("_discard", 0) + dm
     for k, vs in SUPPRESS.items():
         if k in out:
             for v in vs: out.pop(v, None)
+    if "_draw" in out:
+        out.pop("draw", None); out.pop("discard_self", None)
+        out["draw"] = out.pop("_draw"); out["discard_self"] = out.pop("_discard")
     if re.search(r"(?<!controller )\byou gain life equal to", text): out["lifegain"] = out.get("lifegain", 0) + 2
     # coverage: matched characters / meaningful characters
     covered = sum(b - a for a, b in merge(spans))
@@ -199,7 +216,7 @@ def merge(spans):
 
 # ---------------------------------------------------------------- card parsing
 SELF_REF = r"(?:name|this (?:creature|enchantment|artifact|permanent|land|vehicle|aura|equipment|siege|spacecraft|class|case|saga|planeswalker|battle))"
-ETB_RX = re.compile(r"^when(?:ever)? " + SELF_REF + r"(?: or another [^,]*?)? (?:enters|is turned face up(?: or enters)?)(?P<rest>[^,]*),\s*(?P<eff>.*)$")
+ETB_RX = re.compile(r"^when(?:ever)? " + SELF_REF + r"(?: or another [^,]*?)? (?:enters|is turned face up or enters)(?P<rest>[^,]*),\s*(?P<eff>.*)$")
 ETB_OR_ATTACK = re.compile(r"enters or attacks|attacks or enters")
 REMINDER = re.compile(r"\([^)]*\)")
 
@@ -238,8 +255,8 @@ def parse_card(r):
     res = {"etb": {}, "spell": {}, "other": {"n_activated": 0, "n_trigger": 0, "n_static": 0, "drawback": 0,
            "leaves_downside": 0, "other_atoms_value_lines": 0, "attack_trigger": 0, "death_trigger": 0},
            "alt": {}, "flags": {"has_etb": 0, "etb_or_attack": 0, "etb_needs_cast": 0, "etb_kicked_only": 0,
-           "etb_conditional": 0, "etb_symmetric": 0, "etb_sacrifice_self": 0, "etb_lines": []},
-           "coverage": 1.0, "etb_text": "", "spell_text": ""}
+           "etb_conditional": 0, "etb_symmetric": 0, "etb_sacrifice_self": 0, "etb_pay": 0, "etb_x": 0, "etb_lines": []},
+           "coverage": 1.0, "etb_text": "", "spell_text": "", "ltb_text": ""}
     is_spell = "instant" in tl or "sorcery" in tl
     covs = []
     last = None   # "etb" / "spell" / None : which ability a "•" mode line belongs to
@@ -260,6 +277,10 @@ def parse_card(r):
         if hit_alt: continue
         if re.match(r"^(kicker|multikicker|flashback|buyback|cycling|\w+cycling|madness|channel|ninjutsu|overload|retrace|jump-start|cleave|harmonize|entwine|replicate|splice|offspring|squad|casualty|bargain|gift|spree|suspend|level up|equip|crew|reconfigure|craft|saddle|station|fuse|aftermath|escape|eternalize|embalm|encore|scavenge|transmute|forecast|outlast|exhaust|enlist|backup|mobilize|reinforce|bloodrush)\b", l):
             res["other"]["n_activated"] += 1; continue
+        ma = re.match(r"^as an additional cost to cast (?:this spell|name), (?:(?:waterbend|pay) \{(\d+)\}|(.*))", l)
+        if ma:
+            res["additional_cost"] = int(ma.group(1)) if ma.group(1) else -1   # -1: costs a card/creature/other resource
+            continue
         if KW_LINE.match(l) or l in ("flash", "flying"):
             continue
         if is_spell:
@@ -276,11 +297,21 @@ def parse_card(r):
             if ETB_OR_ATTACK.search(l): f["etb_or_attack"] = 1
             if re.match(r"\s*or dies", rest): res["other"]["death_trigger"] = 1
             if re.match(r"^if (?:you cast it|it was cast|name was cast|you cast name)", eff): f["etb_needs_cast"] = 1
-            if re.match(r"^if (?:it|name) was (?:kicked|bargained|bargained or kicked)|^if (?:its|the) (?:kicker|gift) cost was paid|^if (?:the )?gift was promised|^if (?:its )?(?:offspring|squad|blitz|dash) cost was paid|^if (?:it|name) was cast for its", eff): f["etb_kicked_only"] = 1
+            if re.match(r"\s*from (?:your|a) (?:graveyard|library|hand|exile)", rest): f["etb_needs_cast"] = 1   # "enters from your graveyard"
+            if re.match(r"^if (?:\{[^}]+\})+ was spent to cast (?:it|name)|^if (?:it|name) was (?:cast|foretold|plotted|warped|evoked)|^if (?:its|the) (?:\w+ )?cost was paid", eff):
+                f["etb_needs_cast"] = 1       # Lorwyn Eclipsed Incarnations: "if {W}{W} was spent to cast it" -> nothing on a blink
+            if re.search(r"\bif (?:an opponent|you control|you have|you've|a creature died|you attacked|it's your)", eff): f["etb_conditional"] = 1
+            if re.match(r"^if (?:it|name|he|she|they) (?:entered from|was cast from)|^if you cast (?:it|name|him|her) from|you cast it from your graveyard", eff): f["etb_needs_cast"] = 1
+            if re.match(r"^if (?:it|name|he|she|they) (?:was|were) (?:kicked|bargained|bargained or kicked)|^if (?:its|the) (?:kicker|gift) cost was paid|^if (?:the )?gift was promised|^if (?:its )?(?:offspring|squad|blitz|dash) cost was paid|^if (?:it|name) was cast for its", eff): f["etb_kicked_only"] = 1
             elif eff.startswith("if "): f["etb_conditional"] = 1
             if re.match(r"^sacrifice (?:it|name)", eff) or re.search(r"sacrifice (?:it|name) unless", eff): f["etb_sacrifice_self"] = 1
             if re.search(r"\beach player\b", eff): f["etb_symmetric"] = 1
-            a, c = atoms(eff); covs.append(c)
+            # "if <origin>, draw two cards instead": the upgrade doesn't happen on a blink -> drop it
+            eff_core = re.sub(r"(?:^|(?<=\. ))if [^.]*instead\.", "", eff).strip() or eff
+            mpay = re.search(r"you may pay (\{[^ .]*\})", eff_core)
+            if mpay: f["etb_pay"] = mana_value(mpay.group(1))[0]
+            if re.search(r"\bx\b", eff_core) and "{X}" in (r.get("mana_cost") or ""): f["etb_x"] = 1
+            a, c = atoms(eff_core); covs.append(c)
             for k, v in a.items(): res["etb"][k] = res["etb"].get(k, 0) + v
             res["etb_text"] += eff + " "
             mm = re.search(r"choose (one|two|three|up to one|one or both|one or more|any number)", eff)
@@ -288,7 +319,9 @@ def parse_card(r):
             if f["etb_or_attack"]: res["other"]["attack_trigger"] = 1
             continue
         o = res["other"]
-        if re.search(r"when(?:ever)? name leaves the battlefield", l): o["leaves_downside"] = 1; o["n_trigger"] += 1; continue
+        if re.search(r"when(?:ever)? name leaves the battlefield", l):
+            o["leaves_downside"] = 1; o["n_trigger"] += 1
+            res["ltb_text"] += l.split(",", 1)[-1].strip() + " "; continue
         if re.match(r"^(when|whenever|at the beginning|at end)", l):
             o["n_trigger"] += 1
             if re.search(r"name attacks", l): o["attack_trigger"] = 1

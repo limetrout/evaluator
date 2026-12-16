@@ -57,9 +57,10 @@ def row_features(r, p, kind):
     f[era(y)] = 1; f["rar_" + str(r["rarity"])] = 1
     mv, pips = mana_value(r["mana_cost"])
     f["n_colors"] = len(r["colors"]) if r["colors"] is not None else 0
-    f["pip_share"] = pips / max(mv, 1); f["colorless"] = int(f["n_colors"] == 0)
+    # (no pip counts: they are computed from the mana cost itself and would leak the answer)
     if kind == "spell":
         f["instant"] = int("Instant" in r["type_line"])
+        if p["other"]["n_activated"]: f["o_extra_mode"] = min(p["other"]["n_activated"], 2)   # flashback, cycling, buyback ...
         f.update(atom_feats(p["spell"], "a_"))
     else:
         b = p["body"]
@@ -89,6 +90,10 @@ def build(kind):
         if kind == "creature" and "Creature" not in tl: continue
         modal = bool(p["etb_modes"] or p["spell_modes"])
         clean_ = p["coverage"] >= 0.6 and not modal
+        # printed cost doesn't describe the effect: suspend (cost 0), kicker / spree / storm / overload, "for each" scaling
+        if r["cmc"] == 0 or re.search(r"\bfor each\b|kicked|kicker|spree|\bstorm\b|suspend|overload|entwine|cleave|equal to the number|\bx\b", p["text"]):
+            clean_ = False
+        if kind == "spell": clean_ = clean_ and p["coverage"] >= 0.75
         if kind == "creature":   # creature training: every ability line must be ETB, keyword or simple
             clean_ = clean_ and (p["other"]["n_activated"] + p["other"]["n_trigger"] + p["other"]["n_static"]) <= 1
         rows.append(row_features(r, p, kind))

@@ -1,0 +1,100 @@
+====================================================================================================
+1. WHERE THE VALUE COMES FROM (mana-equivalents)
+====================================================================================================
+
+Quantum Riddler: cast via warp for 2.00
+   trigger on cast 2.12 | body you keep without a blink 0.89 | cast value / cost 1.79
+   one blink adds 6.58 = re-trigger 2.12 + body conversion 4.46 (68% of the blink's value is the body)
+   full body worth 5.92 mana; context: draws 2 instead of 1 30% of the time (+0.34)
+
+Overlord of the Balemurk: cast via impending for 2.00
+   trigger on cast 2.29 | body you keep without a blink 1.78 | cast value / cost 2.03
+   one blink adds 5.59 = re-trigger 2.29 + body conversion 3.30 (59% of the blink's value is the body)
+   full body worth 5.08 mana; context: finds a creature card 90% of the time
+
+Solitude: cast via evoke(pitch) for 1.15
+   trigger on cast 3.70 | body you keep without a blink 0.00 | cast value / cost 3.22
+   one blink adds 6.61 = re-trigger 3.70 + body conversion 2.91 (44% of the blink's value is the body)
+   full body worth 2.91 mana; context: needs an enemy creature (85%)
+
+Overlord of the Mistmoors: cast via impending for 4.00
+   trigger on cast 3.30 | body you keep without a blink 2.13 | cast value / cost 1.36
+   one blink adds 7.26 = re-trigger 3.30 + body conversion 3.96 (55% of the blink's value is the body)
+   full body worth 6.09 mana; context: -
+
+Starfield Shepherd: cast via warp for 2.00
+   trigger on cast 2.42 | body you keep without a blink 0.48 | cast value / cost 1.74
+   one blink adds 4.57 = re-trigger 2.42 + body conversion 2.15 (47% of the blink's value is the body)
+   full body worth 3.19 mana; context: -
+
+Mulldrifter: cast via evoke for 3.00
+   trigger on cast 2.92 | body you keep without a blink 0.00 | cast value / cost 0.98
+   one blink adds 5.58 = re-trigger 2.92 + body conversion 2.66 (48% of the blink's value is the body)
+   full body worth 2.66 mana; context: -
+
+====================================================================================================
+2. SENSITIVITY
+====================================================================================================
+
+Quantum Riddler trigger value by chance of holding <=1 card when the draw resolves:
+   p=0.00: trigger 1.78 mana (1.00 cards)   cast ratio at warp 1.62   one-blink gain 6.24
+   p=0.15: trigger 1.95 mana (1.15 cards)   cast ratio at warp 1.71   one-blink gain 6.41
+   p=0.30: trigger 2.12 mana (1.30 cards)   cast ratio at warp 1.79   one-blink gain 6.58
+   p=0.50: trigger 2.35 mana (1.50 cards)   cast ratio at warp 1.91   one-blink gain 6.81
+   p=0.70: trigger 2.58 mana (1.70 cards)   cast ratio at warp 2.02   one-blink gain 7.04
+   p=1.00: trigger 2.92 mana (2.00 cards)   cast ratio at warp 2.19   one-blink gain 7.38
+   (the static also upgrades your draw steps while Riddler stays: worth about p x 1.15 mana per turn on top)
+
+Overlord of the Balemurk: chance mill-4 + graveyard has a returnable creature/planeswalker card
+   creature cards in 60 | empty graveyard | 25% chance one is already there | 50%
+                     12 | 53%            | 65%                           | 76%
+                     16 | 63%            | 73%                           | 82%
+                     20 | 72%            | 79%                           | 86%
+                     24 | 81%            | 86%                           | 91%
+   (blink decks in the data average 28.0 creature/planeswalker cards including MDFCs like Witch Enchanter)
+
+====================================================================================================
+3. CHEAP MODE -> FULL BODY: what one blink converts, Esper-castable
+====================================================================================================
+                     name     mana_cost cheapest_mode  cheapest_cost  etb_ev  blink_retrigger  body_converted  one_blink_gain  blink_gain_per_mana  cast_ratio  ephemerate_ok  blink_deck_play  modern_play
+                 Solitude     {3}{W}{W}  evoke(pitch)           1.15    3.70             3.70            2.91            6.61                 5.75        3.22           True            1.000        0.158
+                 Subtlety     {2}{U}{U}  evoke(pitch)           1.15    0.35             0.35            3.85            4.20                 3.65        0.30           True            0.047        0.090
+          Quantum Riddler     {3}{U}{U}          warp           2.00    2.12             2.12            4.46            6.58                 3.29        1.79           True            0.859        0.154
+                 Wispmare        {2}{W}         evoke           1.00    0.47             0.47            2.59            3.06                 3.06        0.47           True            0.000        0.000
+              Wistfulness {3}{G/U}{G/U}         evoke           2.00    2.00             0.00            5.61            5.61                 2.80        1.00           True            0.000        0.039
+ Overlord of the Balemurk     {3}{B}{B}     impending           2.00    2.29             2.29            3.30            5.59                 2.80        2.03          False            0.781        0.032
+  Haliya, Guided by Light        {2}{W}          warp           1.00    0.50             0.50            2.23            2.73                 2.73        1.57           True            0.047        0.029
+                   Deceit {4}{U/B}{U/B}         evoke           2.00    1.00             0.00            5.08            5.08                 2.54        0.50           True            0.000        0.000
+       Starfield Shepherd     {3}{W}{W}          warp           2.00    2.42             2.42            2.15            4.57                 2.28        1.74           True            0.078        0.011
+         Starbreach Whale        {4}{U}          warp           2.00    0.80             0.80            3.36            4.16                 2.08        1.03           True            0.000        0.000
+                Emptiness {4}{W/B}{W/B}         evoke           2.00    2.35             0.00            4.00            4.00                 2.00        1.18           True            0.000        0.000
+              Aethersnipe        {5}{U}         evoke           3.00    1.76             1.76            4.06            5.82                 1.94        0.59           True            0.000        0.000
+Overlord of the Floodpits     {3}{U}{U}     impending           3.00    2.66             2.66            3.09            5.75                 1.92        1.44          False            0.000        0.001
+   First-Sphere Gargantua     {4}{B}{B}       unearth           3.00    1.78             1.78            3.90            5.68                 1.89        0.82           True            0.000        0.000
+              Mulldrifter        {4}{U}         evoke           3.00    2.92             2.92            2.66            5.58                 1.86        0.98           True            0.000        0.000
+Overlord of the Mistmoors     {5}{W}{W}     impending           4.00    3.30             3.30            3.96            7.26                 1.82        1.36          False            0.000        0.000
+                Catharsis {4}{R/W}{R/W}         evoke           2.00    2.47             0.00            3.52            3.52                 1.76        1.23           True            0.000        0.000
+               Mechanozoa     {4}{U}{U}          warp           3.00    1.29             1.29            3.74            5.03                 1.68        0.88           True            0.000        0.000
+          Knight Luminary        {3}{W}          warp           2.00    1.63             1.63            1.61            3.24                 1.62        1.30           True            0.000        0.000
+        Soul of Migration     {5}{W}{W}         evoke           4.00    2.47             2.47            3.61            6.08                 1.52        0.62           True            0.000        0.000
+               Mournwhelk        {6}{B}         evoke           4.00    3.00             3.00            3.04            6.04                 1.51        0.75           True            0.000        0.000
+     Woodcaller Automaton          {10}     prototype           4.00    1.00             0.00            5.09            5.09                 1.27        1.01           True            0.000        0.000
+          Combat Thresher           {7}     prototype           3.00    1.78             1.78            2.03            3.81                 1.27        1.28           True            0.000        0.000
+     Archfiend of Sorrows     {5}{B}{B}       unearth           5.00    1.78             1.78            4.40            6.18                 1.24        0.51           True            0.000        0.000
+         Scrapwork Cohort           {4}       unearth           3.00    1.63             1.63            1.77            3.40                 1.13        0.65           True            0.000        0.000
+       Weftblade Enhancer        {5}{W}          warp           3.00    0.68             0.68            2.42            3.10                 1.03        0.59           True            0.000        0.000
+         Rayblade Trooper        {2}{W}          warp           2.00    0.68             0.68            1.37            2.05                 1.02        0.80           True            0.000        0.000
+          Spotter Thopter           {8}     prototype           4.00    1.68             1.68            2.04            3.72                 0.93        1.20           True            0.000        0.000
+      Nightdrinker Moroii        {3}{B}     face-down           3.00    1.00             1.00            1.71            2.71                 0.90        0.67           True            0.000        0.000
+      Boulderbranch Golem           {7}     prototype           4.00    1.00             1.00            2.57            3.57                 0.89        1.01           True            0.000        0.000
+
+By mode (median over Esper-castable cards):
+               cheapest_cost  etb_ev  body_converted  blink_gain_per_mana
+cheapest_mode                                                            
+evoke                   2.00    2.35            3.61                 1.94
+evoke(pitch)            1.15    2.02            3.38                 4.70
+face-down               3.00    1.00            1.71                 0.90
+impending               3.00    2.66            3.30                 1.92
+prototype               4.00    1.68            2.04                 0.93
+unearth                 3.00    1.78            3.90                 1.24
+warp                    2.00    1.04            2.33                 1.88
