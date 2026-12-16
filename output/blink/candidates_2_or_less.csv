@@ -1,0 +1,574 @@
+name,mana_cost,color_fit,role,cheapest_mode,cheapest_cost,etb_ev,blink_retrigger,full_body,cast_ratio,one_blink_gain,blink_efficiency,ephemerate_ok,modern_play,list_share,flattered,trap,context,etb_text
+Solitude,{3}{W}{W},,,evoke(pitch),1.15,3.7,3.7,2.91,3.22,6.61,3.89,True,0.158,1.0,,False,needs an enemy creature (85%),exile up to one other target creature. that creature's controller gains life equal to its power.
+Quantum Riddler,{3}{U}{U},,,warp,2.0,2.12,2.12,5.92,1.79,6.58,2.9,True,0.154,0.859375,,False,draws 2 instead of 1 30% of the time (+0.34),draw a card.
+Overlord of the Balemurk,{3}{B}{B},,,impending,2.0,2.29,2.29,5.08,2.03,5.59,2.76,False,0.032,0.78125,,False,finds a creature card 90% of the time,"mill four cards, then you may return a non-avatar creature card or a planeswalker card from your graveyard to your hand."
+Endurance,{1}{G}{G},pitch G,disruption,evoke(pitch),1.15,1.49,1.49,3.74,1.3,5.23,2.54,True,0.064,0.0,False,False,,up to one target player puts all the cards from their graveyard on the bottom of their library in a random order.
+Starfield Shepherd,{3}{W}{W},esper,card advantage,warp,2.0,2.42,2.42,3.19,1.74,4.57,2.3,True,0.011,0.078125,False,False,,"search your library for a basic plains card or a creature card with mana value 1 or less, reveal it, put it into your hand, then shuffle."
+Cenote Scout,{G},splash G,card advantage,hardcast,1.0,2.33,2.33,1.01,3.33,2.33,2.26,True,0.0,0.0,True,False,,it explores.
+Charming Prince,{1}{W},esper,blinker,hardcast,2.0,2.78,2.78,2.02,2.4,2.78,2.16,True,0.0,0.0,False,False,,choose one — • scry 2. • you gain 3 life. • exile another target creature you own. return it to the battlefield under your control at the beginning of the next end step.
+Overwhelmed Apprentice,{U},esper,other,hardcast,1.0,1.96,1.96,1.48,3.44,1.96,2.16,True,0.0,0.0,True,False,,each opponent mills two cards. then you scry 2.
+Wistfulness,{3}{G/U}{G/U},,,evoke,2.0,1.68,0.0,5.61,0.84,5.61,2.08,True,0.039,0.0,,True,"needs an artifact/enchantment (55%) ; trigger needs the card to be CAST (e.g. 'if {W}{W} was spent'): blink re-trigger gets nothing, blink only saves the body","if {g}{g} was spent to cast it, exile target artifact or enchantment an opponent controls. if {u}{u} was spent to cast it, draw two cards, then discard a card."
+Triceraton Commander,{X}{X}{W}{W},,,hardcast,2.0,4.13,0.0,2.92,3.53,0.0,2.02,True,0.0,0.0,,True,trigger depends on kicker / X: a blink re-trigger gets nothing,create x 2/2 white dinosaur soldier creature tokens.
+Germinating Wurm,{4}{G},splash G,other,warp,2.0,1.0,1.0,5.08,1.17,4.74,2.02,True,0.0,0.0,True,False,,you gain 2 life.
+Vibrance,{3}{R/G}{R/G},,,evoke,2.0,2.93,0.0,4.06,1.46,4.06,2.0,True,0.002,0.0,,True,"trigger needs the card to be CAST (e.g. 'if {W}{W} was spent'): blink re-trigger gets nothing, blink only saves the body","if {r}{r} was spent to cast it, name deals 3 damage to any target. if {g}{g} was spent to cast it, search your library for a land card, reveal it, put it into your hand, then shuffle. you gain 2 life."
+Raffine's Informant,{1}{W},esper,card advantage,hardcast,2.0,2.73,2.73,1.54,2.14,2.73,2.0,True,0.0,0.0,False,False,,it connives.
+Arboreal Grazer,{G},splash G,mana,hardcast,1.0,1.77,1.77,1.47,3.24,1.77,2.0,True,0.058,0.0,True,False,,you may put a land card from your hand onto the battlefield tapped.
+Mardu Devotee,{W},esper,card advantage,hardcast,1.0,1.68,1.68,1.63,3.31,1.68,2.0,True,0.0,0.0,True,False,,scry 2.
+Faerie Seer,{U},esper,card advantage,hardcast,1.0,1.68,1.68,1.64,3.32,1.68,2.0,True,0.0,0.0,True,False,,scry 2.
+Red Room Recruit,{1}{B},esper,card advantage,hardcast,2.0,2.73,2.73,1.48,2.11,2.73,1.98,True,0.0,0.0,False,False,,it connives.
+Mob Lookout,{1}{U/B},esper,card advantage,hardcast,2.0,2.73,2.73,1.42,2.08,2.73,1.97,True,0.0,0.0,False,False,,target creature you control connives.
+Courier of Comestibles,{1}{G},splash G,card advantage,hardcast,2.0,2.58,2.58,1.48,2.03,2.58,1.9,True,0.0,0.0,False,False,,"you may search your library for a food card, reveal it, put it into your hand, then shuffle. if you don't put a card into your hand this way, create a food token."
+"Cloud, Midgar Mercenary",{W}{W},esper,card advantage,hardcast,2.0,2.42,2.42,1.81,2.12,2.42,1.9,True,0.0,0.0,False,False,,"search your library for an equipment card, reveal it, put it into your hand, then shuffle."
+Twists and Turns // Mycoid Maze,{G},splash G,card advantage,hardcast,1.0,2.33,2.33,0.0,2.33,2.33,1.86,False,0.0,0.0,True,False,,target creature you control explores.
+Stoneforge Mystic,{1}{W},esper,card advantage,hardcast,2.0,2.42,2.42,1.63,2.03,2.42,1.85,True,0.002,0.0,False,False,,"you may search your library for an equipment card, reveal it, put it into your hand, then shuffle."
+Glint-Nest Crane,{1}{U},esper,card advantage,hardcast,2.0,1.92,1.92,2.6,2.26,1.92,1.84,True,0.0,0.0,True,False,,look at the top four cards of your library. you may reveal an artifact card from among them and put it into your hand. put the rest on the bottom of your library in any order.
+Elvish Pioneer,{G},splash G,mana,hardcast,1.0,1.77,1.77,1.01,2.77,1.77,1.82,True,0.0,0.0,True,False,,you may put a basic land card from your hand onto the battlefield tapped.
+Emptiness,{4}{W/B}{W/B},,,evoke,2.0,2.35,0.0,4.0,1.18,4.0,1.82,True,0.0,0.0,,True,"finds a creature card 60% of the time ; trigger needs the card to be CAST (e.g. 'if {W}{W} was spent'): blink re-trigger gets nothing, blink only saves the body","if {w}{w} was spent to cast it, return target creature card with mana value 3 or less from your graveyard to the battlefield. if {b}{b} was spent to cast it, put three -1/-1 counters on up to one target creature."
+Dark Matter Manipulator,{B},esper,card advantage,hardcast,1.0,1.37,1.37,1.75,3.12,1.37,1.8,True,0.113,0.0,False,False,,mill three cards.
+Healer of the Glade,{G},splash G,other,hardcast,1.0,1.5,1.5,1.48,2.98,1.5,1.79,True,0.0,0.0,True,False,,you gain 3 life.
+Starbreach Whale,{4}{U},esper,card advantage,warp,2.0,0.8,0.8,4.63,1.03,4.16,1.78,True,0.0,0.0,True,False,,surveil 2.
+Merfolk Branchwalker,{1}{G},splash G,card advantage,hardcast,2.0,2.33,2.33,1.54,1.94,2.33,1.77,True,0.0,0.0,True,False,,it explores.
+Ambitious Farmhand // Seasoned Cathar,{1}{W},esper,card advantage,hardcast,2.0,2.42,2.42,1.32,1.87,2.42,1.76,True,0.0,0.0,False,False,,"you may search your library for a basic plains card, reveal it, put it into your hand, then shuffle."
+Dáin's Company,{R}{W},splash R,card advantage,hardcast,2.0,1.92,1.92,2.29,2.11,1.92,1.76,True,0.0,0.0,True,False,,look at the top four cards of your library. you may reveal a dwarf or equipment card from among them and put it into your hand. put the rest on the bottom of your library in a random order.
+Seekers' Squire,{1}{B},esper,card advantage,hardcast,2.0,2.33,2.33,1.48,1.91,2.33,1.75,True,0.0,0.0,True,False,,it explores.
+River Herald Scout,{1}{U},esper,card advantage,hardcast,2.0,2.33,2.33,1.48,1.91,2.33,1.75,True,0.0,0.0,True,False,,it explores.
+Deceit,{4}{U/B}{U/B},,,evoke,2.0,1.0,0.0,5.08,0.5,5.08,1.74,True,0.0,0.0,,True,"trigger needs the card to be CAST (e.g. 'if {W}{W} was spent'): blink re-trigger gets nothing, blink only saves the body","if {u}{u} was spent to cast it, return up to one other target nonland permanent to its owner's hand. if {b}{b} was spent to cast it, target opponent reveals their hand. you choose a nonland card from it. that player disc"
+Ixalli's Diviner,{1}{G},splash G,card advantage,hardcast,2.0,2.33,2.33,1.42,1.88,2.33,1.74,True,0.0,0.0,True,False,,it explores.
+Volatile Stormdrake,{1}{U},esper,other,hardcast,2.0,1.18,1.18,3.71,2.45,1.18,1.74,True,0.0,0.0,False,False,,"exchange control of name and target creature an opponent controls. if you do, you get {e}{e}{e}{e}, then sacrifice that creature unless you pay an amount of {e} equal to its mana value."
+"Sygg, Wanderwine Wisdom // Sygg, Wanderbrine Shield",{1}{U},esper,card advantage,hardcast,2.0,1.78,1.78,2.56,2.17,1.78,1.74,True,0.0,0.0,False,False,,"wanderwine wisdom, target creature gains ""whenever name deals combat damage to a player or planeswalker, draw a card"" until end of turn."
+Briarhorn,{3}{G},splash G,board,evoke,2.0,1.42,1.42,3.21,0.71,4.64,1.73,True,0.0,0.0,True,False,,target creature gets +3/+3 until end of turn.
+"Haliya, Guided by Light",{2}{W},esper,other,warp,1.0,0.5,0.5,3.3,1.57,2.73,1.72,True,0.029,0.046875,True,False,,you gain 1 life.
+Horned Stoneseeker,{1}{R},splash R,mana,hardcast,2.0,1.8,1.8,2.4,2.1,1.8,1.72,True,0.0,0.0,False,False,,create a tapped powerstone token.
+Subtlety,{2}{U}{U},esper,disruption,evoke(pitch),1.15,0.35,0.35,3.85,0.3,4.2,1.72,True,0.09,0.046875,False,False,blinked at sorcery timing it rarely has a spell to hit (35%),choose up to one target creature spell or planeswalker spell. its owner puts it on their choice of the top or bottom of their library.
+Leonin Squire,{1}{W},esper,card advantage,hardcast,2.0,2.0,2.0,2.02,2.01,2.0,1.72,True,0.0,0.0,False,False,,return target artifact card with mana value 1 or less from your graveyard to your hand.
+Bandit's Talent,{1}{B},esper,disruption,hardcast,2.0,3.0,3.0,0.0,1.5,3.0,1.71,False,0.0,0.0,False,False,,each opponent discards two cards unless they discard a nonland card.
+Catharsis,{4}{R/W}{R/W},,,evoke,2.0,2.47,0.0,3.52,1.23,3.52,1.71,True,0.0,0.0,,True,"trigger needs the card to be CAST (e.g. 'if {W}{W} was spent'): blink re-trigger gets nothing, blink only saves the body","if {w}{w} was spent to cast it, create two 1/1 green and white kithkin creature tokens. if {r}{r} was spent to cast it, creatures you control get +1/+1 and gain haste until end of turn."
+Sunpearl Kirin,{1}{W},esper,card advantage,hardcast,2.0,1.78,1.78,2.35,2.06,1.78,1.69,True,0.0,0.0,False,False,,"return up to one other target nonland permanent you control to its owner's hand. if it was a token, draw a card."
+"Sarkhan, Dragon Ascendant",{1}{R},splash R,mana,hardcast,2.0,1.8,1.8,2.29,2.05,1.8,1.68,True,0.0,0.0,False,False,,"you may behold a dragon. if you do, create a treasure token."
+Gilded Goose,{G},splash G,other,hardcast,1.0,1.16,1.16,1.87,3.03,1.16,1.67,True,0.011,0.0,True,False,,create a food token.
+"Ajani, Nacatl Pariah // Ajani, Nacatl Avenger",{1}{W},esper,board,hardcast,2.0,2.05,2.05,1.75,1.9,2.05,1.67,True,0.094,0.015625,False,False,,create a 2/1 white cat warrior creature token.
+Disturbing Mirth,{B}{R},splash R,card advantage,hardcast,2.0,2.92,2.92,0.0,1.46,2.92,1.67,False,0.0,0.0,False,False,,"you may sacrifice another enchantment or creature. if you do, draw two cards."
+Knight Luminary,{3}{W},esper,board,warp,2.0,1.63,1.63,2.56,1.3,3.24,1.67,True,0.0,0.0,False,False,,create a 1/1 white human soldier creature token.
+Veteran Motorist,{R}{W},splash R,card advantage,hardcast,2.0,1.68,1.68,2.35,2.02,1.68,1.63,True,0.0,0.0,True,False,,scry 2.
+Pulsar Squadron Ace,{1}{W},esper,board,hardcast,2.0,2.11,2.11,1.48,1.8,2.11,1.63,True,0.0,0.0,True,False,,look at the top five cards of your library. you may reveal a spacecraft card from among them and put it into your hand. put the rest on the bottom of your library in a random order. if you didn't put a card into your han
+Augur of Bolas,{1}{U},esper,card advantage,hardcast,2.0,1.85,1.85,1.96,1.91,1.85,1.62,True,0.0,0.0,True,False,,look at the top three cards of your library. you may reveal an instant or sorcery card from among them and put it into your hand. put the rest on the bottom of your library in any order.
+"April O'Neil, Kunoichi Trainee",{1}{W},esper,card advantage,hardcast,2.0,1.68,1.68,2.29,1.99,1.68,1.62,True,0.0,0.0,True,False,,scry 2.
+Ice-Fang Coatl,{G}{U},splash G,card advantage,hardcast,2.0,1.78,1.78,2.08,1.93,1.78,1.61,True,0.003,0.0,False,False,,draw a card.
+Augury Owl,{1}{U},esper,card advantage,hardcast,2.0,2.0,2.0,1.64,1.82,2.0,1.61,True,0.0,0.0,True,False,,scry 3.
+Thieves' Guild Enforcer,{B},esper,other,hardcast,1.0,1.27,1.27,1.45,2.72,1.27,1.6,True,0.0,0.0,True,False,,each opponent mills two cards.
+"Casey Jones, Jury-Rig Justiciar",{1}{R},splash R,card advantage,hardcast,2.0,1.92,1.92,1.76,1.84,1.92,1.6,True,0.0,0.0,True,False,,look at the top four cards of your library. you may reveal an artifact card from among them and put it into your hand. put the rest on the bottom of your library in a random order.
+Cloudspire Coordinator,{R}{W},splash R,card advantage,hardcast,2.0,1.68,1.68,2.23,1.96,1.68,1.6,True,0.0,0.0,True,False,,scry 2.
+Cathedral Sanctifier,{W},esper,other,hardcast,1.0,1.5,1.5,1.01,2.51,1.5,1.6,True,0.0,0.0,True,False,,you gain 3 life.
+Terrapact Intimidator,{1}{R},splash R,board,hardcast,2.0,2.01,2.01,1.54,1.78,2.01,1.59,True,0.0,0.0,True,False,,"target opponent may have you create two lander tokens. if they don't, put two +1/+1 counters on name."
+Ingot Chewer,{4}{R},splash R,disruption,evoke,1.0,0.47,0.47,3.04,0.47,3.51,1.59,True,0.0,0.0,False,False,needs an artifact/enchantment (55%),destroy target artifact.
+Invasion of Pyrulea // Gargantuan Slabhorn,{G}{U},splash G,card advantage,hardcast,2.0,2.78,2.78,0.0,1.39,2.78,1.59,False,0.0,0.0,False,False,,"scry 3, then reveal the top card of your library. if it's a land or double-faced card, draw a card."
+Bloodrage Brawler,{1}{R},splash R,other,hardcast,2.0,1.0,1.0,3.58,2.29,1.0,1.59,True,0.0,0.0,False,False,,discard a card.
+Momentum Breaker,{1}{B},esper,removal,hardcast,2.0,2.77,2.77,0.0,1.38,2.77,1.58,False,0.0,0.015625,False,False,,each opponent sacrifices a creature or vehicle of their choice. each opponent who can't discards a card.
+Lone Missionary,{1}{W},esper,other,hardcast,2.0,2.0,2.0,1.54,1.77,2.0,1.58,True,0.0,0.0,True,False,,you gain 4 life.
+Silver Raven,{U},esper,card advantage,hardcast,1.0,1.14,1.14,1.64,2.78,1.14,1.57,True,0.0,0.0,True,False,,scry 1.
+Clay-Fired Bricks // Cosmium Kiln,{1}{W},esper,card advantage,hardcast,2.0,2.73,2.73,0.0,1.37,2.73,1.56,False,0.0,0.0,False,False,,"search your library for a basic plains card, reveal it, put it into your hand, then shuffle. you gain 2 life."
+Accursed Marauder,{1}{B},esper,removal,hardcast,2.0,1.92,1.92,1.54,1.73,1.92,1.54,True,0.001,0.0,False,False,symmetric (opponent gets it too),each player sacrifices a nontoken creature of their choice.
+Staunch Crewmate,{1}{U},esper,card advantage,hardcast,2.0,1.92,1.92,1.54,1.73,1.92,1.54,True,0.0,0.0,True,False,,look at the top four cards of your library. you may reveal an artifact or pirate card from among them and put it into your hand. put the rest on the bottom of your library in a random order.
+Seedship Broodtender,{B}{G},splash G,card advantage,hardcast,2.0,1.37,1.37,2.65,2.01,1.37,1.54,True,0.0,0.0,False,False,,mill three cards.
+South Pole Voyager,{1}{W},esper,card advantage,hardcast,2.0,1.68,1.68,2.02,1.85,1.68,1.54,True,0.0,0.0,False,False,,"you gain 1 life. if this is the second time this ability has resolved this turn, draw a card."
+Silhana Wayfinder,{1}{G},splash G,card advantage,hardcast,2.0,1.92,1.92,1.54,1.73,1.92,1.54,True,0.0,0.0,True,False,,look at the top four cards of your library. you may reveal a creature or land card from among them and put it on top of your library. put the rest on the bottom of your library in a random order.
+Bushy Bodyguard,{1}{G},splash G,board,hardcast,2.0,1.83,1.83,1.69,1.76,1.83,1.53,True,0.0,0.0,True,False,,"you may forage. if you do, put two +1/+1 counters on it."
+"Kalain, Reclusive Painter",{B}{R},splash R,mana,hardcast,2.0,1.8,1.8,1.75,1.78,1.8,1.53,True,0.0,0.0,False,False,,create a treasure token.
+Gnawing Vermin,{B},esper,other,hardcast,1.0,1.27,1.27,1.27,2.54,1.27,1.53,True,0.0,0.0,True,False,,target player mills two cards.
+Omenspeaker,{1}{U},esper,card advantage,hardcast,2.0,1.68,1.68,1.96,1.82,1.68,1.52,True,0.0,0.0,True,False,,scry 2.
+Wavesifter,{3}{G}{U},splash G,card advantage,evoke,2.0,1.04,1.04,3.19,0.52,4.24,1.51,True,0.0,0.0,False,False,,investigate twice.
+Faerie Miscreant,{U},esper,card advantage,hardcast,1.0,1.06,1.06,1.64,2.7,1.06,1.51,True,0.0,0.0,False,False,conditional trigger (intervening if): counted at 60%,"if you control another creature named name, draw a card."
+Nest Invader,{1}{G},splash G,board,hardcast,2.0,1.63,1.63,2.02,1.82,1.63,1.51,True,0.0,0.0,False,False,,"create a 0/1 colorless eldrazi spawn creature token. it has ""sacrifice this token: add {c}."""
+Charming Scoundrel,{1}{R},splash R,mana,hardcast,2.0,2.03,2.03,1.22,1.63,2.03,1.51,True,0.0,0.0,False,False,,"choose one — • discard a card, then draw a card. • create a treasure token. • create a wicked role token attached to target creature you control."
+Fogwalker,{1}{U},esper,disruption,hardcast,2.0,1.83,1.83,1.65,1.74,1.83,1.51,True,0.0,0.0,False,False,needs an enemy creature (85%),target creature an opponent controls doesn't untap during its controller's next untap step.
+Stitcher's Supplier,{B},esper,card advantage,hardcast,1.0,1.37,1.37,1.01,2.38,1.37,1.5,True,0.041,0.0,False,False,,mill three cards.
+Frodo Baggins,{G}{W},splash G,other,hardcast,2.0,1.51,1.51,2.23,1.87,1.51,1.5,True,0.0,0.0,False,False,,the ring tempts you.
+Bloodtithe Harvester,{B}{R},splash R,other,hardcast,2.0,1.26,1.26,2.71,1.99,1.26,1.5,True,0.0,0.0,False,False,,create a blood token.
+"Ennis, Debate Moderator",{1}{W},esper,blinker,hardcast,2.0,1.98,1.98,1.27,1.63,1.98,1.49,True,0.0,0.0,False,False,,exile up to one other target creature you control. return that card to the battlefield under its owner's control at the beginning of the next end step.
+Zulaport Duelist,{U},esper,other,hardcast,1.0,1.27,1.27,1.18,2.45,1.27,1.49,True,0.0,0.0,True,False,,up to one target creature gets -2/-0 until end of turn. its controller mills two cards.
+Inquisitor Exarch,{W}{W},esper,disruption,hardcast,2.0,1.58,1.58,2.02,1.8,1.58,1.48,True,0.0,0.0,False,False,,choose one — • you gain 2 life. • target opponent loses 2 life.
+Thriving Turtle,{U},esper,other,hardcast,1.0,1.0,1.0,1.69,2.69,1.0,1.48,True,0.0,0.0,False,False,,you get {e}{e} .
+Lazotep Reaver,{1}{B},esper,board,hardcast,2.0,1.84,1.84,1.48,1.66,1.84,1.48,True,0.0,0.0,False,False,,amass zombies 1.
+Kor Skyfisher,{1}{W},esper,other,hardcast,2.0,1.0,1.0,3.13,2.07,1.0,1.47,True,0.0,0.0,False,False,,return a permanent you control to its owner's hand.
+"Jirina, Dauntless General",{W}{B},esper,disruption,hardcast,2.0,1.49,1.49,2.17,1.83,1.49,1.47,True,0.0,0.0,False,False,,exile target player's graveyard.
+Shrieking Drake,{U},esper,other,hardcast,1.0,1.0,1.0,1.64,2.64,1.0,1.46,True,0.0,0.0,False,False,,return a creature you control to its owner's hand.
+Herbology Instructor // Malady Invoker,{1}{G},splash G,other,hardcast,2.0,1.5,1.5,2.11,1.8,1.5,1.46,True,0.0,0.0,True,False,,you gain 3 life.
+Spyglass Siren,{U},esper,other,hardcast,1.0,1.0,1.0,1.64,2.64,1.0,1.46,True,0.0,0.0,False,False,,create a map token.
+Ingenious Smith,{1}{W},esper,card advantage,hardcast,2.0,1.92,1.92,1.27,1.6,1.92,1.46,True,0.0,0.0,True,False,,look at the top four cards of your library. you may reveal an artifact card from among them and put it into your hand. put the rest on the bottom of your library in a random order.
+Devoted Grafkeeper // Departed Soulkeeper,{W}{U},esper,card advantage,hardcast,2.0,1.19,1.19,2.71,1.95,1.19,1.46,True,0.0,0.0,False,False,,mill two cards.
+Minister of Inquiries,{U},esper,other,hardcast,1.0,1.0,1.0,1.63,2.63,1.0,1.45,True,0.0,0.0,False,False,,you get {e}{e} .
+Knight of the White Orchid,{W}{W},esper,card advantage,hardcast,2.0,1.45,1.45,2.15,1.8,1.45,1.45,True,0.0,0.0,False,False,conditional trigger (intervening if): counted at 60%,"if an opponent controls more lands than you, you may search your library for a plains card, put it onto the battlefield, then shuffle."
+"Lluwen, Imperfect Naturalist",{B/G}{B/G},esper,card advantage,hardcast,2.0,1.49,1.49,2.11,1.8,1.49,1.45,True,0.0,0.0,False,False,,"mill four cards, then you may put a creature or land card from among the milled cards on top of your library."
+Raving Oni-Slave,{1}{B},esper,other,hardcast,2.0,1.0,1.0,3.04,2.02,1.0,1.44,True,0.0,0.0,False,False,,you lose 3 life if you don't control a demon.
+Loyal Warhound,{1}{W},esper,card advantage,hardcast,2.0,1.45,1.45,2.12,1.79,1.45,1.44,True,0.0,0.0,False,False,conditional trigger (intervening if): counted at 60%,"if an opponent controls more lands than you, search your library for a basic plains card, put it onto the battlefield tapped, then shuffle."
+Paramecia Coloniex,{1}{B},esper,card advantage,hardcast,2.0,1.37,1.37,2.29,1.83,1.37,1.44,True,0.0,0.0,False,False,,mill three cards.
+Riddle Gate Gargoyle,{W}{U},esper,other,hardcast,2.0,1.06,1.06,2.92,1.99,1.06,1.44,True,0.0,0.0,False,False,,you get {e}{e}{e} .
+Thraben Inspector,{W},esper,card advantage,hardcast,1.0,1.04,1.04,1.48,2.53,1.04,1.43,True,0.0,0.0,False,False,,investigate.
+Novice Inspector,{W},esper,card advantage,hardcast,1.0,1.04,1.04,1.48,2.53,1.04,1.43,True,0.0,0.0,False,False,,investigate.
+Arashin Cleric,{1}{W},esper,other,hardcast,2.0,1.5,1.5,1.96,1.73,1.5,1.42,True,0.0,0.0,True,False,,you gain 3 life.
+Dragon Mantle,{R},splash R,card advantage,hardcast,1.0,1.78,1.78,0.0,1.78,1.78,1.42,False,0.0,0.0,False,False,,draw a card.
+Sidequest: Raise a Chocobo // Black Chocobo,{1}{G},splash G,board,hardcast,2.0,2.49,2.49,0.0,1.24,2.49,1.42,False,0.0,0.0,False,False,,"create a 2/2 green bird creature token with ""whenever a land you control enters, this token gets +1/+0 until end of turn."""
+Abundant Growth,{G},splash G,card advantage,hardcast,1.0,1.78,1.78,0.0,1.78,1.78,1.42,False,0.0,0.0,False,False,,draw a card.
+Omen of the Sea,{1}{U},esper,card advantage,hardcast,2.0,2.46,2.46,0.0,1.23,2.46,1.41,False,0.0,0.0,False,False,,"scry 2, then draw a card."
+Living History,{1}{R},splash R,board,hardcast,2.0,2.47,2.47,0.0,1.23,2.47,1.41,False,0.0,0.0,False,False,,create a 2/2 red and white spirit creature token.
+Wispmare,{2}{W},esper,disruption,evoke,1.0,0.47,0.47,2.6,0.47,3.06,1.41,True,0.0,0.0,False,False,needs an artifact/enchantment (55%),destroy target enchantment.
+Ranger Class,{1}{G},splash G,board,hardcast,2.0,2.47,2.47,0.0,1.23,2.47,1.41,False,0.0,0.0,False,False,,create a 2/2 green wolf creature token.
+Fists of Ironwood,{1}{G},splash G,board,hardcast,2.0,2.47,2.47,0.0,1.23,2.47,1.41,False,0.0,0.0,False,False,,create two 1/1 green saproling creature tokens.
+Dream Stalker,{1}{U},esper,other,hardcast,2.0,1.0,1.0,2.92,1.96,1.0,1.41,True,0.0,0.0,False,False,,return a permanent you control to its owner's hand.
+Builder's Talent,{1}{W},esper,board,hardcast,2.0,2.47,2.47,0.0,1.23,2.47,1.41,False,0.0,0.0,False,False,,create a 0/4 white wall creature token with defender.
+Firebender Ascension,{1}{R},splash R,board,hardcast,2.0,2.47,2.47,0.0,1.23,2.47,1.41,False,0.0,0.0,False,False,,create a 2/2 red soldier creature token with firebending 1.
+Hopeful Vigil,{1}{W},esper,board,hardcast,2.0,2.47,2.47,0.0,1.23,2.47,1.41,False,0.0,0.0,False,False,,create a 2/2 white knight creature token with vigilance.
+Cemetery Gatekeeper,{1}{R},splash R,disruption,hardcast,2.0,1.49,1.49,1.94,1.72,1.49,1.41,True,0.0,0.0,False,False,,exile a card from a graveyard.
+Wall of Runes,{U},esper,card advantage,hardcast,1.0,1.14,1.14,1.23,2.37,1.14,1.41,True,0.0,0.0,True,False,,scry 1.
+Sage's Row Savant,{1}{U},esper,card advantage,hardcast,2.0,1.68,1.68,1.54,1.61,1.68,1.4,True,0.0,0.0,True,False,,scry 2.
+Goblin-town Flunkies,{1}{R},splash R,board,hardcast,2.0,1.84,1.84,1.22,1.53,1.84,1.4,True,0.0,0.0,False,False,,amass goblins 1.
+Huatli's Raptor,{G}{W},splash G,other,hardcast,2.0,1.16,1.16,2.54,1.85,1.16,1.39,True,0.0,0.0,False,False,,proliferate.
+Abzan Monument,{2},esper,card advantage,hardcast,2.0,2.42,2.42,0.0,1.21,2.42,1.39,False,0.0,0.0,False,False,,"search your library for a basic plains, swamp, or forest card, reveal it, put it into your hand, then shuffle."
+Mardu Monument,{2},esper,card advantage,hardcast,2.0,2.42,2.42,0.0,1.21,2.42,1.39,False,0.0,0.0,False,False,,"search your library for a basic mountain, plains, or swamp card, reveal it, put it into your hand, then shuffle."
+"Ludevic, Necrogenius // Olag, Ludevic's Hubris",{U}{B},esper,card advantage,hardcast,2.0,1.11,1.11,2.65,1.88,1.11,1.39,True,0.0,0.0,False,False,,mill a card.
+Sultai Monument,{2},esper,card advantage,hardcast,2.0,2.42,2.42,0.0,1.21,2.42,1.39,False,0.0,0.0,False,False,,"search your library for a basic swamp, forest, or island card, reveal it, put it into your hand, then shuffle."
+Jeskai Monument,{2},esper,card advantage,hardcast,2.0,2.42,2.42,0.0,1.21,2.42,1.39,False,0.0,0.0,False,False,,"search your library for a basic island, mountain, or plains card, reveal it, put it into your hand, then shuffle."
+Oberth-Class Starship,{1}{W},esper,card advantage,hardcast,2.0,2.42,2.42,0.0,1.21,2.42,1.39,False,0.0,0.0,False,False,,"search your library for a basic plains card, reveal it, put it into your hand, then shuffle."
+Prosperous Innkeeper,{1}{G},splash G,mana,hardcast,2.0,1.8,1.8,1.27,1.54,1.8,1.39,True,0.0,0.0,False,False,,create a treasure token.
+Vinereap Mentor,{B}{G},splash G,other,hardcast,2.0,1.16,1.16,2.57,1.86,1.16,1.39,True,0.0,0.0,True,False,,create a food token.
+Fighter Class,{R}{W},splash R,card advantage,hardcast,2.0,2.42,2.42,0.0,1.21,2.42,1.39,False,0.0,0.0,False,False,,"search your library for an equipment card, reveal it, put it into your hand, then shuffle."
+Temur Monument,{2},esper,card advantage,hardcast,2.0,2.42,2.42,0.0,1.21,2.42,1.39,False,0.0,0.0,False,False,,"search your library for a basic forest, island, or mountain card, reveal it, put it into your hand, then shuffle."
+"Niambi, Esteemed Speaker",{W}{U},esper,other,hardcast,2.0,1.49,1.49,1.86,1.68,1.49,1.38,True,0.0,0.0,True,False,,"you may return another target creature you control to its owner's hand. if you do, you gain life equal to that creature's mana value."
+Voltaic Brawler,{R}{G},shell +RG,other,hardcast,2.0,1.0,1.0,2.83,1.91,1.0,1.38,True,0.0,0.0,False,False,,you get {e}{e} .
+Aftermath Analyst,{1}{G},splash G,card advantage,hardcast,2.0,1.37,1.37,2.11,1.74,1.37,1.38,True,0.021,0.0,False,False,,mill three cards.
+Glowspore Shaman,{B}{G},splash G,card advantage,hardcast,2.0,1.37,1.37,2.08,1.73,1.37,1.38,True,0.0,0.0,False,False,,mill three cards. you may put a land card from your graveyard on top of your library.
+"Fblthp, the Lost",{1}{U},esper,card advantage,hardcast,2.0,1.78,1.78,1.27,1.52,1.78,1.38,True,0.002,0.0,False,False,,"draw a card. if it entered from your library or was cast from your library, draw two cards instead."
+Peter Parker // Amazing Spider-Man,{1}{W},esper,board,hardcast,2.0,2.05,2.05,0.7,1.37,2.05,1.37,True,0.0,0.0,False,False,,create a 2/1 green spider creature token with reach.
+Haunt of the Dead Marshes,{B},esper,card advantage,hardcast,1.0,1.14,1.14,1.15,2.29,1.14,1.37,True,0.0,0.0,True,False,,scry 1.
+Wall of Blossoms,{1}{G},splash G,card advantage,hardcast,2.0,1.78,1.78,1.23,1.5,1.78,1.37,True,0.0,0.0,False,False,,draw a card.
+Wall of Omens,{1}{W},esper,card advantage,hardcast,2.0,1.78,1.78,1.23,1.5,1.78,1.37,True,0.0,0.0,False,False,,draw a card.
+Pale Rider of Trostad,{1}{B},esper,other,hardcast,2.0,1.0,1.0,2.72,1.86,1.0,1.35,True,0.0,0.0,False,False,,discard a card.
+Oteclan Landmark // Oteclan Levitator,{W},esper,card advantage,hardcast,1.0,1.68,1.68,0.0,1.68,1.68,1.35,False,0.0,0.0,True,False,,scry 2.
+Inquisitive Puppet,{1},esper,card advantage,hardcast,1.0,1.14,1.14,1.09,2.23,1.14,1.35,True,0.0,0.0,True,False,,scry 1.
+Witching Well,{U},esper,card advantage,hardcast,1.0,1.68,1.68,0.0,1.68,1.68,1.35,False,0.0,0.0,True,False,,scry 2.
+Desperate Bloodseeker,{1}{B},esper,other,hardcast,2.0,1.27,1.27,2.19,1.73,1.27,1.35,True,0.0,0.0,True,False,,target player mills two cards.
+Giant's Boulder,{1},esper,card advantage,hardcast,1.0,1.68,1.68,0.0,1.68,1.68,1.35,False,0.022,0.0,True,False,,scry 2.
+Candy Trail,{1},esper,card advantage,hardcast,1.0,1.68,1.68,0.0,1.68,1.68,1.35,False,0.0,0.0,True,False,,scry 2.
+Snooping Newsie,{U}{B},esper,card advantage,hardcast,2.0,1.19,1.19,2.29,1.74,1.19,1.34,True,0.0,0.0,False,False,,mill two cards.
+Wall of Lost Thoughts,{1}{U},esper,other,hardcast,2.0,1.72,1.72,1.23,1.48,1.72,1.34,True,0.0,0.0,True,False,,target player mills four cards.
+Zephyr Sentinel,{1}{U},esper,board,hardcast,2.0,1.17,1.17,2.35,1.76,1.17,1.34,True,0.0,0.0,True,False,,"return up to one other target creature you control to its owner's hand. if it was a soldier, put a +1/+1 counter on name."
+Jadelight Spelunker,{X}{G},,,hardcast,1.0,2.33,0.0,1.01,3.33,0.0,1.33,True,0.0,0.0,,True,trigger depends on kicker / X: a blink re-trigger gets nothing,it explores x times.
+Manic Scribe,{1}{U},esper,other,hardcast,2.0,1.49,1.49,1.69,1.59,1.49,1.33,True,0.0,0.0,True,False,,each opponent mills three cards.
+Foul Imp,{B}{B},esper,other,hardcast,2.0,1.0,1.0,2.66,1.83,1.0,1.33,True,0.0,0.0,False,False,,you lose 2 life.
+Wily Goblin,{R}{R},shell +R,mana,hardcast,2.0,1.8,1.8,1.01,1.4,1.8,1.32,True,0.0,0.0,False,False,,create a treasure token.
+Fourth Bridge Prowler,{B},esper,removal,hardcast,1.0,1.15,1.15,1.01,2.16,1.15,1.32,True,0.0,0.0,False,False,needs an enemy creature (85%),you may have target creature get -1/-1 until end of turn.
+Tough Cookie,{1}{G},splash G,other,hardcast,2.0,1.16,1.16,2.31,1.74,1.16,1.32,True,0.0,0.0,True,False,,create a food token.
+Unlucky Cabbage Merchant,{1}{G},splash G,other,hardcast,2.0,1.16,1.16,2.29,1.72,1.16,1.32,True,0.0,0.0,True,False,,create a food token.
+"Spider-Ham, Peter Porker",{1}{G},splash G,other,hardcast,2.0,1.16,1.16,2.29,1.73,1.16,1.32,True,0.0,0.0,True,False,,create a food token.
+Bakersbane Duo,{1}{G},splash G,other,hardcast,2.0,1.16,1.16,2.29,1.72,1.16,1.32,True,0.0,0.0,True,False,,create a food token.
+Biotech Specialist,{R}{G},shell +RG,mana,hardcast,2.0,1.18,1.18,2.23,1.7,1.18,1.31,True,0.0,0.0,False,False,,create a lander token.
+Stormchaser's Talent,{U},esper,board,hardcast,1.0,1.63,1.63,0.0,1.63,1.63,1.31,False,0.012,0.0,False,False,,create a 1/1 blue and red otter creature token with prowess.
+Gwen Stacy // Ghost-Spider,{1}{R},splash R,card advantage,hardcast,2.0,1.0,1.0,2.58,1.79,1.0,1.31,True,0.0,0.0,False,False,,exile the top card of your library. you may play that card for as long as you control name.
+Evangel of Synthesis,{U}{B},esper,card advantage,hardcast,2.0,0.91,0.91,2.77,1.84,0.91,1.31,True,0.0,0.0,False,False,,"draw a card, then discard a card."
+Fear of Missing Out,{1}{R},splash R,card advantage,hardcast,2.0,0.91,0.91,2.77,1.84,0.91,1.31,True,0.095,0.0,False,False,,"discard a card, then draw a card."
+Cartouche of Solidarity,{W},esper,board,hardcast,1.0,1.63,1.63,0.0,1.63,1.63,1.31,False,0.0,0.0,False,False,,create a 1/1 white warrior creature token with vigilance.
+"Legion's Landing // Adanto, the First Fort",{W},esper,board,hardcast,1.0,1.63,1.63,0.0,1.63,1.63,1.31,False,0.0,0.0,False,False,,create a 1/1 white vampire creature token with lifelink.
+Squirrel Sanctuary,{G},splash G,board,hardcast,1.0,1.63,1.63,0.0,1.63,1.63,1.31,False,0.0,0.0,False,False,,create a 1/1 green squirrel creature token.
+Scarblade Scout,{1}{B},esper,card advantage,hardcast,2.0,1.19,1.19,2.19,1.69,1.19,1.31,True,0.0,0.0,False,False,,mill two cards.
+Helpful Hunter,{1}{W},esper,card advantage,hardcast,2.0,1.78,1.78,1.01,1.39,1.78,1.3,True,0.0,0.0,False,False,,draw a card.
+Pond Prophet,{G/U}{G/U},esper,card advantage,hardcast,2.0,1.78,1.78,1.01,1.39,1.78,1.3,True,0.0,0.0,False,False,,draw a card.
+Elvish Visionary,{1}{G},splash G,card advantage,hardcast,2.0,1.78,1.78,1.01,1.39,1.78,1.3,True,0.0,0.0,False,False,,draw a card.
+Mogg War Marshal,{1}{R},splash R,board,hardcast,2.0,1.63,1.63,1.28,1.46,1.63,1.3,True,0.0,0.0,False,False,,create a 1/1 red goblin creature token.
+Dusk Legion Zealot,{1}{B},esper,card advantage,hardcast,2.0,1.78,1.78,1.01,1.39,1.78,1.3,True,0.0,0.0,False,False,,you draw a card and you lose 1 life.
+Spirited Companion,{1}{W},esper,card advantage,hardcast,2.0,1.78,1.78,1.01,1.39,1.78,1.3,True,0.0,0.0,False,False,,draw a card.
+Gallant Citizen,{G/W}{G/W},esper,card advantage,hardcast,2.0,1.78,1.78,1.01,1.39,1.78,1.3,True,0.0,0.0,False,False,,draw a card.
+Toxic Abomination,{1}{B},esper,other,hardcast,2.0,1.0,1.0,2.56,1.78,1.0,1.3,True,0.0,0.0,False,False,,you lose 2 life.
+Halimar Excavator,{1}{U},esper,other,hardcast,2.0,1.27,1.27,1.96,1.62,1.27,1.29,True,0.0,0.0,True,False,,"target player mills x cards, where x is the number of allies you control."
+Tell Me What You See,{1}{B},esper,card advantage,hardcast,2.0,2.25,2.25,0.0,1.13,2.25,1.29,False,0.0,0.0,False,False,,"target opponent may have you draw a card. if they don't, they lose 4 life and you surveil 1."
+Biomechan Engineer,{G}{U},splash G,mana,hardcast,2.0,1.18,1.18,2.17,1.67,1.18,1.29,True,0.0,0.0,False,False,,create a lander token.
+Platypus-Bear,{1}{G/U},esper,card advantage,hardcast,2.0,1.19,1.19,2.1,1.65,1.19,1.28,True,0.0,0.0,False,False,,mill two cards.
+Floodpits Drowner,{1}{U},esper,disruption,hardcast,2.0,1.29,1.29,1.9,1.59,1.29,1.28,True,0.0,0.0,False,False,needs an enemy creature (85%),tap target creature an opponent controls and put a stun counter on it.
+Undead Butler,{1}{B},esper,card advantage,hardcast,2.0,1.37,1.37,1.75,1.56,1.37,1.28,True,0.0,0.0,False,False,,mill three cards.
+Ambrosia Whiteheart,{1}{W},esper,other,hardcast,2.0,1.0,1.0,2.47,1.73,1.0,1.28,True,0.0,0.0,False,False,,you may return another permanent you control to its owner's hand.
+Federation Probe,{U},esper,board,hardcast,1.0,0.78,0.78,1.64,2.41,0.78,1.28,True,0.0,0.0,True,False,,choose one — • target creature gets +1/+1 until end of turn. • surveil 1.
+Journey to Nowhere,{1}{W},esper,removal,hardcast,2.0,3.7,0.74,0.0,1.85,0.74,1.27,False,0.0,0.0,False,False,"needs an enemy creature (85%) ; O-ring style: a blink returns the old target, so re-triggering only swaps targets (20%)",exile target creature.
+Resolute Reinforcements,{1}{W},esper,board,hardcast,2.0,1.63,1.63,1.18,1.41,1.63,1.27,True,0.0,0.0,False,False,,create a 1/1 white soldier creature token.
+Keldon Marauders,{1}{R},splash R,removal,hardcast,2.0,0.56,0.56,3.31,1.94,0.56,1.27,True,0.0,0.0,False,False,,it deals 1 damage to target player or planeswalker.
+Invasion Reinforcements,{1}{W},esper,board,hardcast,2.0,1.63,1.63,1.18,1.41,1.63,1.27,True,0.0,0.0,False,False,,create a 1/1 white ally creature token.
+Goblin Shortcutter,{1}{R},splash R,other,hardcast,2.0,1.44,1.44,1.54,1.49,1.44,1.26,True,0.0,0.0,True,False,,target creature can't block this turn.
+Frontier Seeker,{1}{W},esper,card advantage,hardcast,2.0,1.42,1.42,1.54,1.48,1.42,1.26,True,0.0,0.0,True,False,,look at the top five cards of your library. you may reveal a mount creature card or a plains card from among them and put it into your hand. put the rest on the bottom of your library in a random order.
+Honored Knight-Captain,{1}{W},esper,board,hardcast,2.0,1.63,1.63,1.15,1.39,1.63,1.26,True,0.0,0.0,False,False,,create a 1/1 white human soldier creature token.
+Eddytrail Hawk,{1}{W},esper,other,hardcast,2.0,1.0,1.0,2.38,1.69,1.0,1.25,True,0.0,0.0,False,False,,you get {e}{e} .
+Dawnbringer Cleric,{1}{W},esper,other,hardcast,2.0,1.21,1.21,1.96,1.59,1.21,1.25,True,0.0,0.0,True,False,,choose one — • cure wounds — you gain 2 life. • dispel magic — destroy target enchantment. • gentle repose — exile target card from a graveyard.
+Aether Swooper,{1}{U},esper,other,hardcast,2.0,1.0,1.0,2.38,1.69,1.0,1.25,True,0.0,0.0,False,False,,you get {e}{e} .
+Wailing Ghoul,{1}{B},esper,card advantage,hardcast,2.0,1.19,1.19,1.96,1.58,1.19,1.24,True,0.0,0.0,False,False,,mill two cards.
+Smelted Chargebug,{1}{R},splash R,other,hardcast,2.0,1.0,1.0,2.34,1.67,1.0,1.24,True,0.0,0.0,False,False,,you get {e}{e} .
+Merrow Witsniper,{U},esper,other,hardcast,1.0,1.04,1.04,1.01,2.05,1.04,1.24,True,0.0,0.0,True,False,,target player mills a card.
+Burning-Tree Emissary,{R/G}{R/G},shell +RG,mana,hardcast,2.0,1.14,1.14,2.02,1.58,1.14,1.23,True,0.0,0.0,False,False,,add {r}{g}.
+Broodspinner,{B}{G},splash G,card advantage,hardcast,2.0,0.8,0.8,2.7,1.75,0.8,1.23,True,0.0,0.0,True,False,,surveil 2.
+Eager Construct,{2},esper,card advantage,hardcast,2.0,1.14,1.14,2.02,1.58,1.14,1.23,True,0.0,0.0,True,False,symmetric (opponent gets it too),each player may scry 1.
+Assembly Specialist,{1}{W},esper,board,hardcast,2.0,1.63,1.63,1.01,1.32,1.63,1.22,True,0.0,0.0,False,False,,create a 1/1 colorless borg artifact creature token.
+Goblin Instigator,{1}{R},splash R,board,hardcast,2.0,1.63,1.63,1.01,1.32,1.63,1.22,True,0.0,0.0,False,False,,create a 1/1 red goblin creature token.
+Conduit Goblin,{R}{W},splash R,other,hardcast,2.0,1.0,1.0,2.29,1.64,1.0,1.22,True,0.0,0.0,False,False,,you get {e}{e} .
+Mechanized Ninja Cavalry,{1}{R/W},esper,board,hardcast,2.0,1.63,1.63,1.01,1.32,1.63,1.22,True,0.0,0.0,False,False,,create a 1/1 colorless robot artifact creature token.
+Grim Bauble,{B},esper,removal,hardcast,1.0,1.51,1.51,0.0,1.51,1.51,1.21,False,0.0,0.0,False,False,needs an enemy creature (85%),target creature an opponent controls gets -2/-2 until end of turn.
+Possibility Technician,{2}{R},splash R,card advantage,warp,2.0,0.6,0.6,3.04,0.82,2.61,1.21,True,0.0,0.0,False,False,conditional trigger (intervening if): counted at 60%,"exile the top card of your library. for as long as that card remains exiled, you may play it if you control a kavu."
+Resilient Khenra,{1}{G},splash G,board,hardcast,2.0,1.04,1.04,2.17,1.61,1.04,1.21,True,0.0,0.0,True,False,,"you may have target creature get +x/+x until end of turn, where x is this creature's power."
+Dream Beavers,{B},esper,other,hardcast,1.0,0.7,0.7,1.64,2.34,0.7,1.21,True,0.0,0.0,True,False,,each opponent loses 1 life and you gain 1 life. scry 1.
+Aether Theorist,{1}{U},esper,other,hardcast,2.0,1.06,1.06,2.11,1.59,1.06,1.21,True,0.0,0.0,False,False,,you get {e}{e}{e} .
+Tinybones Joins Up,{B},esper,disruption,hardcast,1.0,1.5,1.5,0.0,1.5,1.5,1.2,False,0.0,0.0,False,False,,any number of target players each discard a card.
+Navigator's Compass,{1},esper,other,hardcast,1.0,1.5,1.5,0.0,1.5,1.5,1.2,False,0.0,0.0,True,False,,you gain 3 life.
+Drix Fatemaker,{3}{G},splash G,board,warp,2.0,0.68,0.68,2.83,0.84,2.51,1.2,True,0.0,0.0,True,False,,put a +1/+1 counter on target creature.
+Malakir Blood-Priest,{1}{B},esper,other,hardcast,2.0,1.33,1.33,1.54,1.44,1.33,1.2,True,0.0,0.0,True,False,,"each opponent loses x life and you gain x life, where x is the number of creatures in your party."
+Whitemane Lion,{1}{W},esper,other,hardcast,2.0,1.0,1.0,2.2,1.6,1.0,1.2,True,0.0,0.0,False,False,,return a creature you control to its owner's hand.
+Wreckage Wickerfolk,{1}{B},esper,card advantage,hardcast,2.0,0.8,0.8,2.6,1.7,0.8,1.2,True,0.0,0.0,True,False,,surveil 2.
+Nurturing Pixie,{W},esper,board,hardcast,1.0,0.68,0.68,1.64,2.32,0.68,1.2,True,0.0,0.0,True,False,,"return up to one target non-faerie, nonland permanent you control to its owner's hand. if a permanent was returned this way, put a +1/+1 counter on name."
+Salt Vampire,{1}{B},esper,other,hardcast,2.0,1.0,1.0,2.19,1.6,1.0,1.2,True,0.006,0.09375,False,False,opponent draws a card (priced at -1.15 per card),"look at target opponent's hand. you may choose a nonland card from it. if you do, that player exiles that card, then draws a card."
+Maggot Carrier,{B},esper,other,hardcast,1.0,1.0,1.0,1.01,2.01,1.0,1.2,True,0.0,0.0,False,False,symmetric (opponent gets it too),each player loses 1 life.
+Hopeless Nightmare,{B},esper,disruption,hardcast,1.0,1.5,1.5,0.0,1.5,1.5,1.2,False,0.0,0.0,False,False,,each opponent discards a card and loses 2 life.
+Sunstar Expansionist,{1}{W},esper,mana,hardcast,2.0,0.71,0.71,2.77,1.74,0.71,1.2,True,0.0,0.0,False,False,conditional trigger (intervening if): counted at 60%,"if an opponent controls more lands than you, create a lander token."
+Servant of the Conduit,{1}{G},splash G,other,hardcast,2.0,1.0,1.0,2.17,1.58,1.0,1.19,True,0.0,0.0,False,False,,you get {e}{e} .
+Hired Hexblade,{1}{B},esper,card advantage,hardcast,2.0,1.06,1.06,2.02,1.54,1.06,1.19,True,0.0,0.0,False,False,conditional trigger (intervening if): counted at 60%,"if mana from a treasure was spent to cast it, you draw a card and you lose 1 life."
+Daybreak Charger,{1}{W},esper,board,hardcast,2.0,1.04,1.04,2.08,1.56,1.04,1.19,True,0.0,0.0,True,False,,target creature gets +2/+0 until end of turn.
+Gastal Thrillseeker,{B}{R},splash R,other,hardcast,2.0,0.56,0.56,3.04,1.8,0.56,1.19,True,0.0,0.0,True,False,,it deals 1 damage to target opponent and you gain 1 life.
+Mire Triton,{1}{B},esper,other,hardcast,2.0,1.19,1.19,1.79,1.49,1.19,1.19,True,0.0,0.0,True,False,,mill two cards and you gain 2 life.
+"Leonardo, Leader in Blue",{W},esper,board,hardcast,1.0,0.62,0.62,1.69,2.31,0.62,1.18,True,0.0,0.0,True,False,conditional trigger (intervening if): counted at 60%,"if his sneak cost was paid, creatures you control get +2/+0 until end of turn."
+Saheeli's Lattice // Mastercraft Raptor,{1}{R},splash R,card advantage,hardcast,2.0,2.06,2.06,0.0,1.03,2.06,1.18,False,0.0,0.0,False,False,,"you may discard a card. if you do, draw two cards."
+Kickoff Celebrations,{1}{R},splash R,card advantage,hardcast,2.0,2.06,2.06,0.0,1.03,2.06,1.18,False,0.0,0.0,False,False,,"you may discard a card. if you do, draw two cards."
+Ragged Short Spear,{1}{R},splash R,card advantage,hardcast,2.0,2.06,2.06,0.0,1.03,2.06,1.18,False,0.0,0.0,False,False,,"you may discard a card. if you do, draw two cards."
+Rix Maadi Reveler,{1}{R},splash R,card advantage,hardcast,2.0,0.91,0.91,2.29,1.6,0.91,1.18,True,0.0,0.0,False,False,,"discard a card, then draw a card. if name's spectacle cost was paid, instead discard your hand, then draw three cards."
+Roiling Dragonstorm,{1}{U},esper,card advantage,hardcast,2.0,2.06,2.06,0.0,1.03,2.06,1.18,False,0.0,0.0,False,False,,"draw two cards, then discard a card."
+Old Thrush,{2},esper,other,hardcast,2.0,1.0,1.0,2.12,1.56,1.0,1.18,True,0.0,0.0,True,False,,"you gain 2 life. you may search your library for a basic land card, reveal it, then shuffle and put that card on top."
+Clattering Augur,{1}{B},esper,card advantage,hardcast,2.0,1.78,1.78,0.59,1.18,1.78,1.18,True,0.0,0.0,False,False,,you draw a card and you lose 1 life.
+Bitter Reunion,{1}{R},splash R,card advantage,hardcast,2.0,2.06,2.06,0.0,1.03,2.06,1.18,False,0.001,0.0,False,False,,"you may discard a card. if you do, draw two cards."
+Invasion of New Phyrexia // Teferi Akosa of Zhalfir,{X}{W}{U},,,hardcast,2.0,4.13,0.0,0.0,2.07,0.0,1.18,False,0.0,0.0,,True,trigger depends on kicker / X: a blink re-trigger gets nothing,create x 2/2 white and blue knight creature tokens with vigilance.
+Invasion of Mercadia // Kyren Flamewright,{1}{R},splash R,card advantage,hardcast,2.0,2.06,2.06,0.0,1.03,2.06,1.18,False,0.0,0.0,False,False,,"you may discard a card. if you do, draw two cards."
+Melded Moxite,{1}{R},splash R,card advantage,hardcast,2.0,2.06,2.06,0.0,1.03,2.06,1.18,False,0.0,0.0,False,False,,"you may discard a card. if you do, draw two cards."
+Case of the Stashed Skeleton,{1}{B},esper,board,hardcast,2.0,2.05,2.05,0.0,1.02,2.05,1.17,False,0.0,0.0,False,False,,create a 2/1 black skeleton creature token and suspect it.
+Shrouded Shepherd // Cleave Shadows,{1}{W} // {1}{B},esper,board,hardcast,2.0,1.04,1.04,2.02,1.53,1.04,1.17,True,0.0,0.0,True,False,,target creature you control gets +2/+2 until end of turn.
+Hexgold Slith,{1}{W},esper,other,hardcast,2.0,1.0,1.0,2.07,1.54,1.0,1.16,True,0.0,0.0,False,False,,you get {e}{e} .
+"Ashling, Rekindled // Ashling, Rimebound",{1}{R},splash R,card advantage,hardcast,2.0,0.91,0.91,2.23,1.57,0.91,1.16,True,0.0,0.0,False,False,,"you may discard a card. if you do, draw a card."
+Forecasting Fortune Teller,{1}{U},esper,card advantage,hardcast,2.0,1.04,1.04,1.96,1.5,1.04,1.16,True,0.0,0.0,False,False,,create a clue token.
+Hammerhand,{R},splash R,other,hardcast,1.0,1.44,1.44,0.0,1.44,1.44,1.15,False,0.0,0.0,True,False,,target creature can't block this turn.
+Aviary Mechanic,{1}{W},esper,other,hardcast,2.0,1.0,1.0,2.02,1.51,1.0,1.15,True,0.0,0.0,False,False,,you may return another permanent you control to its owner's hand.
+War Squeak,{R},splash R,other,hardcast,1.0,1.44,1.44,0.0,1.44,1.44,1.15,False,0.0,0.0,True,False,,target creature an opponent controls can't block this turn.
+Savannah Sage,{1}{W},esper,other,hardcast,2.0,1.0,1.0,2.02,1.51,1.0,1.15,True,0.0,0.0,True,False,,you gain 2 life.
+Environmental Scientist,{1}{G},splash G,mana,hardcast,2.0,1.0,1.0,2.02,1.51,1.0,1.15,True,0.0,0.0,False,False,,"you may search your library for a basic land card, reveal it, put it into your hand, then shuffle."
+Cleric of the Forward Order,{1}{W},esper,other,hardcast,2.0,1.0,1.0,2.02,1.51,1.0,1.15,True,0.0,0.0,True,False,,you gain 2 life for each creature you control named name.
+Cartouche of Zeal,{R},splash R,other,hardcast,1.0,1.44,1.44,0.0,1.44,1.44,1.15,False,0.0,0.0,True,False,,target creature can't block this turn.
+Baffling End,{1}{W},esper,removal,hardcast,2.0,2.0,2.0,0.0,1.0,2.0,1.14,False,0.0,0.0,False,False,needs an enemy creature (85%),exile target creature an opponent controls with mana value 3 or less.
+Ravenous Rats,{1}{B},esper,disruption,hardcast,2.0,1.5,1.5,1.01,1.25,1.5,1.14,True,0.0,0.0,False,False,,target opponent discards a card.
+Burglar Rat,{1}{B},esper,disruption,hardcast,2.0,1.5,1.5,1.01,1.25,1.5,1.14,True,0.0,0.0,False,False,,each opponent discards a card.
+Rank Rat,{1}{B},esper,disruption,hardcast,2.0,1.5,1.5,1.01,1.25,1.5,1.14,True,0.0,0.0,False,False,,each opponent discards a card.
+Dwynen's Elite,{1}{G},splash G,board,hardcast,2.0,0.98,0.98,2.02,1.5,0.98,1.14,True,0.001,0.0,False,False,conditional trigger (intervening if): counted at 60%,"if you control another elf, create a 1/1 green elf warrior creature token."
+Orcish Bowmasters,{1}{B},esper,removal,hardcast,2.0,1.4,1.4,1.18,1.29,1.4,1.14,True,0.081,0.078125,False,False,,name deals 1 damage to any target. then amass orcs 1.
+Virus Beetle,{1}{B},esper,disruption,hardcast,2.0,1.5,1.5,1.01,1.25,1.5,1.14,True,0.0,0.0,False,False,,each opponent discards a card.
+Corrupt Court Official,{1}{B},esper,disruption,hardcast,2.0,1.5,1.5,1.01,1.25,1.5,1.14,True,0.0,0.0,False,False,,target opponent discards a card.
+Elderfang Disciple,{1}{B},esper,disruption,hardcast,2.0,1.5,1.5,1.01,1.25,1.5,1.14,True,0.0,0.0,False,False,,each opponent discards a card.
+Hecteyes,{1}{B},esper,disruption,hardcast,2.0,1.5,1.5,1.01,1.25,1.5,1.14,True,0.0,0.0,False,False,,each opponent discards a card.
+Gleaming Geardrake,{U}{R},splash R,card advantage,hardcast,2.0,1.04,1.04,1.9,1.47,1.04,1.14,True,0.0,0.0,False,False,,investigate.
+Nezumi Informant,{1}{B},esper,disruption,hardcast,2.0,1.5,1.5,1.01,1.25,1.5,1.14,True,0.0,0.0,False,False,,each opponent discards a card.
+Stony-Voiced Goblins,{1}{B},esper,disruption,hardcast,2.0,1.5,1.5,1.01,1.25,1.5,1.14,True,0.0,0.0,False,False,,each opponent discards a card.
+Town Greeter,{1}{G},splash G,other,hardcast,2.0,1.49,1.49,1.01,1.25,1.49,1.14,True,0.0,0.0,True,False,,"mill four cards. you may put a land card from among them into your hand. if you put a town card into your hand this way, you gain 2 life."
+Viashino Pyromancer,{1}{R},splash R,removal,hardcast,2.0,1.2,1.2,1.54,1.37,1.2,1.13,True,0.0,0.0,False,False,,it deals 2 damage to target player or planeswalker.
+"Wan Shi Tong, Librarian",{X}{U}{U},,,hardcast,2.0,1.83,0.0,2.11,1.97,0.0,1.13,True,0.011,0.0,,True,trigger depends on kicker / X: a blink re-trigger gets nothing,"put x +1/+1 counters on him. then draw half x cards, rounded down."
+Yuyan Archers,{1}{R},splash R,card advantage,hardcast,2.0,0.91,0.91,2.13,1.52,0.91,1.13,True,0.0,0.0,False,False,,"you may discard a card. if you do, draw a card."
+Dundoolin Weaver,{1}{G},splash G,card advantage,hardcast,2.0,1.2,1.2,1.54,1.37,1.2,1.13,True,0.0,0.0,False,False,conditional trigger (intervening if): counted at 60%,"if you control three or more creatures, return target permanent card from your graveyard to your hand."
+Skyclave Cleric // Skyclave Basilica,{1}{W},esper,other,hardcast,2.0,1.0,1.0,1.96,1.48,1.0,1.13,True,0.0,0.0,True,False,,you gain 2 life.
+Aether Chaser,{1}{R},splash R,other,hardcast,2.0,1.0,1.0,1.94,1.47,1.0,1.13,True,0.0,0.0,False,False,,you get {e}{e} .
+Screeching Skaab,{1}{U},esper,card advantage,hardcast,2.0,1.19,1.19,1.54,1.37,1.19,1.12,True,0.0,0.0,False,False,,mill two cards.
+Sultai Skullkeeper,{1}{U},esper,card advantage,hardcast,2.0,1.19,1.19,1.54,1.37,1.19,1.12,True,0.0,0.0,False,False,,mill two cards.
+Deputy of Acquittals,{W}{U},esper,removal,hardcast,2.0,0.85,0.85,2.2,1.52,0.85,1.11,True,0.0,0.0,False,False,,you may return another target creature you control to its owner's hand.
+"Yuriko, Hope from the Shadows",{U},esper,card advantage,hardcast,1.0,0.8,0.8,1.18,1.98,0.8,1.11,True,0.0,0.0,True,False,,"choose one — • target creature gets -x/-0 until end of turn, where x is the number of cards in your graveyard. • surveil 2."
+"Giott, King of the Dwarves",{R}{W},splash R,card advantage,hardcast,2.0,0.91,0.91,2.07,1.49,0.91,1.11,True,0.0,0.0,False,False,,"you may discard a card. if you do, draw a card."
+Lembas,{2},esper,card advantage,hardcast,2.0,1.92,1.92,0.0,0.96,1.92,1.1,False,0.0,0.0,False,False,,"scry 1, then draw a card."
+Tithing Blade // Consuming Sepulcher,{1}{B},esper,removal,hardcast,2.0,1.92,1.92,0.0,0.96,1.92,1.1,False,0.0,0.0,False,False,,each opponent sacrifices a creature of their choice.
+Rubblebelt Maverick,{G},splash G,card advantage,hardcast,1.0,0.8,0.8,1.15,1.95,0.8,1.1,True,0.0,0.0,True,False,,surveil 2.
+Discerning Peddler,{1}{R},splash R,card advantage,hardcast,2.0,0.91,0.91,2.02,1.47,0.91,1.1,True,0.0,0.0,False,False,,"you may discard a card. if you do, draw a card."
+K'un-Lun Warrior,{1}{R},splash R,card advantage,hardcast,2.0,0.91,0.91,2.02,1.47,0.91,1.1,True,0.0,0.0,False,False,,"you may sacrifice an artifact or discard a card. if you do, draw a card."
+Thriving Grubs,{1}{R},splash R,other,hardcast,2.0,1.0,1.0,1.81,1.4,1.0,1.09,True,0.0,0.0,False,False,,you get {e}{e} .
+Oracle of Tragedy,{1}{U},esper,card advantage,hardcast,2.0,0.91,0.91,1.97,1.44,0.91,1.08,True,0.0,0.0,False,False,,"choose one — • draw a card, then discard a card. • shuffle up to four target cards with mana value 3 or greater from your graveyard into your library."
+Thriving Rats,{1}{B},esper,other,hardcast,2.0,1.0,1.0,1.75,1.37,1.0,1.07,True,0.0,0.0,False,False,,you get {e}{e} .
+Nowhere to Run,{1}{B},esper,removal,hardcast,2.0,1.88,1.88,0.0,0.94,1.88,1.07,False,0.0,0.0,False,False,needs an enemy creature (85%),target creature an opponent controls gets -3/-3 until end of turn.
+Stingscourger,{1}{R},splash R,removal,hardcast,2.0,0.72,0.72,2.29,1.51,0.72,1.07,True,0.0,0.0,False,False,needs an enemy creature (85%),return target creature an opponent controls to its owner's hand.
+Northern Air Temple,{B},esper,other,hardcast,1.0,1.33,1.33,0.0,1.33,1.33,1.06,False,0.0,0.0,True,False,,"each opponent loses x life and you gain x life, where x is the number of shrines you control."
+Abbot of Keral Keep,{1}{R},splash R,card advantage,hardcast,2.0,1.0,1.0,1.69,1.35,1.0,1.05,True,0.0,0.0,False,False,,"exile the top card of your library. until end of turn, you may play that card."
+Sage of Shaila's Claim,{1}{G},splash G,other,hardcast,2.0,1.06,1.06,1.54,1.3,1.06,1.05,True,0.0,0.0,False,False,,you get {e}{e}{e} .
+Progenitor Exarch,{X}{X}{W},,,hardcast,1.0,1.0,0.0,1.63,2.63,0.0,1.05,True,0.0,0.0,,True,trigger depends on kicker / X: a blink re-trigger gets nothing,incubate 3 x times.
+Pollenbright Druid,{1}{G},splash G,other,hardcast,2.0,1.33,1.33,1.01,1.17,1.33,1.05,True,0.0,0.0,False,False,,choose one — • put a +1/+1 counter on target creature. • proliferate.
+Goblin Plate Mail,{1}{B/R},esper,board,hardcast,2.0,1.84,1.84,0.0,0.92,1.84,1.05,False,0.0,0.0,False,False,,"amass goblins 1, then attach name to the amassed army."
+Tempest Harvester,{1}{U},esper,other,hardcast,2.0,1.0,1.0,1.69,1.34,1.0,1.05,True,0.0,0.0,False,False,,you get {e}{e} .
+March from the Black Gate,{1}{B},esper,board,hardcast,2.0,1.84,1.84,0.0,0.92,1.84,1.05,False,0.0,0.0,False,False,,amass orcs 1.
+"Sokka, Bold Boomeranger",{U}{R},splash R,card advantage,hardcast,2.0,1.2,1.2,1.27,1.23,1.2,1.05,True,0.0,0.0,False,False,,"discard up to two cards, then draw that many cards."
+Corroding Dragonstorm,{1}{B},esper,other,hardcast,2.0,1.83,1.83,0.0,0.91,1.83,1.04,False,0.0,0.0,True,False,,each opponent loses 2 life and you gain 2 life. surveil 2.
+Deathcap Marionette,{1}{B},esper,card advantage,hardcast,2.0,1.19,1.19,1.25,1.22,1.19,1.04,True,0.0,0.0,False,False,,you may mill two cards.
+Badgermole Cub,{1}{G},splash G,board,hardcast,2.0,0.68,0.68,2.29,1.48,0.68,1.04,True,0.029,0.0,True,False,,earthbend 1.
+Rayblade Trooper,{2}{W},esper,board,warp,2.0,0.68,0.68,2.29,0.8,2.05,1.04,True,0.0,0.0,True,False,,put a +1/+1 counter on target creature you control.
+Faerie Dreamthief,{B},esper,card advantage,hardcast,1.0,0.4,0.4,1.78,2.18,0.4,1.03,True,0.0,0.0,True,False,,surveil 1.
+Gilded Pinions,{2},esper,mana,hardcast,2.0,1.8,1.8,0.0,0.9,1.8,1.03,False,0.0,0.0,False,False,,create a treasure token.
+Gold Pan,{2},esper,mana,hardcast,2.0,1.8,1.8,0.0,0.9,1.8,1.03,False,0.0,0.0,False,False,,create a treasure token.
+Thieves' Tools,{1}{B},esper,mana,hardcast,2.0,1.8,1.8,0.0,0.9,1.8,1.03,False,0.0,0.0,False,False,,create a treasure token.
+Shipwreck Sifters,{1}{U},esper,card advantage,hardcast,2.0,0.91,0.91,1.75,1.33,0.91,1.02,True,0.0,0.0,False,False,,"draw a card, then discard a card."
+Mardu Woe-Reaper,{W},esper,other,hardcast,1.0,0.5,0.5,1.54,2.04,0.5,1.02,True,0.0,0.0,True,False,,"you may exile target creature card from a graveyard. if you do, you gain 1 life."
+Ticket Tortoise,{2},esper,mana,hardcast,2.0,1.08,1.08,1.41,1.25,1.08,1.02,True,0.0,0.0,False,False,conditional trigger (intervening if): counted at 60%,"if an opponent controls more lands than you, you create a treasure token."
+A.I.M. Synthoids,{2},esper,card advantage,hardcast,2.0,0.8,0.8,1.96,1.38,0.8,1.02,True,0.0,0.0,True,False,,surveil 2.
+"Neelix, Moral Support",{1}{G},splash G,other,hardcast,2.0,1.16,1.16,1.27,1.21,1.16,1.02,True,0.0,0.0,True,False,,create a food token.
+Charmed Stray,{W},esper,board,hardcast,1.0,0.68,0.68,1.18,1.86,0.68,1.02,True,0.0,0.0,True,False,,put a +1/+1 counter on each other creature you control named name.
+Setessan Training,{1}{G},splash G,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Guild Globe,{2},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+"Tea, Earl Grey, Hot",{2},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Blood Fountain,{B},esper,other,hardcast,1.0,1.26,1.26,0.0,1.26,1.26,1.01,False,0.0,0.0,False,False,,create a blood token.
+Hemlock Vial,{1}{B},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,you draw a card and you lose 1 life.
+Flamecache Gecko,{1}{R},splash R,mana,hardcast,2.0,0.68,0.68,2.17,1.43,0.68,1.01,True,0.0,0.0,False,False,conditional trigger (intervening if): counted at 60%,"if an opponent lost life this turn, add {b}{r}."
+Wedding Invitation,{2},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Cloistered Telepath,{1}{U},esper,card advantage,hardcast,2.0,0.91,0.91,1.72,1.32,0.91,1.01,True,0.0,0.0,False,False,,"draw a card, then discard a card."
+Sleeper Dart,{2},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Fate Foretold,{1}{U},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Proft's Eidetic Memory,{1}{U},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Instant Ramen,{2},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Stratus Walk,{1}{U},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Cryogen Relic,{1}{U},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Lithoform Blight,{1}{B},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Spreading Seas,{1}{U},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Bonds of Mortality,{1}{G},splash G,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Guidelight Matrix,{2},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Omni-Cheese Pizza,{2},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Rune of Flight,{1}{U},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Alchemist's Vial,{2},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Elsewhere Flask,{2},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Kaleidostone,{2},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Puca's Eye,{2},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,"draw a card, then choose a color. name becomes the chosen color."
+Prophetic Prism,{2},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Potion of Healing,{1}{W},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Feather of Flight,{1}{W},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Metalspinner's Puzzleknot,{2},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,you draw a card and you lose 1 life.
+Dress Down,{1}{U},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.008,0.0,False,False,,draw a card.
+Eerie Gravestone,{2},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Angelic Gift,{1}{W},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Golden Egg,{2},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Fallaji Archaeologist,{1}{U},esper,board,hardcast,2.0,1.05,1.05,1.42,1.24,1.05,1.01,True,0.01,0.0,True,False,,"mill three cards. you may put a noncreature, nonland card from among the cards milled this way into your hand. if you don't, put a +1/+1 counter on name."
+Topplegeist,{W},esper,disruption,hardcast,1.0,0.31,0.31,1.91,2.22,0.31,1.01,True,0.0,0.0,False,False,needs an enemy creature (85%),tap target creature an opponent controls.
+Rune of Speed,{1}{R},splash R,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Rune of Mortality,{1}{B},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Nylea's Presence,{1}{G},splash G,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Cartouche of Knowledge,{1}{U},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Futurist Forge,{1}{U},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Chosen by Heliod,{1}{W},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Spare Supplies,{2},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Kenrith's Transformation,{1}{G},splash G,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Scourgemark,{1}{B},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Energy Refractor,{2},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Confounding Conundrum,{1}{U},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Karametra's Favor,{1}{G},splash G,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Carrot Cake,{1}{W},esper,board,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,create a 1/1 white rabbit creature token and scry 1.
+Mephitic Draught,{1}{B},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,you draw a card and you lose 1 life.
+Rune of Sustenance,{1}{W},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Ichor Wellspring,{2},esper,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Urban Utopia,{1}{G},splash G,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Rune of Might,{1}{G},splash G,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Ground Seal,{1}{G},splash G,card advantage,hardcast,2.0,1.78,1.78,0.0,0.89,1.78,1.01,False,0.0,0.0,False,False,,draw a card.
+Aether Poisoner,{1}{B},esper,other,hardcast,2.0,1.0,1.0,1.51,1.26,1.0,1.0,True,0.0,0.0,False,False,,you get {e}{e} .
+Invasion of Ergamon // Truga Cliffcharger,{R}{G},shell +RG,card advantage,hardcast,2.0,1.72,1.72,0.0,0.86,1.72,0.98,False,0.0,0.0,False,False,,"create a treasure token. then you may discard a card. if you do, draw a card."
+Pterafractyl,{X}{G}{U},splash G,other,hardcast,2.0,1.0,1.0,1.43,1.21,1.0,0.98,True,0.0,0.0,True,False,,you gain 2 life.
+Sunshower Druid,{G},splash G,other,hardcast,1.0,0.74,0.74,0.95,1.69,0.74,0.97,True,0.0,0.0,True,False,,put a +1/+1 counter on target creature and you gain 1 life.
+Harrier Strix,{U},esper,disruption,hardcast,1.0,0.31,0.31,1.78,2.1,0.31,0.97,True,0.0,0.0,False,False,needs an enemy creature (85%),tap target permanent.
+Bellowing Crier,{1}{U},esper,card advantage,hardcast,2.0,0.91,0.91,1.54,1.23,0.91,0.96,True,0.0,0.0,False,False,,"draw a card, then discard a card."
+Glassblower's Puzzleknot,{2},esper,other,hardcast,2.0,1.68,1.68,0.0,0.84,1.68,0.96,False,0.0,0.0,False,False,,"scry 2, then you get {e}{e}."
+Spotcycle Scouter,{1}{W},esper,card advantage,hardcast,2.0,1.68,1.68,0.0,0.84,1.68,0.96,False,0.0,0.0,True,False,,scry 2.
+Glint-Sleeve Siphoner,{1}{B},esper,other,hardcast,2.0,1.0,1.0,1.35,1.18,1.0,0.96,True,0.0,0.0,False,False,,you get {e} .
+Inverted Iceberg // Iceberg Titan,{1}{U},esper,card advantage,hardcast,2.0,1.67,1.67,0.0,0.84,1.67,0.96,False,0.0,0.0,False,False,,"mill a card, then draw a card."
+Guardian of Pilgrims,{1}{W},esper,board,hardcast,2.0,0.68,0.68,2.02,1.35,0.68,0.96,True,0.0,0.0,True,False,,target creature gets +1/+1 until end of turn.
+Omen of the Dead,{B},esper,card advantage,hardcast,1.0,1.2,1.2,0.0,1.2,1.2,0.96,False,0.0,0.0,False,False,finds a creature card 60% of the time,return target creature card from your graveyard to your hand.
+Kinsbaile Skirmisher,{1}{W},esper,board,hardcast,2.0,0.68,0.68,2.02,1.35,0.68,0.96,True,0.0,0.0,True,False,,target creature gets +1/+1 until end of turn.
+Fissure Wizard,{1}{R},splash R,card advantage,hardcast,2.0,0.91,0.91,1.54,1.23,0.91,0.96,True,0.0,0.0,False,False,,"you may discard a card. if you do, draw a card."
+Scrapwork Mutt,{2},esper,card advantage,hardcast,2.0,0.91,0.91,1.54,1.23,0.91,0.96,True,0.0,0.0,False,False,,"you may discard a card. if you do, draw a card."
+Miles Morales // Ultimate Spider-Man,{1}{G},splash G,board,hardcast,2.0,0.68,0.68,1.98,1.33,0.68,0.96,True,0.0,0.0,True,False,,put a +1/+1 counter on each of up to two target creatures.
+Splitskin Doll,{1}{W},esper,card advantage,hardcast,2.0,0.91,0.91,1.54,1.23,0.91,0.96,True,0.0,0.0,False,False,,draw a card. then discard a card unless you control another creature with power 2 or less.
+Immersturm Raider,{1}{R},splash R,card advantage,hardcast,2.0,0.91,0.91,1.54,1.23,0.91,0.96,True,0.0,0.0,False,False,,"you may discard a card. if you do, draw a card."
+Chainsaw,{1}{R},splash R,removal,hardcast,2.0,1.67,1.67,0.0,0.83,1.67,0.95,False,0.0,0.0,False,False,needs an enemy creature (85%),it deals 3 damage to up to one target creature.
+Eye of Vecna,{2},esper,card advantage,hardcast,2.0,1.66,1.66,0.0,0.83,1.66,0.95,False,0.0,0.0,False,False,,you draw a card and you lose 2 life.
+Blister Beetle,{1}{B},esper,removal,hardcast,2.0,1.15,1.15,1.01,1.08,1.15,0.95,True,0.0,0.0,False,False,needs an enemy creature (85%),target creature gets -1/-1 until end of turn.
+Kitesail Freebooter,{1}{B},esper,disruption,hardcast,2.0,1.0,0.2,2.12,1.56,0.2,0.95,True,0.0,0.0,False,False,"O-ring style: a blink returns the old target, so re-triggering only swaps targets (20%)","target opponent reveals their hand. you choose a noncreature, nonland card from it. exile that card until name leaves the battlefield."
+Jade Bearer,{G},splash G,board,hardcast,1.0,0.68,0.68,1.01,1.69,0.68,0.95,True,0.0,0.0,True,False,,put a +1/+1 counter on another target merfolk you control.
+Oath of Chandra,{1}{R},splash R,removal,hardcast,2.0,1.67,1.67,0.0,0.83,1.67,0.95,False,0.0,0.0,False,False,needs an enemy creature (85%),it deals 3 damage to target creature an opponent controls.
+Blood Spatter Analysis,{B}{R},splash R,removal,hardcast,2.0,1.67,1.67,0.0,0.83,1.67,0.95,False,0.0,0.0,False,False,needs an enemy creature (85%),it deals 3 damage to target creature an opponent controls.
+Trial of Ambition,{1}{B},esper,removal,hardcast,2.0,1.64,1.64,0.0,0.82,1.64,0.94,False,0.0,0.0,False,False,needs an enemy creature (85%),target opponent sacrifices a creature of their choice.
+Sporogenic Infection,{1}{B},esper,removal,hardcast,2.0,1.64,1.64,0.0,0.82,1.64,0.94,False,0.0,0.0,False,False,needs an enemy creature (85%),target player sacrifices a creature of their choice other than enchanted creature.
+Miasmic Mummy,{1}{B},esper,disruption,hardcast,2.0,0.64,0.64,2.02,1.33,0.64,0.94,True,0.0,0.0,False,False,symmetric (opponent gets it too) ; each player discards: you lose a card too,each player discards a card.
+Invasion of Azgol // Ashen Reaper,{B}{R},splash R,removal,hardcast,2.0,1.64,1.64,0.0,0.82,1.64,0.94,False,0.0,0.0,False,False,needs an enemy creature (85%),target player sacrifices a creature or planeswalker of their choice and loses 1 life.
+Mouser Foundry,{1}{R},splash R,board,hardcast,2.0,1.63,1.63,0.0,0.82,1.63,0.93,False,0.0,0.0,False,False,,create a 1/1 colorless robot artifact creature token.
+Kyoshi Battle Fan,{2},esper,board,hardcast,2.0,1.63,1.63,0.0,0.82,1.63,0.93,False,0.0,0.0,False,False,,"create a 1/1 white ally creature token, then attach name to it."
+Courier's Briefcase,{1}{G},splash G,board,hardcast,2.0,1.63,1.63,0.0,0.82,1.63,0.93,False,0.0,0.0,False,False,,create a 1/1 green and white citizen creature token.
+Ancestral Blade,{1}{W},esper,board,hardcast,2.0,1.63,1.63,0.0,0.82,1.63,0.93,False,0.0,0.0,False,False,,"create a 1/1 white soldier creature token, then attach name to it."
+Servo Schematic,{2},esper,board,hardcast,2.0,1.63,1.63,0.0,0.82,1.63,0.93,False,0.0,0.0,False,False,,create a 1/1 colorless servo artifact creature token.
+Citizen's Crowbar,{1}{W},esper,board,hardcast,2.0,1.63,1.63,0.0,0.82,1.63,0.93,False,0.0,0.0,False,False,,"create a 1/1 green and white citizen creature token, then attach name to it."
+Barbed Spike,{1}{W},esper,board,hardcast,2.0,1.63,1.63,0.0,0.82,1.63,0.93,False,0.0,0.0,False,False,,"create a 1/1 colorless thopter artifact creature token with flying, then attach name to it."
+Glimmerlight,{2},esper,board,hardcast,2.0,1.63,1.63,0.0,0.82,1.63,0.93,False,0.0,0.0,False,False,,create a 1/1 white glimmer enchantment creature token.
+Nurturing Presence,{1}{W},esper,board,hardcast,2.0,1.63,1.63,0.0,0.82,1.63,0.93,False,0.0,0.0,False,False,,create a 1/1 white spirit creature token with flying.
+Stalactite Dagger,{2},esper,board,hardcast,2.0,1.63,1.63,0.0,0.82,1.63,0.93,False,0.0,0.0,False,False,,create a 1/1 colorless shapeshifter creature token with changeling.
+"Invasion of Kaladesh // Aetherwing, Golden-Scale Flagship",{U}{R},splash R,board,hardcast,2.0,1.63,1.63,0.0,0.82,1.63,0.93,False,0.0,0.0,False,False,,create a 1/1 colorless thopter artifact creature token with flying.
+Mask of Immolation,{1}{R},splash R,board,hardcast,2.0,1.63,1.63,0.0,0.82,1.63,0.93,False,0.0,0.0,False,False,,"create a 1/1 red elemental creature token, then attach name to it."
+Norn's Inquisitor,{1}{W},esper,board,hardcast,2.0,1.0,1.0,1.27,1.13,1.0,0.93,True,0.0,0.0,False,False,,incubate 2.
+Cogworker's Puzzleknot,{2},esper,board,hardcast,2.0,1.63,1.63,0.0,0.82,1.63,0.93,False,0.0,0.0,False,False,,create a 1/1 colorless servo artifact creature token.
+Headsplitter,{1}{R},splash R,board,hardcast,2.0,1.63,1.63,0.0,0.82,1.63,0.93,False,0.0,0.0,False,False,,"create a 1/1 black assassin creature token with menace, then attach name to it."
+Vampire Socialite,{B}{R},splash R,board,hardcast,2.0,0.41,0.41,2.4,1.41,0.41,0.92,True,0.0,0.0,True,False,conditional trigger (intervening if): counted at 60%,"if an opponent lost life this turn, put a +1/+1 counter on each other vampire you control."
+Mindful Biomancer,{1}{G},splash G,other,hardcast,2.0,0.5,0.5,2.17,1.33,0.5,0.91,True,0.0,0.0,True,False,,you gain 1 life.
+Corridor Monitor,{1}{U},esper,disruption,hardcast,2.0,0.37,0.37,2.44,1.41,0.37,0.91,True,0.0,0.0,False,False,,untap target artifact or creature you control.
+Cauldron Familiar,{B},esper,other,hardcast,1.0,0.56,0.56,1.15,1.71,0.56,0.91,True,0.01,0.0,True,False,,each opponent loses 1 life and you gain 1 life.
+Voyager Glidecar,{W},esper,card advantage,hardcast,1.0,1.14,1.14,0.0,1.14,1.14,0.91,False,0.0,0.0,True,False,,scry 1.
+Foul Watcher,{1}{U},esper,card advantage,hardcast,2.0,0.4,0.4,2.39,1.39,0.4,0.91,True,0.0,0.0,True,False,,surveil 1.
+Sentinel Totem,{1},esper,card advantage,hardcast,1.0,1.14,1.14,0.0,1.14,1.14,0.91,False,0.0,0.0,True,False,,scry 1.
+Network Disruptor,{U},esper,disruption,hardcast,1.0,0.31,0.31,1.64,1.95,0.31,0.91,True,0.0,0.0,False,False,needs an enemy creature (85%),tap target permanent.
+"Yoshimaru, Scrappy Stray",{1}{G},splash G,removal,hardcast,2.0,1.0,1.0,1.15,1.08,1.0,0.9,True,0.0,0.0,False,False,,another target creature you control fights up to one target creature an opponent controls.
+Merfolk Skydiver,{G}{U},splash G,board,hardcast,2.0,0.68,0.68,1.78,1.23,0.68,0.9,True,0.0,0.0,True,False,,put a +1/+1 counter on target creature you control.
+Arbaaz Mir,{R}{W},splash R,other,hardcast,2.0,0.56,0.56,2.02,1.29,0.56,0.9,True,0.0,0.0,True,False,,name deals 1 damage to each opponent and you gain 1 life.
+Ainok Wayfarer,{1}{G},splash G,board,hardcast,2.0,1.05,1.05,1.01,1.03,1.05,0.89,True,0.0,0.0,True,False,,"mill three cards. you may put a land card from among them into your hand. if you don't, put a +1/+1 counter on name."
+"Flash Thompson, Spider-Fan",{1}{W},esper,disruption,hardcast,2.0,0.46,0.46,2.2,1.33,0.46,0.89,True,0.0,0.0,False,False,,choose one or both — • heckle — tap target creature. • hero worship — untap target creature.
+Blanchwood Prowler,{1}{G},splash G,board,hardcast,2.0,1.05,1.05,1.01,1.03,1.05,0.89,True,0.0,0.0,True,False,,"mill three cards. you may put a land card from among the cards milled this way into your hand. if you don't, put a +1/+1 counter on name."
+Spellstutter Sprite,{1}{U},esper,disruption,hardcast,2.0,0.65,0.65,1.81,1.23,0.65,0.89,True,0.0,0.0,False,False,blinked at sorcery timing it rarely has a spell to hit (35%),"counter target spell with mana value x or less, where x is the number of faeries you control."
+Floriferous Vinewall,{1}{G},splash G,card advantage,hardcast,2.0,1.42,1.42,0.27,0.85,1.42,0.89,True,0.0,0.0,True,False,,look at the top six cards of your library. you may reveal a land card from among them and put it into your hand. put the rest on the bottom of your library in a random order.
+Jeskai Barricade,{1}{W},esper,removal,hardcast,2.0,0.85,0.85,1.41,1.13,0.85,0.89,True,0.0,0.0,False,False,,you may return another target creature you control to its owner's hand.
+Voldaren Epicure,{R},splash R,disruption,hardcast,1.0,0.6,0.6,1.01,1.6,0.6,0.88,True,0.0,0.0,False,False,,it deals 1 damage to each opponent. create a blood token.
+Shire Shirriff,{1}{W},esper,removal,hardcast,2.0,0.85,0.17,2.06,1.45,0.17,0.88,True,0.0,0.0,False,False,"needs an enemy creature (85%) ; O-ring style: a blink returns the old target, so re-triggering only swaps targets (20%)","you may sacrifice a token. when you do, exile target creature an opponent controls until name leaves the battlefield."
+Masked Vandal,{1}{G},splash G,disruption,hardcast,2.0,0.47,0.47,2.11,1.29,0.47,0.87,True,0.0,0.0,False,False,needs an artifact/enchantment (55%),"you may exile a creature card from your graveyard. if you do, exile target artifact or enchantment an opponent controls."
+Duskshell Crawler,{1}{G},splash G,board,hardcast,2.0,0.68,0.68,1.69,1.19,0.68,0.87,True,0.0,0.0,True,False,,put a +1/+1 counter on target creature.
+Proctor of Potential,{W}{U},esper,card advantage,hardcast,2.0,0.4,0.4,2.23,1.31,0.4,0.87,True,0.0,0.0,True,False,,surveil 1.
+Shortcut to Mushrooms,{1}{G},splash G,other,hardcast,2.0,1.51,1.51,0.0,0.76,1.51,0.87,False,0.0,0.0,False,False,,the ring tempts you.
+Satyr Wayfinder,{1}{G},splash G,card advantage,hardcast,2.0,1.0,1.0,1.01,1.0,1.0,0.86,True,0.0,0.0,False,False,,reveal the top four cards of your library. you may put a land card from among them into your hand. put the rest into your graveyard.
+Pendulum of Patterns,{2},esper,other,hardcast,2.0,1.5,1.5,0.0,0.75,1.5,0.86,False,0.0,0.0,True,False,,you gain 3 life.
+Sylvan Ranger,{1}{G},splash G,mana,hardcast,2.0,1.0,1.0,1.01,1.0,1.0,0.86,True,0.0,0.0,False,False,,"you may search your library for a basic land card, reveal it, put it into your hand, then shuffle."
+Woodweaver's Puzzleknot,{2},esper,other,hardcast,2.0,1.5,1.5,0.0,0.75,1.5,0.86,False,0.0,0.0,True,False,,you gain 3 life and get {e}{e}{e} .
+Stronghold Arena,{1}{B},esper,other,hardcast,2.0,1.5,1.5,0.0,0.75,1.5,0.86,False,0.0,0.0,True,False,,you gain 3 life for each time it was kicked.
+"Kroxa, Titan of Death's Hunger",{B}{R},splash R,disruption,hardcast,2.0,1.5,1.5,6.09,0.75,1.5,0.86,True,0.002,0.0,False,False,sacrifices itself unless...: blink resets it ; its own 'sacrifice unless' trigger fires again on every blink: body is never kept,"sacrifice it unless it escaped. each opponent discards a card, then each opponent who didn't discard a nonland card this way loses 3 life."
+Bogwater Lumaret,{B}{G},splash G,other,hardcast,2.0,0.5,0.5,2.02,1.26,0.5,0.86,True,0.0,0.0,True,False,,you gain 1 life.
+Divine Favor,{1}{W},esper,other,hardcast,2.0,1.5,1.5,0.0,0.75,1.5,0.86,False,0.0,0.0,True,False,,you gain 3 life.
+Tenth District Guard,{1}{W},esper,board,hardcast,2.0,0.5,0.5,2.02,1.26,0.5,0.86,True,0.0,0.0,True,False,,target creature gets +0/+1 until end of turn.
+Kithkin Zealot,{1}{W},esper,other,hardcast,2.0,0.5,0.5,1.96,1.23,0.5,0.85,True,0.0,0.0,True,False,,you gain 1 life for each black and/or red permanent target opponent controls.
+Dredger's Insight,{1}{G},splash G,card advantage,hardcast,2.0,1.49,1.49,0.0,0.75,1.49,0.85,False,0.003,0.0,False,False,,"mill four cards. you may put an artifact, creature, or land card from among the milled cards into your hand."
+Foundation Breaker,{3}{G},splash G,disruption,evoke,2.0,0.47,0.47,2.02,0.23,2.49,0.85,True,0.0,0.0,False,False,needs an artifact/enchantment (55%),you may destroy target artifact or enchantment.
+War Priest of Thune,{1}{W},esper,disruption,hardcast,2.0,0.47,0.47,2.02,1.25,0.47,0.85,True,0.0,0.0,False,False,needs an artifact/enchantment (55%),you may destroy target enchantment.
+Pit Keeper,{1}{B},esper,card advantage,hardcast,2.0,0.72,0.72,1.54,1.13,0.72,0.85,True,0.0,0.0,False,False,finds a creature card 60% of the time ; conditional trigger (intervening if): counted at 60%,"if you have four or more creature cards in your graveyard, you may return target creature card from your graveyard to your hand."
+Rise of the Hobgoblins,{R/W}{R/W},esper,board,hardcast,2.0,1.47,1.47,0.0,0.73,1.47,0.84,False,0.0,0.0,False,False,trigger asks you to pay 1 more mana,"you may pay {x}. if you do, create x 1/1 red and white goblin soldier creature tokens."
+Case of the Filched Falcon,{U},esper,card advantage,hardcast,1.0,1.04,1.04,0.0,1.04,1.04,0.83,False,0.0,0.0,False,False,,investigate.
+Foraging Wickermaw,{2},esper,card advantage,hardcast,2.0,0.4,0.4,2.11,1.25,0.4,0.83,True,0.0,0.0,True,False,,surveil 1.
+"Lazav, the Multifarious",{U}{B},esper,card advantage,hardcast,2.0,0.4,0.4,2.11,1.25,0.4,0.83,True,0.0,0.0,True,False,,surveil 1.
+Guac & Marshmallow Pizza,{G},splash G,board,hardcast,1.0,1.04,1.04,0.0,1.04,1.04,0.83,False,0.0,0.0,True,False,,target creature gets +2/+2 until end of turn. untap it.
+Adder-Staff Boggart,{1}{R},splash R,board,hardcast,2.0,0.68,0.68,1.54,1.11,0.68,0.83,True,0.0,0.0,True,False,,"clash with an opponent. if you win, put a +1/+1 counter on name."
+Lys Alana Informant,{1}{G},splash G,card advantage,hardcast,2.0,0.4,0.4,2.09,1.24,0.4,0.82,True,0.0,0.0,True,False,,surveil 1.
+Wary Watchdog,{1}{G},splash G,card advantage,hardcast,2.0,0.4,0.4,2.09,1.24,0.4,0.82,True,0.0,0.0,True,False,,surveil 1.
+Wary Thespian,{1}{G},splash G,card advantage,hardcast,2.0,0.4,0.4,2.09,1.24,0.4,0.82,True,0.0,0.0,True,False,,surveil 1.
+Ironpaw Aspirant,{1}{W},esper,board,hardcast,2.0,0.68,0.68,1.48,1.08,0.68,0.81,True,0.0,0.0,True,False,,put a +1/+1 counter on target creature.
+Merfolk Trickster,{U}{U},esper,disruption,hardcast,2.0,0.31,0.31,2.2,1.26,0.31,0.81,True,0.0,0.0,False,False,needs an enemy creature (85%),tap target creature an opponent controls. it loses all abilities until end of turn.
+Leonin Relic-Warder,{W}{W},esper,disruption,hardcast,2.0,0.47,0.09,2.29,1.38,0.09,0.81,True,0.0,0.0,False,False,"needs an artifact/enchantment (55%) ; O-ring style: a blink returns the old target, so re-triggering only swaps targets (20%)",you may exile target artifact or enchantment.
+Fortress Kin-Guard,{1}{W},esper,board,hardcast,2.0,0.68,0.68,1.48,1.08,0.68,0.81,True,0.0,0.0,True,False,,it endures 1.
+Jeong Jeong's Deserters,{1}{W},esper,board,hardcast,2.0,0.68,0.68,1.48,1.08,0.68,0.81,True,0.0,0.0,True,False,,put a +1/+1 counter on target creature.
+Kujar Seedsculptor,{1}{G},splash G,board,hardcast,2.0,0.68,0.68,1.48,1.08,0.68,0.81,True,0.0,0.0,True,False,,put a +1/+1 counter on target creature you control.
+Invasion of Ixalan // Belligerent Regisaur,{1}{G},splash G,card advantage,hardcast,2.0,1.42,1.42,0.0,0.71,1.42,0.81,False,0.0,0.0,True,False,,look at the top five cards of your library. you may reveal a permanent card from among them and put it into your hand. put the rest on the bottom of your library in a random order.
+Meltstrider's Resolve,{G},splash G,removal,hardcast,1.0,1.0,1.0,0.0,1.0,1.0,0.8,False,0.0,0.0,False,False,,enchanted creature fights up to one target creature an opponent controls.
+Well-Worn Spatula,{1},esper,other,hardcast,1.0,1.0,1.0,0.0,1.0,1.0,0.8,False,0.0,0.0,True,False,,you gain 2 life.
+Does Machines,{1}{U},esper,card advantage,hardcast,2.0,1.39,1.39,0.0,0.7,1.39,0.8,False,0.0,0.0,False,False,,"mill two cards, draw two cards, then discard two cards."
+Glint Hawk,{W},esper,other,hardcast,1.0,1.0,1.0,2.66,1.0,1.0,0.8,True,0.0,0.0,False,False,sacrifices itself unless...: blink resets it ; its own 'sacrifice unless' trigger fires again on every blink: body is never kept,sacrifice it unless you return an artifact you control to its owner's hand.
+Inventor's Axe,{R},splash R,other,hardcast,1.0,1.0,1.0,0.0,1.0,1.0,0.8,False,0.0,0.0,False,False,,you get {e}{e} . attach it to target creature you control.
+Scythe Tiger,{G},splash G,other,hardcast,1.0,1.0,1.0,2.5,1.0,1.0,0.8,True,0.0,0.0,False,False,sacrifices itself unless...: blink resets it ; its own 'sacrifice unless' trigger fires again on every blink: body is never kept,sacrifice it unless you sacrifice a land.
+Experimental Synthesizer,{R},splash R,card advantage,hardcast,1.0,1.0,1.0,0.0,1.0,1.0,0.8,False,0.002,0.0,False,False,,"exile the top card of your library. until end of turn, you may play that card."
+Emergency Medical Hologram,{W},esper,other,hardcast,1.0,0.74,0.74,0.47,1.21,0.74,0.78,True,0.0,0.0,True,False,,put a +1/+1 counter on target creature. you gain 1 life.
+Vexing Drone,{1}{W},esper,disruption,hardcast,2.0,0.31,0.31,2.02,1.17,0.31,0.76,True,0.0,0.0,False,False,needs an enemy creature (85%),tap target creature an opponent controls.
+"Morlun, Devourer of Spiders",{X}{B}{B},,,hardcast,2.0,0.67,0.0,1.99,1.33,0.0,0.76,True,0.0,0.0,,True,trigger depends on kicker / X: a blink re-trigger gets nothing,he deals x damage to target opponent.
+Obsessive Skinner,{1}{G},splash G,board,hardcast,2.0,0.68,0.68,1.28,0.98,0.68,0.75,True,0.0,0.0,True,False,,put a +1/+1 counter on target creature.
+Thalia's Lieutenant,{1}{W},esper,board,hardcast,2.0,0.68,0.68,1.27,0.98,0.68,0.75,True,0.0,0.0,True,False,,put a +1/+1 counter on each other human you control.
+Akoum Battlesinger,{1}{R},splash R,board,hardcast,2.0,0.68,0.68,1.22,0.95,0.68,0.74,True,0.0,0.0,True,False,,you may have ally creatures you control get +1/+0 until end of turn.
+Type-2 Phaser,{2},esper,disruption,hardcast,2.0,1.29,1.29,0.0,0.64,1.29,0.74,False,0.0,0.0,False,False,needs an enemy creature (85%),tap target creature an opponent controls and put a stun counter on it.
+Codespell Cleric,{W},esper,board,hardcast,1.0,0.41,0.41,1.04,1.45,0.41,0.74,True,0.0,0.0,True,False,conditional trigger (intervening if): counted at 60%,"if it was the second spell you cast this turn, put a +1/+1 counter on target creature."
+Forge Devil,{R},splash R,removal,hardcast,1.0,0.42,0.42,1.01,1.43,0.42,0.74,True,0.0,0.0,False,False,needs an enemy creature (85%),it deals 1 damage to target creature and 1 damage to you.
+Lodestone Needle // Guidestone Compass,{1}{U},esper,disruption,hardcast,2.0,1.29,1.29,0.0,0.64,1.29,0.74,False,0.0,0.0,False,False,needs an enemy creature (85%),tap up to one target artifact or creature and put two stun counters on it.
+"Teyo, Lightshield Expert",{1}{W},esper,board,hardcast,2.0,0.68,0.68,1.18,0.93,0.68,0.73,True,0.0,0.015625,True,False,,target permanent you control gains hexproof until end of turn. put a +1/+1 counter on it if it's a creature. put a loyalty counter on it if it's a planeswalker.
+Disturbing Conversion,{1}{U},esper,other,hardcast,2.0,1.27,1.27,0.0,0.64,1.27,0.73,False,0.0,0.0,True,False,symmetric (opponent gets it too),each player mills two cards.
+Hada Freeblade,{W},esper,board,hardcast,1.0,0.68,0.68,0.47,1.15,0.68,0.73,True,0.0,0.0,True,False,,you may put a +1/+1 counter on name.
+Voracious Hydra,{X}{G}{G},shell +G,removal,hardcast,2.0,1.0,1.0,0.56,0.78,1.0,0.73,True,0.0,0.0,False,False,,choose one — • double the number of +1/+1 counters on name. • name fights target creature you don't control.
+Bond Beetle,{G},splash G,board,hardcast,1.0,0.68,0.68,0.47,1.15,0.68,0.73,True,0.0,0.0,True,False,,put a +1/+1 counter on target creature.
+Sanguine Statuette,{1}{R},splash R,other,hardcast,2.0,1.26,1.26,0.0,0.63,1.26,0.72,False,0.0,0.0,False,False,,create a blood token.
+Guardian Gladewalker,{1}{G},splash G,board,hardcast,2.0,0.68,0.68,1.15,0.92,0.68,0.72,True,0.0,0.0,True,False,,put a +1/+1 counter on target creature.
+Kazandu Blademaster,{W}{W},esper,board,hardcast,2.0,0.68,0.68,1.17,0.93,0.68,0.72,True,0.0,0.0,True,False,,you may put a +1/+1 counter on name.
+Gibbering Fiend,{1}{R},splash R,disruption,hardcast,2.0,0.33,0.33,1.81,1.07,0.33,0.71,True,0.0,0.0,False,False,,it deals 1 damage to each opponent.
+Cybernetic Specialist,{2},esper,card advantage,hardcast,2.0,0.4,0.4,1.69,1.04,0.4,0.71,True,0.0,0.0,True,False,,surveil 1.
+Earth King's Lieutenant,{G}{W},splash G,board,hardcast,2.0,0.68,0.68,1.1,0.89,0.68,0.7,True,0.0,0.0,True,False,,put a +1/+1 counter on each other ally creature you control.
+"Path of Mettle // Metzali, Tower of Triumph",{R}{W},splash R,removal,hardcast,2.0,1.21,1.21,0.0,0.61,1.21,0.69,False,0.0,0.0,False,False,,"it deals 1 damage to each creature that doesn't have first strike, double strike, vigilance, or haste."
+Sorcerer Class,{U}{R},splash R,card advantage,hardcast,2.0,1.2,1.2,0.0,0.6,1.2,0.69,False,0.0,0.0,False,False,,"draw two cards, then discard two cards."
+Legion Extruder,{1}{R},splash R,removal,hardcast,2.0,1.2,1.2,0.0,0.6,1.2,0.69,False,0.0,0.0,False,False,,it deals 2 damage to any target.
+Spiteful Banditry,{X}{R}{R},,,hardcast,2.0,2.42,0.0,0.0,1.21,0.0,0.69,False,0.0,0.0,,True,trigger depends on kicker / X: a blink re-trigger gets nothing,it deals x damage to each creature.
+Omen of the Forge,{1}{R},splash R,removal,hardcast,2.0,1.2,1.2,0.0,0.6,1.2,0.69,False,0.0,0.0,False,False,,it deals 2 damage to any target.
+Ironshell Beetle,{1}{G},splash G,board,hardcast,2.0,0.68,0.68,1.01,0.84,0.68,0.68,True,0.0,0.0,True,False,,put a +1/+1 counter on target creature.
+Timberland Guide,{1}{G},splash G,board,hardcast,2.0,0.68,0.68,1.01,0.84,0.68,0.68,True,0.0,0.0,True,False,,put a +1/+1 counter on target creature.
+Oran-Rief Survivalist,{1}{G},splash G,board,hardcast,2.0,0.68,0.68,1.01,0.84,0.68,0.68,True,0.0,0.0,True,False,,you may put a +1/+1 counter on name.
+Ainok Guide,{1}{G},splash G,board,hardcast,2.0,0.68,0.68,1.01,0.84,0.68,0.68,True,0.0,0.0,True,False,,"choose one — • put a +1/+1 counter on name. • search your library for a basic land card, reveal it, then shuffle and put that card on top."
+Backup Agent,{1}{W},esper,board,hardcast,2.0,0.68,0.68,1.01,0.84,0.68,0.68,True,0.0,0.0,True,False,,put a +1/+1 counter on target creature.
+Fear of Death,{1}{U},esper,card advantage,hardcast,2.0,1.19,1.19,0.0,0.6,1.19,0.68,False,0.0,0.0,False,False,,mill two cards.
+Song of Stupefaction,{1}{U},esper,card advantage,hardcast,2.0,1.19,1.19,0.0,0.6,1.19,0.68,False,0.0,0.0,False,False,,you may mill two cards.
+Dauntless Survivor,{1}{G},splash G,board,hardcast,2.0,0.68,0.68,1.01,0.84,0.68,0.68,True,0.0,0.0,True,False,,put a +1/+1 counter on target creature.
+Case of the Gorgon's Kiss,{B},esper,removal,hardcast,1.0,0.85,0.85,0.0,0.85,0.85,0.68,False,0.0,0.0,False,False,needs an enemy creature (85%) ; target must have been dealt damage / be in combat (35%),destroy up to one target creature that was dealt damage this turn.
+Satyr Grovedancer,{1}{G},splash G,board,hardcast,2.0,0.68,0.68,1.01,0.84,0.68,0.68,True,0.0,0.0,True,False,,put a +1/+1 counter on target creature.
+Dune Drifter,{X}{W}{B},,,hardcast,2.0,2.35,0.0,0.0,1.18,0.0,0.67,False,0.0,0.0,,True,finds a creature card 60% of the time ; trigger depends on kicker / X: a blink re-trigger gets nothing,return target artifact or creature card with mana value x or less from your graveyard to the battlefield.
+Sanitation Automaton,{2},esper,card advantage,hardcast,2.0,0.4,0.4,1.54,0.97,0.4,0.67,True,0.0,0.0,True,False,,surveil 1.
+Replicator,{2},esper,other,hardcast,2.0,1.16,1.16,0.0,0.58,1.16,0.66,False,0.0,0.0,True,False,,create a food token.
+Trail of Crumbs,{1}{G},splash G,other,hardcast,2.0,1.16,1.16,0.0,0.58,1.16,0.66,False,0.0,0.0,True,False,,create a food token.
+Bumbleflower's Sharepot,{2},esper,other,hardcast,2.0,1.16,1.16,0.0,0.58,1.16,0.66,False,0.0,0.0,True,False,,create a food token.
+Marit Lage's Slumber,{1}{U},esper,card advantage,hardcast,2.0,1.14,1.14,0.0,0.57,1.14,0.65,False,0.0,0.0,True,False,,scry 1.
+Gatecreeper Vine,{1}{G},splash G,mana,hardcast,2.0,1.0,1.0,0.27,0.64,1.0,0.65,True,0.0,0.0,False,False,,"you may search your library for a basic land card or a gate card, reveal it, put it into your hand, then shuffle."
+Rotting Rats,{1}{B},esper,disruption,hardcast,2.0,0.64,0.64,1.01,0.82,0.64,0.65,True,0.0,0.0,False,False,symmetric (opponent gets it too) ; each player discards: you lose a card too,each player discards a card.
+"Fblthp, Knows the Way",{X}{G}{G},,,hardcast,2.0,1.0,0.0,1.22,1.11,0.0,0.63,True,0.0,0.0,,True,trigger depends on kicker / X: a blink re-trigger gets nothing,"search your library for up to x basic land cards with different names, reveal them, put them into your hand, then shuffle."
+Somnomancer,{1}{W/U},esper,disruption,hardcast,2.0,0.31,0.31,1.54,0.93,0.31,0.62,True,0.0,0.0,False,False,needs an enemy creature (85%),you may tap target creature.
+Leonin Snarecaster,{1}{W},esper,disruption,hardcast,2.0,0.31,0.31,1.54,0.93,0.31,0.62,True,0.0,0.0,False,False,needs an enemy creature (85%),you may tap target creature.
+Barrier of Bones,{B},esper,card advantage,hardcast,1.0,0.4,0.4,0.75,1.15,0.4,0.62,True,0.0,0.0,True,False,,surveil 1.
+Solar Transformer,{2},esper,other,hardcast,2.0,1.06,1.06,0.0,0.53,1.06,0.61,False,0.0,0.0,False,False,,you get {e}{e}{e} .
+Chthonian Nightmare,{1}{B},esper,other,hardcast,2.0,1.06,1.06,0.0,0.53,1.06,0.61,False,0.0,0.0,False,False,,you get {e}{e}{e} .
+Akki Rockspeaker,{1}{R},splash R,mana,hardcast,2.0,0.57,0.57,1.01,0.79,0.57,0.61,True,0.0,0.0,False,False,,add {r}.
+Sparkmage Apprentice,{1}{R},splash R,removal,hardcast,2.0,0.56,0.56,1.01,0.78,0.56,0.61,True,0.0,0.0,False,False,,it deals 1 damage to any target.
+Air Nomad Legacy,{W}{U},esper,card advantage,hardcast,2.0,1.04,1.04,0.0,0.52,1.04,0.6,False,0.0,0.0,False,False,,create a clue token.
+Obsessive Pursuit,{1}{B},esper,card advantage,hardcast,2.0,1.04,1.04,0.0,0.52,1.04,0.6,False,0.0,0.0,False,False,,you lose 1 life and create a clue token.
+Tolls of War,{W}{B},esper,card advantage,hardcast,2.0,1.04,1.04,0.0,0.52,1.04,0.6,False,0.0,0.0,False,False,,create a clue token.
+Unstable Amulet,{1}{R},splash R,other,hardcast,2.0,1.0,1.0,0.0,0.5,1.0,0.57,False,0.0,0.0,False,False,,you get {e}{e} .
+Path to the World Tree,{1}{G},splash G,mana,hardcast,2.0,1.0,1.0,0.0,0.5,1.0,0.57,False,0.0,0.0,False,False,,"search your library for a basic land card, reveal it, put it into your hand, then shuffle."
+Drekavac,{1}{B},esper,other,hardcast,2.0,1.0,1.0,3.04,0.5,1.0,0.57,True,0.0,0.0,False,False,sacrifices itself unless...: blink resets it ; its own 'sacrifice unless' trigger fires again on every blink: body is never kept,sacrifice it unless you discard a noncreature card.
+Ecologist's Terrarium,{2},esper,mana,hardcast,2.0,1.0,1.0,0.0,0.5,1.0,0.57,False,0.0,0.0,False,False,,"you may search your library for a basic land card, reveal it, put it into your hand, then shuffle."
+Tin Street Hooligan,{1}{R},,,hardcast,2.0,0.47,0.0,1.54,1.01,0.0,0.57,True,0.0,0.0,,True,"needs an artifact/enchantment (55%) ; trigger needs the card to be CAST (e.g. 'if {W}{W} was spent'): blink re-trigger gets nothing, blink only saves the body","if {g} was spent to cast it, destroy target artifact."
+Growing Dread,{G}{U},splash G,other,hardcast,2.0,1.0,1.0,0.0,0.5,1.0,0.57,False,0.0,0.0,False,False,,manifest dread.
+Everything Pizza,{2},esper,mana,hardcast,2.0,1.0,1.0,0.0,0.5,1.0,0.57,False,0.0,0.0,False,False,,"search your library for a basic land card, reveal it, put it into your hand, then shuffle."
+Gift of Compleation,{1}{B},esper,board,hardcast,2.0,1.0,1.0,0.0,0.5,1.0,0.57,False,0.0,0.0,False,False,,incubate 3.
+Dark Favor,{1}{B},esper,other,hardcast,2.0,1.0,1.0,0.0,0.5,1.0,0.57,False,0.0,0.0,False,False,,you lose 1 life.
+Thrór's Map,{2},esper,mana,hardcast,2.0,1.0,1.0,0.0,0.5,1.0,0.57,False,0.0,0.0,False,False,,"search your library for a basic land card, reveal it, put it into your hand, then shuffle."
+Aether Meltdown,{1}{U},esper,other,hardcast,2.0,1.0,1.0,0.0,0.5,1.0,0.57,False,0.0,0.0,False,False,,you get {e}{e} .
+Drake Familiar,{1}{U},esper,other,hardcast,2.0,1.0,1.0,2.18,0.5,1.0,0.57,True,0.0,0.0,False,False,sacrifices itself unless...: blink resets it ; its own 'sacrifice unless' trigger fires again on every blink: body is never kept,sacrifice it unless you return an enchantment to its owner's hand.
+Warbriar Blessing,{1}{G},splash G,removal,hardcast,2.0,1.0,1.0,0.0,0.5,1.0,0.57,False,0.0,0.0,False,False,,enchanted creature fights up to one target creature you don't control.
+Warp Core,{2},esper,mana,hardcast,2.0,1.0,1.0,0.0,0.5,1.0,0.57,False,0.0,0.0,False,False,,"you may search your library for a basic land card, reveal it, put it into your hand, then shuffle."
+Mycosynth Wellspring,{2},esper,mana,hardcast,2.0,1.0,1.0,0.0,0.5,1.0,0.57,False,0.0,0.0,False,False,,"you may search your library for a basic land card, reveal it, put it into your hand, then shuffle."
+Case of the Shattered Pact,{2},esper,mana,hardcast,2.0,1.0,1.0,0.0,0.5,1.0,0.57,False,0.0,0.0,False,False,,"search your library for a basic land card, reveal it, put it into your hand, then shuffle."
+Visage of Dread // Dread Osseosaur,{1}{B},esper,disruption,hardcast,2.0,1.0,1.0,0.0,0.5,1.0,0.57,False,0.0,0.0,False,False,,target opponent reveals their hand. you choose an artifact or creature card from it. that player discards that card.
+Faerie Impostor,{U},esper,other,hardcast,1.0,0.7,0.7,2.18,0.7,0.7,0.56,True,0.0,0.0,False,False,sacrifices itself unless...: blink resets it ; its own 'sacrifice unless' trigger fires again on every blink: body is never kept,sacrifice it unless you return another creature you control to its owner's hand.
+Enlightened Ascetic,{1}{W},esper,disruption,hardcast,2.0,0.47,0.47,1.01,0.74,0.47,0.55,True,0.0,0.0,False,False,needs an artifact/enchantment (55%),you may destroy target enchantment.
+Awakened Awareness,{X}{U}{U},,,hardcast,2.0,1.83,0.0,0.0,0.92,0.0,0.52,False,0.0,0.0,,True,trigger depends on kicker / X: a blink re-trigger gets nothing,put x +1/+1 counters on enchanted permanent.
+Lost in the Maze,{X}{U}{U},,,hardcast,2.0,1.83,0.0,0.0,0.91,0.0,0.52,False,0.0,0.0,,True,needs an enemy creature (85%) ; trigger depends on kicker / X: a blink re-trigger gets nothing,tap x target creatures. put a stun counter on each of those creatures you don't control.
+The Echoverse Fulcrum,{2},esper,card advantage,hardcast,2.0,0.91,0.91,0.0,0.46,0.91,0.52,False,0.002,0.0,False,False,,"draw a card, then discard a card."
+Bojuka Brigand,{1}{B},esper,board,hardcast,2.0,0.68,0.68,0.44,0.56,0.68,0.51,True,0.0,0.0,True,False,,you may put a +1/+1 counter on name.
+The Meathook Massacre,{X}{B}{B},,,hardcast,2.0,1.78,0.0,0.0,0.89,0.0,0.51,False,0.001,0.0,,True,trigger depends on kicker / X: a blink re-trigger gets nothing,each creature gets -x/-x until end of turn.
+Ajani's Anguish,{X}{R},,,hardcast,1.0,1.2,0.0,0.0,1.2,0.0,0.48,False,0.0,0.0,,True,trigger depends on kicker / X: a blink re-trigger gets nothing,it deals x damage to any target.
+Static Prison,{W},esper,other,hardcast,1.0,0.95,0.19,0.0,0.95,0.19,0.46,False,0.008,0.0,False,False,"O-ring style: a blink returns the old target, so re-triggering only swaps targets (20%)",exile target nonland permanent an opponent controls until name leaves the battlefield. you get {e}{e} .
+Seam Rip,{W},esper,removal,hardcast,1.0,0.95,0.19,0.0,0.95,0.19,0.46,False,0.001,0.0,False,False,"O-ring style: a blink returns the old target, so re-triggering only swaps targets (20%)",exile target nonland permanent an opponent controls with mana value 2 or less until name leaves the battlefield.
+Wurmwall Sweeper,{2},esper,card advantage,hardcast,2.0,0.8,0.8,0.0,0.4,0.8,0.46,False,0.0,0.0,True,False,,surveil 2.
+Portable Hole,{W},esper,removal,hardcast,1.0,0.95,0.19,0.0,0.95,0.19,0.46,False,0.002,0.0,False,False,"O-ring style: a blink returns the old target, so re-triggering only swaps targets (20%)",exile target nonland permanent an opponent controls with mana value 2 or less until name leaves the battlefield.
+Chained to the Rocks,{W},esper,removal,hardcast,1.0,0.85,0.17,0.0,0.85,0.17,0.41,False,0.0,0.0,False,False,"needs an enemy creature (85%) ; O-ring style: a blink returns the old target, so re-triggering only swaps targets (20%)",exile target creature an opponent controls until name leaves the battlefield.
+On Thin Ice,{W},esper,removal,hardcast,1.0,0.85,0.17,0.0,0.85,0.17,0.41,False,0.0,0.0,False,False,"needs an enemy creature (85%) ; O-ring style: a blink returns the old target, so re-triggering only swaps targets (20%)",exile target creature an opponent controls until name leaves the battlefield.
+Hardlight Containment,{W},esper,removal,hardcast,1.0,0.85,0.17,0.0,0.85,0.17,0.41,False,0.0,0.0,False,False,"needs an enemy creature (85%) ; O-ring style: a blink returns the old target, so re-triggering only swaps targets (20%)",exile target creature an opponent controls until name leaves the battlefield.
+Quickling,{1}{U},esper,other,hardcast,2.0,0.7,0.7,2.83,0.35,0.7,0.4,True,0.0,0.0,False,False,sacrifices itself unless...: blink resets it ; its own 'sacrifice unless' trigger fires again on every blink: body is never kept,sacrifice it unless you return another creature you control to its owner's hand.
+Ancestral Vengeance,{B}{B},esper,board,hardcast,2.0,0.68,0.68,0.0,0.34,0.68,0.39,False,0.0,0.0,True,False,,put a +1/+1 counter on target creature you control.
+Oath of Ajani,{G}{W},splash G,board,hardcast,2.0,0.68,0.68,0.0,0.34,0.68,0.39,False,0.0,0.0,True,False,,put a +1/+1 counter on each creature you control.
+Lich's Relic,{B},esper,removal,hardcast,1.0,0.42,0.42,0.0,0.42,0.42,0.34,False,0.0,0.0,False,False,needs an enemy creature (85%) ; trigger asks you to pay 2 more mana,"you may pay {2}. when you do, for each opponent, destroy up to one target creature or planeswalker that player controls."
+Solitary Cell,{R}{W},splash R,removal,hardcast,2.0,0.95,0.19,0.0,0.47,0.19,0.33,False,0.001,0.015625,False,False,"O-ring style: a blink returns the old target, so re-triggering only swaps targets (20%)",exile target nonland permanent an opponent controls with mana value 3 or less until name leaves the battlefield.
+Sheltered by Ghosts,{1}{W},esper,removal,hardcast,2.0,0.95,0.19,0.0,0.47,0.19,0.33,False,0.0,0.0,False,False,"O-ring style: a blink returns the old target, so re-triggering only swaps targets (20%)",exile target nonland permanent an opponent controls until name leaves the battlefield.
+Quarantine Field,{X}{X}{W}{W},esper,removal,hardcast,2.0,0.95,0.19,0.0,0.47,0.19,0.33,False,0.0,0.0,False,False,"O-ring style: a blink returns the old target, so re-triggering only swaps targets (20%)","for each isolation counter on it, exile up to one target nonland permanent an opponent controls until name leaves the battlefield."
+Fireforger's Puzzleknot,{2},esper,removal,hardcast,2.0,0.56,0.56,0.0,0.28,0.56,0.32,False,0.0,0.0,False,False,,it deals 1 damage to any target.
+Suspension Field,{1}{W},esper,removal,hardcast,2.0,0.85,0.17,0.0,0.42,0.17,0.29,False,0.0,0.0,False,False,"needs an enemy creature (85%) ; O-ring style: a blink returns the old target, so re-triggering only swaps targets (20%)",you may exile target creature with toughness 3 or greater until name leaves the battlefield.
+Dimensional Exile,{1}{W},esper,removal,hardcast,2.0,0.85,0.17,0.0,0.42,0.17,0.29,False,0.0,0.0,False,False,"needs an enemy creature (85%) ; O-ring style: a blink returns the old target, so re-triggering only swaps targets (20%)",exile target creature an opponent controls until name leaves the battlefield.
+Circle of Confinement,{1}{W},esper,removal,hardcast,2.0,0.85,0.17,0.0,0.42,0.17,0.29,False,0.0,0.0,False,False,"needs an enemy creature (85%) ; O-ring style: a blink returns the old target, so re-triggering only swaps targets (20%)",exile target creature an opponent controls with mana value 3 or less until name leaves the battlefield.
+Ossification,{1}{W},esper,removal,hardcast,2.0,0.85,0.17,0.0,0.42,0.17,0.29,False,0.0,0.0,False,False,"needs an enemy creature (85%) ; O-ring style: a blink returns the old target, so re-triggering only swaps targets (20%)",exile target creature or planeswalker an opponent controls until name leaves the battlefield.
+Silkwrap,{1}{W},esper,removal,hardcast,2.0,0.85,0.17,0.0,0.42,0.17,0.29,False,0.0,0.0,False,False,"needs an enemy creature (85%) ; O-ring style: a blink returns the old target, so re-triggering only swaps targets (20%)",exile target creature with mana value 3 or less an opponent controls until name leaves the battlefield.
+Glass Casket,{1}{W},esper,removal,hardcast,2.0,0.85,0.17,0.0,0.42,0.17,0.29,False,0.0,0.0,False,False,"needs an enemy creature (85%) ; O-ring style: a blink returns the old target, so re-triggering only swaps targets (20%)",exile target creature an opponent controls with mana value 3 or less until name leaves the battlefield.
+Invasion of New Capenna // Holy Frazzle-Cannon,{W}{B},esper,disruption,hardcast,2.0,0.47,0.47,0.0,0.23,0.47,0.27,False,0.0,0.0,False,False,needs an artifact/enchantment (55%),"you may sacrifice an artifact or creature. when you do, exile target artifact or creature an opponent controls."
+Sewer-veillance Cam,{U},esper,disruption,hardcast,1.0,0.31,0.31,0.0,0.31,0.31,0.25,False,0.005,0.0,False,False,needs an enemy creature (85%),you may tap or untap target creature.
+Skateboard,{1},esper,disruption,hardcast,1.0,0.31,0.31,0.0,0.31,0.31,0.25,False,0.072,0.0,False,False,needs an enemy creature (85%),tap target permanent.
+Glaring Aegis,{W},esper,disruption,hardcast,1.0,0.31,0.31,0.0,0.31,0.31,0.25,False,0.0,0.0,False,False,needs an enemy creature (85%),tap target creature an opponent controls.
+High-Speed Hoverbike,{2},esper,disruption,hardcast,2.0,0.31,0.31,0.0,0.16,0.31,0.18,False,0.0,0.0,False,False,needs an enemy creature (85%),tap up to one target creature.
