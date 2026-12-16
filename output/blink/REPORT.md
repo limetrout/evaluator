@@ -158,12 +158,11 @@ worth less than the 2 mana paid; the body is what still makes the card good.
 | Overlord of the Mistmoors | impending | 4 | 3.30 | 6.09 | 1.36 | **7.26** | 2.31 | no | 0% |
 | Starfield Shepherd | warp | 2 | 2.42 | 3.19 | 1.74 | 4.57 | 2.30 | yes | 8% |
 | Precursor Golem | hardcast | 5 | 5.80 | 3.30 | 1.82 | 5.80 | 2.29 | yes | 0% |
-| Overlord of the Floodpits | impending | 3 | 2.66 | 4.75 | 1.44 | 5.75 | 2.24 | no | 0% |
-| Ruthless Lawbringer | hardcast | 3 | 3.66 | 2.56 | 2.07 | 3.66 | 2.19 | yes | 0% |
-| Wistfulness (trap: no re-trigger) | evoke {U}{U} | 2 | 2.00 | 5.61 | 1.00 | 5.61 | 2.18 | yes | 0% (4% of Modern) |
+| Overlord of the Floodpits | impending | 3 | 2.06 | 4.75 | 1.24 | 5.15 | 1.97 | no | 0% |
+| Wistfulness (trap: no re-trigger) | evoke {U}{U} | 2 | 1.68 | 5.61 | 0.84 | 5.61 | 2.08 | yes | 0% (4% of Modern) |
 | Charming Prince | hardcast | 2 | 2.78 | 2.02 | 2.40 | 2.78 | 2.16 | yes | 0% |
 | Skyclave Apparition | hardcast | 3 | 3.66 | 2.29 | 1.98 | 3.66 | 2.13 | yes | 0% |
-| Mulldrifter | evoke | 3 | 2.92 | 2.66 | 0.98 | 5.58 | 1.90 | yes | 0% |
+| Mulldrifter | evoke | 3 | 2.92 | 2.66 | 0.98 | 5.58 | 1.89 | yes | 0% |
 
 Full table: `etb_values.csv` (2,656 cards with their own ETB).
 Cheap-mode table: `body_conversion.csv`.
@@ -181,7 +180,7 @@ Cheap-mode table: `body_conversion.csv`.
 * **The Overlord cycle is under-explored.** Balemurk is the only Overlord in the lists, but it isn't alone in
   the cycle:
   * **Floodpits** (impending {1}{U}{U}): "draw two, then discard one" on every enter or attack. One blink adds
-    5.75 mana.
+    5.15 mana.
   * **Mistmoors** (impending {2}{W}{W}): two 2/1 fliers per trigger. Its one-blink gain is the highest of any
     card in the pool, 7.26 mana. But it costs 4, so it only pays off with Phelia or Flickerwisp.
 
@@ -197,6 +196,102 @@ Cheap-mode table: `body_conversion.csv`.
   Josu Vess and Triceraton Commander.
 * **Subtlety** (5% of lists) rates low as a blink target (0.35 per trigger). Its value is instant-speed
   interaction, and a sorcery-speed blink rarely finds a spell to hit. Keep it for the evoke-at-instant-speed use.
+
+## Replacements across all colours (`src/35_replacements.py`)
+
+Every Modern-legal card with its own ETB was scored in any colour. Each card's colour cost is judged on its
+**cheapest mode**: Overlord of the Boilerbilges needs {R}{R} for impending, while Endurance's free evoke needs green
+cards to pitch. Each card gets one of four labels:
+
+* **esper:** castable with W/U/B.
+* **splash:** one off-colour pip.
+* **pitch:** a free evoke that needs that colour as a main colour.
+* **shell:** two or more off-colour pips.
+
+Cards whose cheapest mode costs 5 or more are left out, since they're too slow. Cards whose main effect is
+something printed prices flatter in Modern (lifegain, milling the opponent, scry, small pumps) are listed separately
+in the CSV. Full output: `replacements.txt`, `candidates_all_colors.csv`, `current_list.csv`.
+
+**The average list** (64 decks), main-deck nonland cards in at least 30% of lists:
+
+| Card | Share of lists | Copies |
+|---|---|---|
+| Solitude | 100% | 4.0 |
+| Phelia | 100% | 3.9 |
+| Ephemerate | 98% | 2.5 |
+| Witch Enchanter | 89% | 3.6 |
+| Quantum Riddler | 86% | 4.0 |
+| Thoughtseize | 81% | 3.9 |
+| Teferi, Time Raveler | 80% | 1.9 |
+| Overlord of the Balemurk | 78% | 4.0 |
+| Fatal Push | 73% | 3.7 |
+| Flickerwisp | 73% | 3.0 |
+| Boggart Trawler | 73% | 1.1 |
+| Emperor of Bones | 69% | 2.8 |
+| Consign to Memory | 45% | 1.7 |
+| Pest Control | 41% | 1.9 |
+| Prismatic Ending | 30% | 2.3 |
+
+### Main result: no card in any colour beats the current three payoffs
+
+The bar is Overlord of the Balemurk's blink efficiency, 2.76. **Not one candidate in any colour clears it.**
+
+Solitude (3.89), Riddler (2.90) and Overlord (2.76) are the best three ETB payoffs in Modern for this plan. The
+off-colour cards that look stronger on paper fall to rules problems once you read them:
+
+* **Kroxa:** its "sacrifice unless it escaped" trigger fires again on every blink.
+* **Mishra, Lost to Phyrexia:** a melded back face; it can't be cast.
+* **Spiders-Man:** the trigger needs "cast using web-slinging".
+* **Greenbelt Rampager:** an energy tax that bounces it.
+* **Orcus:** depends on X, which is 0 after a blink.
+* **Éowyn:** the target needs greater power.
+
+So the replacements are for the **flex slots**: the 4th payoff, and the 30–70% cards (Consign to Memory, Pest
+Control, Prismatic Ending, Teferi, Emperor of Bones). Those mostly have no ETB, so the model can't score them. The
+question is whether a candidate's blink value is worth more than what those cards do.
+
+### Flex-level candidates (efficiency 2.0 and up, cheapest mode 4 mana or less)
+
+| Card | Colour fit | Mode / cost | Trigger | One blink adds | Efficiency | Ephemerate? | Note |
+|---|---|---|---|---|---|---|---|
+| **Endurance** | pitch G | evoke, pitch a green card | 1.49 | 5.23 | **2.54** | yes | Best non-Esper card. Value is mostly the 3/4 flash reach body plus graveyard hate on every blink. Already 6% of Modern. Needs green as a real colour for the pitch. |
+| **Overlord of the Mistmoors** | esper | impending {2}{W}{W} | 3.30 | **7.26** | 2.31 | no | Biggest one-blink gain in the pool. 4 mana is the cost. |
+| **Starfield Shepherd** | esper | warp {1}{W} | 2.42 | 4.57 | 2.30 | yes | Best warp card after Riddler. Already 8% of blink lists. |
+| Cloudthresher | shell +G | evoke {2}{G}{G} | 2.42 | 9.76 | 2.22 | yes | Sweeps fliers and hits each player. Also kills your own Flickerwisp. Sideboard card. |
+| Charming Prince | esper | {1}{W} | 2.78 | 2.78 | 2.16 | yes | Cheap blinker plus modes. Its flicker hits creatures only. |
+| **Overlord of the Boilerbilges** | shell +R | impending {2}{R}{R} | 3.35 | 6.65 | 2.14 | no | 4 damage to any target on every enter or attack. Best red card, but needs RR. |
+| Skyclave Apparition | esper | {1}{W}{W} | 3.66 | 3.66 | 2.13 | yes | Each blink gives the opponent an X/X token (counted). |
+| Toby, Beastie Befriender | esper | {2}{W} | 4.13 | 4.13 | 2.12 | yes | Its 4/4 token can't attack or block alone, so it's flattered. |
+| Beza, the Bounding Spring | esper | {2}{W}{W} | 3.28 | 3.28 | 2.02 | yes | Conditional parts counted at 60%. |
+| Raffine's Informant / Red Room Recruit | esper | 2 | 2.73 | 2.73 | 2.00 | yes | Connive on a 2-drop. |
+| Overlord of the Floodpits | esper | impending {1}{U}{U} | 2.06 | 5.15 | 1.97 | no | Draw 2, discard 1, on every enter or attack. |
+| Temporal Conqueror | splash G | {2}{G} | 3.17 | 3.17 | 1.97 | yes | Mill 3, get a land back or a Treasure. |
+| Mulldrifter | esper | evoke {2}{U} | 2.92 | 5.58 | 1.89 | yes | Classic evoke-and-blink. |
+
+### By colour: what an extra colour buys
+
+* **Green:**
+  * **Endurance** is the only off-colour card that beats the best unplayed Esper options.
+  * Below it, splashable cards: Temporal Conqueror and Courier of Comestibles (~1.9–2.0).
+  * Green Overlord (Hauntwoods, land tokens) and Briarhorn evoke are lower.
+  * Green earns its place only if you want Endurance as a main-deck graveyard answer that is also a blink body.
+* **Red:**
+  * **Overlord of the Boilerbilges** (2.14) is the standout: removal that repeats on every blink or attack. It
+    needs {R}{R}.
+  * After that, Curse-Marred Demon (RR, 1.86) and splashable 2-drops at about 1.7.
+  * Fury and Phlage would have been the red reasons, but both are banned.
+  * Red isn't worth a colour change for blink payoffs alone.
+* **Inside Esper:** the best unplayed or underplayed options are Overlord of the Mistmoors, Starfield Shepherd,
+  Skyclave Apparition, Overlord of the Floodpits and Mulldrifter. None beats the core three. All are reasonable
+  4th-payoff choices, and the impending Overlords lean on Phelia and Flickerwisp rather than Ephemerate.
+
+**Bottom line:** the deck is already playing the best ETB payoffs in Modern for its plan, and changing colours
+doesn't unlock a better one. The most interesting tests are:
+
+1. **Overlord of the Mistmoors** as the 4th payoff (highest blink ceiling).
+2. **Starfield Shepherd** copies (cheap, Ephemerate-able).
+3. **Endurance** only if green is on the table for other reasons.
+4. **Overlord of the Boilerbilges** only if a Jeskai or Mardu build is already being considered.
 
 ## Limits
 
@@ -219,4 +314,5 @@ python src/31_effect_prices.py         # regressions (about 10 min)
 python src/33_pure_spell_anchors.py    # pure-sorcery anchor prices
 python src/32_blink_value.py           # ETB values, costs, blink metrics -> etb_values.csv, run_log.txt
 python src/34_blink_deep_dive.py       # Riddler/Overlord decomposition, sensitivity, body_conversion.csv
+python src/35_replacements.py          # all-colour candidates vs the average Esper Blink list
 ```

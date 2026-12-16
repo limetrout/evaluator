@@ -1,0 +1,219 @@
+Esper Blink decks: 64 of 2304 Modern Challenge decks (Sept-Dec 2026)
+
+THE AVERAGE LIST (main deck: share of lists, average copies when played; nonland cards in 15%+ of lists)
+                      card  main_share  avg_main_copies  side_share  model_efficiency  etb_value
+                  Solitude        1.00             4.00        0.00              3.89       3.70
+Phelia, Exuberant Shepherd        1.00             3.92        0.00               NaN        NaN
+                Ephemerate        0.98             2.52        0.00               NaN        NaN
+           Witch Enchanter        0.89             3.63        0.00              0.54       0.47
+           Quantum Riddler        0.86             3.95        0.00              2.90       2.12
+              Thoughtseize        0.81             3.92        0.03               NaN        NaN
+      Teferi, Time Raveler        0.80             1.92        0.31               NaN        NaN
+  Overlord of the Balemurk        0.78             3.96        0.00              2.76       2.29
+                Fatal Push        0.73             3.72        0.06               NaN        NaN
+               Flickerwisp        0.73             3.00        0.00              1.48       1.98
+           Boggart Trawler        0.73             1.09        0.00              1.13       1.49
+          Emperor of Bones        0.69             2.77        0.00               NaN        NaN
+         Consign to Memory        0.45             1.66        0.84               NaN        NaN
+              Pest Control        0.41             1.85        0.19               NaN        NaN
+          Prismatic Ending        0.30             2.32        0.06               NaN        NaN
+
+CURRENT ETB PAYOFFS IN THE LISTS (25%+ of lists) and their model numbers
+                    name           role cheapest_mode  cheapest_cost  etb_ev  one_blink_gain  blink_efficiency  list_share
+                Solitude        removal  evoke(pitch)           1.15    3.70            6.61              3.89        1.00
+         Quantum Riddler card advantage          warp           2.00    2.12            6.58              2.90        0.86
+Overlord of the Balemurk card advantage     impending           2.00    2.29            5.59              2.76        0.78
+
+replacement bar = weakest current payoff's blink efficiency: 2.76
+
+==============================================================================================================
+TOP CANDIDATES, ALL COLOURS (not a regular in current lists), by blink efficiency
+==============================================================================================================
+                                               name       mana_cost color_fit           role cheapest_mode  cheapest_cost  etb_ev  full_body  cast_ratio  one_blink_gain  blink_efficiency  ephemerate_ok  modern_play  list_share
+                                          Endurance       {1}{G}{G}   pitch G     disruption  evoke(pitch)           1.15    1.49       3.74        1.30            5.23              2.54           True         0.06        0.00
+                          Overlord of the Mistmoors       {5}{W}{W}     esper          board     impending           4.00    3.30       6.09        1.36            7.26              2.31          False         0.00        0.00
+                                 Starfield Shepherd       {3}{W}{W}     esper card advantage          warp           2.00    2.42       3.19        1.74            4.57              2.30           True         0.01        0.08
+                                      Cloudthresher {2}{G}{G}{G}{G}  shell +G        removal         evoke           4.00    2.42       7.33        0.61            9.76              2.22           True         0.00        0.00
+                                    Charming Prince          {1}{W}     esper        blinker      hardcast           2.00    2.78       2.02        2.40            2.78              2.16           True         0.00        0.00
+                       Overlord of the Boilerbilges       {4}{R}{R}  shell +R        removal     impending           4.00    3.35       5.08        1.28            6.65              2.14          False         0.00        0.00
+                                Skyclave Apparition       {1}{W}{W}     esper        removal      hardcast           3.00    3.66       2.29        1.98            3.66              2.13           True         0.00        0.00
+                           Toby, Beastie Befriender          {2}{W}     esper          board      hardcast           3.00    4.13       1.28        1.80            4.13              2.12           True         0.00        0.00
+                          Beza, the Bounding Spring       {2}{W}{W}     esper card advantage      hardcast           4.00    3.28       4.54        1.95            3.28              2.02           True         0.00        0.00
+                                Raffine's Informant          {1}{W}     esper card advantage      hardcast           2.00    2.73       1.54        2.14            2.73              2.00           True         0.00        0.00
+        Invasion of Innistrad // Deluge of the Dead       {2}{B}{B}     esper        removal      hardcast           4.00    5.49       0.00        1.37            5.49              2.00          False         0.00        0.00
+                                   Red Room Recruit          {1}{B}     esper card advantage      hardcast           2.00    2.73       1.48        2.11            2.73              1.98           True         0.00        0.00
+                                        Mob Lookout        {1}{U/B}     esper card advantage      hardcast           2.00    2.73       1.42        2.08            2.73              1.97           True         0.00        0.00
+                          Overlord of the Floodpits       {3}{U}{U}     esper card advantage     impending           3.00    2.06       4.75        1.24            5.15              1.97          False         0.00        0.00
+                                 Temporal Conqueror          {2}{G}  splash G card advantage      hardcast           3.00    3.17       2.50        1.89            3.17              1.97           True         0.00        0.00
+                                     The Earth King          {3}{G}  splash G          board      hardcast           4.00    4.13       2.29        1.61            4.13              1.92           True         0.00        0.00
+                             Courier of Comestibles          {1}{G}  splash G card advantage      hardcast           2.00    2.58       1.48        2.03            2.58              1.90           True         0.00        0.00
+                            Cloud, Midgar Mercenary          {W}{W}     esper card advantage      hardcast           2.00    2.42       1.81        2.12            2.42              1.90           True         0.00        0.00
+                                        Mulldrifter          {4}{U}     esper card advantage         evoke           3.00    2.92       2.66        0.98            5.58              1.89           True         0.00        0.00
+                                 Curse-Marred Demon       {2}{R}{R}  shell +R card advantage      hardcast           4.00    2.85       4.52        1.84            2.85              1.86           True         0.00        0.00
+                                    Topiary Stomper       {1}{G}{G}  shell +G           mana      hardcast           3.00    2.42       3.53        1.98            2.42              1.86           True         0.00        0.00
+                                     Greed's Gambit          {3}{B}     esper card advantage      hardcast           4.00   10.03       0.00        2.51            0.14              1.85          False         0.00        0.00
+                                  Stoneforge Mystic          {1}{W}     esper card advantage      hardcast           2.00    2.42       1.63        2.03            2.42              1.85           True         0.00        0.00
+                             Lord Skitter's Butcher          {2}{B}     esper card advantage      hardcast           3.00    2.87       2.50        1.79            2.87              1.83           True         0.00        0.00
+                               Treacherous Blessing          {2}{B}     esper card advantage      hardcast           3.00    4.08       0.00        1.36            4.08              1.81          False         0.00        0.00
+                             First-Sphere Gargantua       {4}{B}{B}     esper card advantage       unearth           3.00    1.78       4.60        0.82            5.68              1.81           True         0.00        0.00
+                                  Springbloom Druid          {2}{G}  splash G           mana      hardcast           3.00    3.58       1.01        1.53            3.58              1.81           True         0.00        0.00
+                            Dark Matter Manipulator             {B}     esper card advantage      hardcast           1.00    1.37       1.75        3.12            1.37              1.80           True         0.11        0.00
+                          Liliana's Standard Bearer          {2}{B}     esper card advantage      hardcast           3.00    2.92       2.26        1.73            2.92              1.80           True         0.00        0.00
+                                      Holo-Engineer       {2}{G}{G}  shell +G          board      hardcast           4.00    3.30       3.31        1.65            3.30              1.80           True         0.00        0.00
+             Eddie Brock // Venom, Lethal Protector          {2}{B}     esper card advantage      hardcast           3.00    2.35       3.34        1.90            2.35              1.79           True         0.00        0.00
+                              Ranger-Captain of Eos       {1}{W}{W}     esper card advantage      hardcast           3.00    2.42       3.19        1.87            2.42              1.79           True         0.04        0.02
+                            Toluz, Clever Conductor   {W/U}{U}{U/B}     esper card advantage      hardcast           3.00    2.73       2.62        1.78            2.73              1.79           True         0.00        0.00
+              Ambitious Farmhand // Seasoned Cathar          {1}{W}     esper card advantage      hardcast           2.00    2.42       1.32        1.87            2.42              1.76           True         0.00        0.00
+                                      Blade Splicer          {2}{W}     esper          board      hardcast           3.00    3.30       1.28        1.53            3.30              1.75           True         0.00        0.00
+                          Malcator, Purity Overseer       {1}{W}{U}     esper          board      hardcast           3.00    3.30       1.27        1.52            3.30              1.75           True         0.00        0.00
+                       Mysterio, Master of Illusion          {3}{U}     esper          board      hardcast           4.00    3.30       3.04        1.59            3.30              1.75           True         0.00        0.00
+                                Volatile Stormdrake          {1}{U}     esper          other      hardcast           2.00    1.18       3.71        2.45            1.18              1.74           True         0.00        0.00
+Sygg, Wanderwine Wisdom // Sygg, Wanderbrine Shield          {1}{U}     esper card advantage      hardcast           2.00    1.78       2.56        2.17            1.78              1.74           True         0.00        0.00
+                                 Horned Stoneseeker          {1}{R}  splash R           mana      hardcast           2.00    1.80       2.40        2.10            1.80              1.72           True         0.00        0.00
+                                           Subtlety       {2}{U}{U}     esper     disruption  evoke(pitch)           1.15    0.35       3.85        0.30            4.20              1.72           True         0.09        0.05
+                                 Sandstorm Salvager          {2}{G}  splash G          board      hardcast           3.00    3.30       1.15        1.48            3.30              1.72           True         0.00        0.00
+                                      Leonin Squire          {1}{W}     esper card advantage      hardcast           2.00    2.00       2.02        2.01            2.00              1.72           True         0.00        0.00
+                                    Bandit's Talent          {1}{B}     esper     disruption      hardcast           2.00    3.00       0.00        1.50            3.00              1.71          False         0.00        0.00
+                                    Combat Thresher             {7}     esper card advantage     prototype           3.00    1.78       4.11        1.28            3.81              1.70           True         0.00        0.00
+(cards whose main effect is lifegain / mill opponent / scry / small pump are listed separately in the CSV: printed prices flatter them)
+
+==============================================================================================================
+CHEAP-MODE PAYOFFS (warp / impending / evoke / dash / blitz / unearth / prototype), ALL COLOURS
+==============================================================================================================
+                        name       mana_cost color_fit           role cheapest_mode  cheapest_cost  etb_ev  full_body  cast_ratio  one_blink_gain  blink_efficiency  ephemerate_ok  modern_play  list_share
+                   Endurance       {1}{G}{G}   pitch G     disruption  evoke(pitch)           1.15    1.49       3.74        1.30            5.23              2.54           True         0.06        0.00
+   Overlord of the Mistmoors       {5}{W}{W}     esper          board     impending           4.00    3.30       6.09        1.36            7.26              2.31          False         0.00        0.00
+          Starfield Shepherd       {3}{W}{W}     esper card advantage          warp           2.00    2.42       3.19        1.74            4.57              2.30           True         0.01        0.08
+               Cloudthresher {2}{G}{G}{G}{G}  shell +G        removal         evoke           4.00    2.42       7.33        0.61            9.76              2.22           True         0.00        0.00
+Overlord of the Boilerbilges       {4}{R}{R}  shell +R        removal     impending           4.00    3.35       5.08        1.28            6.65              2.14          False         0.00        0.00
+            Germinating Wurm          {4}{G}  splash G          other          warp           2.00    1.00       5.08        1.17            4.74              2.02           True         0.00        0.00
+   Overlord of the Floodpits       {3}{U}{U}     esper card advantage     impending           3.00    2.06       4.75        1.24            5.15              1.97          False         0.00        0.00
+                 Mulldrifter          {4}{U}     esper card advantage         evoke           3.00    2.92       2.66        0.98            5.58              1.89           True         0.00        0.00
+      First-Sphere Gargantua       {4}{B}{B}     esper card advantage       unearth           3.00    1.78       4.60        0.82            5.68              1.81           True         0.00        0.00
+            Starbreach Whale          {4}{U}     esper card advantage          warp           2.00    0.80       4.63        1.03            4.16              1.78           True         0.00        0.00
+                   Briarhorn          {3}{G}  splash G          board         evoke           2.00    1.42       3.21        0.71            4.64              1.73           True         0.00        0.00
+     Haliya, Guided by Light          {2}{W}     esper          other          warp           1.00    0.50       3.30        1.57            2.73              1.72           True         0.03        0.05
+                    Subtlety       {2}{U}{U}     esper     disruption  evoke(pitch)           1.15    0.35       3.85        0.30            4.20              1.72           True         0.09        0.05
+             Combat Thresher             {7}     esper card advantage     prototype           3.00    1.78       4.11        1.28            3.81              1.70           True         0.00        0.00
+                  Mechanozoa       {4}{U}{U}     esper     disruption          warp           3.00    1.29       5.08        0.88            5.03              1.70           True         0.00        0.00
+                 Aethersnipe          {5}{U}     esper        removal         evoke           3.00    1.76       4.06        0.59            5.82              1.68           True         0.00        0.00
+             Knight Luminary          {3}{W}     esper          board          warp           2.00    1.63       2.56        1.30            3.24              1.67           True         0.00        0.00
+                  Mournwhelk          {6}{B}     esper     disruption         evoke           4.00    3.00       3.04        0.75            6.04              1.64           True         0.00        0.00
+                Ingot Chewer          {4}{R}  splash R     disruption         evoke           1.00    0.47       3.04        0.47            3.51              1.59           True         0.00        0.00
+           Soul of Migration       {5}{W}{W}     esper          board         evoke           4.00    2.47       3.61        0.62            6.08              1.55           True         0.00        0.00
+             Spotter Thopter             {8}     esper card advantage     prototype           4.00    1.68       5.17        1.20            3.72              1.55           True         0.00        0.00
+                  Wavesifter       {3}{G}{U}  splash G card advantage         evoke           2.00    1.04       3.19        0.52            4.24              1.51           True         0.00        0.00
+                    Wispmare          {2}{W}     esper     disruption         evoke           1.00    0.47       2.60        0.47            3.06              1.41           True         0.00        0.00
+               Nova Hellkite       {3}{R}{R}  splash R        removal          warp           3.00    0.42       5.39        0.60            4.43              1.39           True         0.00        0.00
+         Boulderbranch Golem             {7}  splash G          other     prototype           4.00    1.00       5.61        1.01            3.57              1.38           True         0.00        0.00
+           Offender at Large          {4}{R}     esper          board     face-down           3.00    1.04       4.60        0.67            3.62              1.25           True         0.00        0.00
+      Possibility Technician          {2}{R}  splash R card advantage          warp           2.00    0.60       3.04        0.82            2.61              1.21           True         0.00        0.00
+              Drix Fatemaker          {3}{G}  splash G          board          warp           2.00    0.68       2.83        0.84            2.51              1.20           True         0.00        0.00
+            Scrapwork Cohort             {4}     esper          board       unearth           3.00    1.63       2.08        0.65            3.40              1.19           True         0.00        0.00
+            Ponyback Brigade    {3}{R}{W}{B}     esper          board     face-down           3.00    3.30       2.02        0.67            3.30              1.18           True         0.00        0.00
+
+==============================================================================================================
+BEST RED ADDITIONS (splash = one R pip in the cheap mode; shell/pitch = R becomes a main colour)
+==============================================================================================================
+                               name    mana_cost color_fit           role cheapest_mode  cheapest_cost  etb_ev  full_body  cast_ratio  one_blink_gain  blink_efficiency  ephemerate_ok  modern_play  list_share
+       Overlord of the Boilerbilges    {4}{R}{R}  shell +R        removal     impending            4.0    3.35       5.08        1.28            6.65              2.14          False          0.0         0.0
+                 Curse-Marred Demon    {2}{R}{R}  shell +R card advantage      hardcast            4.0    2.85       4.52        1.84            2.85              1.86           True          0.0         0.0
+                 Horned Stoneseeker       {1}{R}  splash R           mana      hardcast            2.0    1.80       2.40        2.10            1.80              1.72           True          0.0         0.0
+                       Alpine Guide       {2}{R}  splash R card advantage      hardcast            3.0    2.42       2.74        1.72            2.42              1.69           True          0.0         0.0
+          Sarkhan, Dragon Ascendant       {1}{R}  splash R           mana      hardcast            2.0    1.80       2.29        2.05            1.80              1.68           True          0.0         0.0
+                   Disturbing Mirth       {B}{R}  splash R card advantage      hardcast            2.0    2.92       0.00        1.46            2.92              1.67          False          0.0         0.0
+             Breya, Etherium Shaper {W}{U}{B}{R}  splash R          board      hardcast            4.0    2.47       4.20        1.67            2.47              1.66           True          0.0         0.0
+                     Annie Joins Up {1}{R}{G}{W} shell +RG        removal      hardcast            4.0    4.43       0.00        1.11            4.43              1.61          False          0.0         0.0
+         Bruse Tarl, Roving Rancher    {2}{R}{W}  splash R          board      hardcast            4.0    2.47       3.85        1.58            2.47              1.60           True          0.0         0.0
+                       Ingot Chewer       {4}{R}  splash R     disruption         evoke            1.0    0.47       3.04        0.47            3.51              1.59           True          0.0         0.0
+                  Bloodrage Brawler       {1}{R}  splash R          other      hardcast            2.0    1.00       3.58        2.29            1.00              1.59           True          0.0         0.0
+                         Rowdy Crew    {2}{R}{R}  shell +R card advantage      hardcast            4.0    2.90       2.87        1.44            2.90              1.58           True          0.0         0.0
+Terra, Magical Adept // Esper Terra    {1}{R}{G} shell +RG card advantage      hardcast            3.0    1.59       3.88        1.82            1.59              1.57           True          0.0         0.0
+                   Sourbread Auntie    {2}{R}{R}  shell +R          board      hardcast            4.0    2.47       3.58        1.51            2.47              1.55           True          0.0         0.0
+          Kalain, Reclusive Painter       {B}{R}  splash R           mana      hardcast            2.0    1.80       1.75        1.78            1.80              1.53           True          0.0         0.0
+
+==============================================================================================================
+BEST GREEN ADDITIONS (splash = one G pip in the cheap mode; shell/pitch = G becomes a main colour)
+==============================================================================================================
+                     name       mana_cost color_fit           role cheapest_mode  cheapest_cost  etb_ev  full_body  cast_ratio  one_blink_gain  blink_efficiency  ephemerate_ok  modern_play  list_share
+                Endurance       {1}{G}{G}   pitch G     disruption  evoke(pitch)           1.15    1.49       3.74        1.30            5.23              2.54           True         0.06         0.0
+            Cloudthresher {2}{G}{G}{G}{G}  shell +G        removal         evoke           4.00    2.42       7.33        0.61            9.76              2.22           True         0.00         0.0
+       Temporal Conqueror          {2}{G}  splash G card advantage      hardcast           3.00    3.17       2.50        1.89            3.17              1.97           True         0.00         0.0
+           The Earth King          {3}{G}  splash G          board      hardcast           4.00    4.13       2.29        1.61            4.13              1.92           True         0.00         0.0
+   Courier of Comestibles          {1}{G}  splash G card advantage      hardcast           2.00    2.58       1.48        2.03            2.58              1.90           True         0.00         0.0
+          Topiary Stomper       {1}{G}{G}  shell +G           mana      hardcast           3.00    2.42       3.53        1.98            2.42              1.86           True         0.00         0.0
+        Springbloom Druid          {2}{G}  splash G           mana      hardcast           3.00    3.58       1.01        1.53            3.58              1.81           True         0.00         0.0
+            Holo-Engineer       {2}{G}{G}  shell +G          board      hardcast           4.00    3.30       3.31        1.65            3.30              1.80           True         0.00         0.0
+       Sandstorm Salvager          {2}{G}  splash G          board      hardcast           3.00    3.30       1.15        1.48            3.30              1.72           True         0.00         0.0
+             Old Rutstein       {1}{B}{G}  splash G          board      hardcast           3.00    2.60       2.44        1.68            2.60              1.70           True         0.00         0.0
+Yasharn, Implacable Earth       {2}{G}{W}  splash G card advantage      hardcast           4.00    2.42       4.33        1.69            2.42              1.67           True         0.00         0.0
+      Wolfbriar Elemental       {2}{G}{G}  shell +G          board      hardcast           4.00    2.47       4.20        1.67            2.47              1.66           True         0.00         0.0
+               Spelunking          {2}{G}  splash G card advantage      hardcast           3.00    3.66       0.00        1.22            3.66              1.62          False         0.05         0.0
+         Eccentric Farmer          {2}{G}  splash G card advantage      hardcast           3.00    2.37       2.50        1.62            2.37              1.61           True         0.00         0.0
+           Annie Joins Up    {1}{R}{G}{W} shell +RG        removal      hardcast           4.00    4.43       0.00        1.11            4.43              1.61          False         0.00         0.0
+
+==============================================================================================================
+BY ROLE: current best in the lists vs best candidates in any colour
+==============================================================================================================
+
+[card advantage] in lists: Quantum Riddler 2.90, Overlord of the Balemurk 2.76
+                     name color_fit cheapest_mode  cheapest_cost  etb_ev  one_blink_gain  blink_efficiency  ephemerate_ok  modern_play
+       Starfield Shepherd     esper          warp            2.0    2.42            4.57              2.30           True         0.01
+Beza, the Bounding Spring     esper      hardcast            4.0    3.28            3.28              2.02           True         0.00
+      Raffine's Informant     esper      hardcast            2.0    2.73            2.73              2.00           True         0.00
+         Red Room Recruit     esper      hardcast            2.0    2.73            2.73              1.98           True         0.00
+              Mob Lookout     esper      hardcast            2.0    2.73            2.73              1.97           True         0.00
+Overlord of the Floodpits     esper     impending            3.0    2.06            5.15              1.97          False         0.00
+       Temporal Conqueror  splash G      hardcast            3.0    3.17            3.17              1.97           True         0.00
+   Courier of Comestibles  splash G      hardcast            2.0    2.58            2.58              1.90           True         0.00
+
+[removal] in lists: Solitude 3.89
+                                       name color_fit cheapest_mode  cheapest_cost  etb_ev  one_blink_gain  blink_efficiency  ephemerate_ok  modern_play
+                              Cloudthresher  shell +G         evoke            4.0    2.42            9.76              2.22           True          0.0
+               Overlord of the Boilerbilges  shell +R     impending            4.0    3.35            6.65              2.14          False          0.0
+                        Skyclave Apparition     esper      hardcast            3.0    3.66            3.66              2.13           True          0.0
+Invasion of Innistrad // Deluge of the Dead     esper      hardcast            4.0    5.49            5.49              2.00          False          0.0
+                                Aethersnipe     esper         evoke            3.0    1.76            5.82              1.68           True          0.0
+                        Obscura Interceptor     esper      hardcast            4.0    3.40            3.40              1.68           True          0.0
+                      Stockpiling Celebrant     esper      hardcast            3.0    2.41            2.41              1.64           True          0.0
+                             Annie Joins Up shell +RG      hardcast            4.0    4.43            4.43              1.61          False          0.0
+
+[disruption] in lists: none
+            name color_fit cheapest_mode  cheapest_cost  etb_ev  one_blink_gain  blink_efficiency  ephemerate_ok  modern_play
+       Endurance   pitch G  evoke(pitch)           1.15    1.49            5.23              2.54           True         0.06
+        Subtlety     esper  evoke(pitch)           1.15    0.35            4.20              1.72           True         0.09
+ Bandit's Talent     esper      hardcast           2.00    3.00            3.00              1.71          False         0.00
+      Mechanozoa     esper          warp           3.00    1.29            5.03              1.70           True         0.00
+      Mournwhelk     esper         evoke           4.00    3.00            6.04              1.64           True         0.00
+    Ingot Chewer  splash R         evoke           1.00    0.47            3.51              1.59           True         0.00
+       Fogwalker     esper      hardcast           2.00    1.83            1.83              1.51           True         0.00
+Cemetery Prowler  shell +G      hardcast           3.00    1.49            1.49              1.51           True         0.00
+
+[board] in lists: none
+                        name color_fit cheapest_mode  cheapest_cost  etb_ev  one_blink_gain  blink_efficiency  ephemerate_ok  modern_play
+   Overlord of the Mistmoors     esper     impending            4.0    3.30            7.26              2.31          False          0.0
+    Toby, Beastie Befriender     esper      hardcast            3.0    4.13            4.13              2.12           True          0.0
+              The Earth King  splash G      hardcast            4.0    4.13            4.13              1.92           True          0.0
+               Holo-Engineer  shell +G      hardcast            4.0    3.30            3.30              1.80           True          0.0
+               Blade Splicer     esper      hardcast            3.0    3.30            3.30              1.75           True          0.0
+   Malcator, Purity Overseer     esper      hardcast            3.0    3.30            3.30              1.75           True          0.0
+Mysterio, Master of Illusion     esper      hardcast            4.0    3.30            3.30              1.75           True          0.0
+          Sandstorm Salvager  splash G      hardcast            3.0    3.30            3.30              1.72           True          0.0
+
+[mana] in lists: none
+                     name color_fit cheapest_mode  cheapest_cost  etb_ev  one_blink_gain  blink_efficiency  ephemerate_ok  modern_play
+          Topiary Stomper  shell +G      hardcast            3.0    2.42            2.42              1.86           True          0.0
+        Springbloom Druid  splash G      hardcast            3.0    3.58            3.58              1.81           True          0.0
+       Horned Stoneseeker  splash R      hardcast            2.0    1.80            1.80              1.72           True          0.0
+Sarkhan, Dragon Ascendant  splash R      hardcast            2.0    1.80            1.80              1.68           True          0.0
+        Simulacrum Shaper  shell +G      hardcast            3.0    2.42            2.42              1.59           True          0.0
+       Larval Scoutlander  splash G      hardcast            3.0    3.58            3.58              1.59          False          0.0
+    Earthbender Ascension  splash G      hardcast            3.0    3.55            3.55              1.58          False          0.0
+Kalain, Reclusive Painter  splash R      hardcast            2.0    1.80            1.80              1.53           True          0.0
+
+Candidates at core level (>= 2.76, an Overlord-quality payoff) and flex level (>= 2.25), by colour fit:
+           core level  flex level
+color_fit                        
+esper               0           2
+pitch               0           1
+splash              0           1

@@ -118,7 +118,7 @@ log("sorcery prices after shrinkage (mana): " + ", ".join(f"{k[2:]} {SP_RAW[k]:+
 # Riders (extra effects on the same trigger): the regression's marginal price, de-attenuated by the
 # reduced-major-axis factor (the fitted model compresses prices toward the mean: sd(pred)/sd(actual) = K below).
 ANCH = pd.read_csv(OUT / "pure_spell_anchors.csv"); LINES = pd.read_csv(OUT / "pure_spell_lines.csv").set_index("atom")
-LINE_ATOMS = {"draw", "dmg_any", "dmg_creature", "token_body", "minus_pt", "tutor_land_bf", "counters", "discard_opp", "pump_eot", "dmg_creature|restricted"}
+LINE_ATOMS = {"draw", "dmg_any", "dmg_creature", "token_body", "minus_pt", "tutor_land_bf", "counters", "pump_eot", "dmg_creature|restricted"}
 _m = models["spell"]; _c = _m["M"].clean.values; _y = _m["M"].cmc.values[_c]; _p = _m["huber"].predict(_m["X"][_c].values)
 K = float(np.std(_p) / np.std(_y)); log(f"de-attenuation factor K = sd(pred)/sd(actual) = {K:.2f}")
 CARD = float(LINES.loc["draw", "b"]) if "draw" in LINES.index else CARD
@@ -136,6 +136,7 @@ def anchor_price(atom, mag, restricted=False):
 DRAWBACKS = {"discard_self", "life_loss_self", "opp_lifegain", "each_player_loses", "bounce_own", "pay_or_sac", "draw_each_player", "mill_opp_self"}
 def rider_price(atom, mag, table):
     if atom == "opp_draw": return -CARD * float(mag)          # a card for the opponent
+    if atom == "discard_self": return -0.75 * CARD * float(mag)   # you pick the worst card: 3/4 of a card each
     if atom in DRAWBACKS: return min(_rider_price(atom, mag, table), 0.0)
     return _rider_price(atom, mag, table)
 def _rider_price(atom, mag, table):
@@ -258,6 +259,7 @@ rows = []
 for oid, r in cards.iterrows():
     p = parsed.get(oid)
     if p is None or not p["flags"]["has_etb"]: continue
+    if not (r["mana_cost"] or "") and r["layout"] == "meld" and "Land" not in r["type_line"]: continue   # melded back face: not castable
     tl = r["type_line"].split(" // ")[0]
     if "Land" in tl and "Creature" not in tl: kind_land = True
     else: kind_land = False
@@ -282,6 +284,12 @@ for oid, r in cards.iterrows():
         ev_adj += A["p_hand_le1"] * CARD
         notes.append(f"draws 2 instead of 1 {A['p_hand_le1']:.0%} of the time (+{A['p_hand_le1']*CARD:.2f})")
     if fl["etb_symmetric"]: notes.append("symmetric (opponent gets it too)")
+    if re.search(r"discards? (?:a|one|two|three) cards? at random", p["etb_text"]):
+        n_r = {"a": 1, "one": 1, "two": 2, "three": 3}[re.search(r"discards? (a|one|two|three) cards? at random", p["etb_text"]).group(1)]
+        ev_adj -= 0.25 * CARD * n_r; notes.append(f"random discard of {n_r} (a full card each)")
+    if fl.get("etb_sac_cost"): ev_adj -= 1.5; notes.append("you must sacrifice another creature (-1.5)")
+    if re.search(r"each player discards", p["etb_text"]): ev_adj -= 0.75 * CARD; notes.append("each player discards: you lose a card too")
+    if "greater power" in p["etb_text"]: mult *= 0.5; notes.append("target needs greater power (50%)")
     if "opp_draw" in a or any("opp_draw" in m for m in modes):
         notes.append("opponent draws a card (priced at -1.15 per card)")
     if re.search(r"that was dealt damage this turn|attacking or blocking|that attacked", p["etb_text"]):
@@ -295,9 +303,13 @@ for oid, r in cards.iterrows():
     etb_ev = max((headline + ev_adj) * mult, 0.0)
     if fl.get("etb_pay"): etb_ev = max(etb_ev - fl["etb_pay"], 0.0); notes.append(f"trigger asks you to pay {fl['etb_pay']} more mana")
     retrigger = etb_ev
+    if "{X}" in (r["mana_cost"] or "") and re.search(r"\bx\b", p["etb_text"]): fl["etb_x"] = 1
     if fl["etb_kicked_only"] or fl.get("etb_x"):
         retrigger = 0.0; notes.append("trigger depends on kicker / X: a blink re-trigger gets nothing")
         if fl["etb_kicked_only"]: etb_ev = 0.0
+    elif re.search(r"until (?:name|this \w+) leaves the battlefield", p["etb_text"]) or re.search(r"return the exiled card|exiled cards? to the battlefield", p.get("ltb_text", "")):
+        retrigger = 0.2 * etb_ev
+        notes.append("O-ring style: a blink returns the old target, so re-triggering only swaps targets (20%)")
     elif cast_only:
         retrigger = 0.0; notes.append("trigger needs the card to be CAST (e.g. 'if {W}{W} was spent'): blink re-trigger gets nothing, blink only saves the body")
     elif fl["etb_needs_cast"]:
@@ -345,6 +357,13 @@ for oid, r in cards.iterrows():
         modes_cost = [(m, c + add, note + f" (+{add:.1f} additional cost)") for m, c, note in modes_cost]
     best = min(modes_cost, key=lambda t: t[1])
     mode, cost, mode_note = best
+    hard_cost = (r["mana_cost"] or "") or (list(r["face_costs"])[0] if r["face_costs"] is not None and len(r["face_costs"]) else "")
+    mode_cost_str = {"warp": lambda: alt["warp"][0], "impending": lambda: alt["impending"][1], "dash": lambda: alt["dash"][0],
+                     "blitz": lambda: alt["blitz"][0], "prototype": lambda: alt["prototype"][0], "unearth": lambda: alt["unearth"][0],
+                     "evoke": lambda: alt["evoke"][0], "face-down": lambda: "{3}",
+                     "evoke(pitch)": lambda: "pitch:" + (re.search(r"(white|blue|black|red|green)", alt["evoke"][0]) or re.search("(.*)", "")).group(1)
+                     }.get(mode, lambda: hard_cost)()
+    mode_cost_str = mode_cost_str.lower() if mode_cost_str.startswith("pitch:") else mode_cost_str.upper()
     # body you get in the cheap mode without a blink (mana value of the temporary/smaller body)
     if mode == "hardcast": body_mode = full_body; residual = 0.0
     elif mode == "warp": body_mode = A["temp_body_share"] * full_body; residual = A["warp_recast_share"] * CARD
@@ -358,8 +377,13 @@ for oid, r in cards.iterrows():
     elif mode == "unearth": body_mode = A["temp_body_share"] * full_body; residual = 0.0
     else: body_mode = full_body; residual = 0.0
     etb_on_cast = etb_ev if not (mode == "face-down") else 0.0   # face-down: no ETB until blinked/turned up
+    if fl["etb_sacrifice_self"]:   # "sacrifice it unless it escaped": each blink re-triggers the sacrifice too
+        body_mode = 0.0; full_body_kept = 0.0
+        notes.append("its own 'sacrifice unless' trigger fires again on every blink: body is never kept")
+    else:
+        full_body_kept = full_body
     no_blink_value = etb_on_cast + body_mode + residual
-    one_blink_gain = retrigger + ltb + max(full_body - body_mode, 0) - (residual if mode in ("warp", "dash", "blitz") else 0.0)
+    one_blink_gain = retrigger + ltb + max(full_body_kept - body_mode, 0) - (residual if mode in ("warp", "dash", "blitz") else 0.0)
     # who can blink it in the cheap mode
     perm_nonland = "Land" not in tl
     eph = is_creature and mode != "impending"
@@ -373,6 +397,8 @@ for oid, r in cards.iterrows():
         etb_creature_tax=round(v_tax, 2), etb_tax_frontier=round(v_taxf, 2), etb_tree_ablation=round(v_tree, 2) if v_tree == v_tree else np.nan,
         etb_ev=round(etb_ev, 2), context=" ; ".join(notes),
         full_body=round(full_body, 2), cheapest_mode=mode, cheapest_cost=round(cost, 2), mode_note=mode_note,
+        mode_cost_str=mode_cost_str, hard_cost_str=hard_cost,
+        mdfc_land=bool(r["layout"] == "modal_dfc" and "Land" in r["type_line"].split(" // ")[-1]), color_identity="".join(r["color_identity"]) if r["color_identity"] is not None else "",
         body_in_mode=round(body_mode, 2),
         no_blink_value=round(no_blink_value, 2), no_blink_surplus=round(no_blink_value - cost, 2),
         etb_per_mana=round(etb_ev / max(cost, 0.5), 2),

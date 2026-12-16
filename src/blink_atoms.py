@@ -152,7 +152,7 @@ ATOM_NAMES = [n for n, _, _ in ATOMS]
 SUPPRESS = {"loot": ("draw", "discard_self"), "rummage": ("draw", "discard_self"),
             "exile_creature_until": ("exile_creature",), "pay_or_sac": ("discard_self",), "exile_perm_until": ("removal_perm", "removal_artench"),
             "tuck_spell": ("counter_spell",), "flicker": ("exile_creature", "removal_perm", "removal_artench"), "draw_each_player": ("draw",), "handattack_choice": ("discard_opp",)}
-RESTRICT_WORDS = re.compile(r"(with (?:mana value|power|toughness|converted)|non\w+ creature|tapped creature|attacking|blocking|"
+RESTRICT_WORDS = re.compile(r"(with greater power|with (?:mana value|power|toughness|converted)|non\w+ creature|tapped creature|attacking|blocking|"
                             r"that dealt damage|with flying|without flying|that's|token creature|mana value \d or less)")
 
 def atoms(text):
@@ -160,7 +160,7 @@ def atoms(text):
     out, spans = {}, []
     for name, rx, f in ATOMS:
         for m in rx.finditer(text):
-            if any(a <= m.start() < b for a, b in spans if name not in ("counters", "lifegain", "draw")):
+            if any(a <= m.start() < b for a, b in spans if name not in ("counters", "lifegain", "draw", "flicker")):
                 continue
             try: v = f(m)
             except Exception: v = 1
@@ -255,7 +255,7 @@ def parse_card(r):
     res = {"etb": {}, "spell": {}, "other": {"n_activated": 0, "n_trigger": 0, "n_static": 0, "drawback": 0,
            "leaves_downside": 0, "other_atoms_value_lines": 0, "attack_trigger": 0, "death_trigger": 0},
            "alt": {}, "flags": {"has_etb": 0, "etb_or_attack": 0, "etb_needs_cast": 0, "etb_kicked_only": 0,
-           "etb_conditional": 0, "etb_symmetric": 0, "etb_sacrifice_self": 0, "etb_pay": 0, "etb_x": 0, "etb_lines": []},
+           "etb_conditional": 0, "etb_symmetric": 0, "etb_sacrifice_self": 0, "etb_pay": 0, "etb_x": 0, "etb_sac_cost": 0, "etb_lines": []},
            "coverage": 1.0, "etb_text": "", "spell_text": "", "ltb_text": ""}
     is_spell = "instant" in tl or "sorcery" in tl
     covs = []
@@ -298,6 +298,9 @@ def parse_card(r):
             if re.match(r"\s*or dies", rest): res["other"]["death_trigger"] = 1
             if re.match(r"^if (?:you cast it|it was cast|name was cast|you cast name)", eff): f["etb_needs_cast"] = 1
             if re.match(r"\s*from (?:your|a) (?:graveyard|library|hand|exile)", rest): f["etb_needs_cast"] = 1   # "enters from your graveyard"
+            if re.match(r"^if (?:it|name|he|she|they) (?:was|were) cast|^if .{0,30}cast using", eff): f["etb_needs_cast"] = 1
+            if re.match(r"^pay (?:\{[^}]+\})+\s*\.?\s*if you (?:can't|don't)", eff): f["etb_kicked_only"] = 1   # energy/mana tax or bounce
+            if re.search(r"you may sacrifice (?:another|a) (?:creature|permanent|artifact)[^.]*\. (?:when|if) you do", eff): f["etb_sac_cost"] = 1
             if re.match(r"^if (?:\{[^}]+\})+ was spent to cast (?:it|name)|^if (?:it|name) was (?:cast|foretold|plotted|warped|evoked)|^if (?:its|the) (?:\w+ )?cost was paid", eff):
                 f["etb_needs_cast"] = 1       # Lorwyn Eclipsed Incarnations: "if {W}{W} was spent to cast it" -> nothing on a blink
             if re.search(r"\bif (?:an opponent|you control|you have|you've|a creature died|you attacked|it's your)", eff): f["etb_conditional"] = 1
